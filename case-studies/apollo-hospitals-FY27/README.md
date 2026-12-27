@@ -3,7 +3,6 @@
 
 **Reference:** APEX-2026-01  
 **Subject:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP)  
-**Sponsor:** Board of Directors | Chairman's Office  
 **Scope:** Independent analysis of a listed company, built from published results, management guidance and analyst consensus | April 2026  
 **Methodology:** Hypothesis-driven MBB methodology (SCQA → Issue Tree → Recommendation)
 
@@ -45,10 +44,7 @@ An original analytical construct developed for this analysis:
 
 | File | Type | Pages | Description |
 |------|------|-------|-------------|
-| `apollo-hospitals-full-engagement-deliverable.pdf` | Full engagement | 10 | Complete MBB-style output: Engagement Frame → Diagnostic → Capital Allocation → Quantified Scenarios → Recommendation → Risk/Governance → Narrative |
-| `apollo-hospitals-board-strategy-case.pdf` | Board deck | 6 | Condensed strategy case for board presentation |
-| `apollo-247-unit-economics-teardown.pdf` | Workstream | 8 | Deep dive: path from ₹29 Cr loss to ₹100 Cr EBITDA, CAC story, cohort retention, gate design |
-| `apollo-247-ceo-brief-APEX-2026-01.pdf` | CEO memo | 3 | Two-page decision brief for Executive Vice Chairperson |
+| `apollo-apex-2026.html` | Web page | — | The analysis as a single page. Download it and open it in a browser |
 | `apollo-apex-capital-allocation-model.xlsx` | Financial model | — | APEX Capital Allocation Waterfall: SOTP valuation, 3-scenario analysis, sensitivity tables |
 
 ---

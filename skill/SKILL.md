@@ -470,7 +470,6 @@ These files provide advanced methodology beyond what any standard consulting tex
 | Valeant–Allergan | Healthcare/Pharma | Hostile takeover defeated by the target; activist-investor (acquirer-activist alliance) tactics; poison pill and litigation defense; acquirer's subsequent collapse | `case-studies/ma-valeant-allergan-hostile-takeover.md` |
 | Broadcom–Qualcomm (blocked) | Semiconductors/Tech | Foreign-investment / national-security veto: a hostile bid (largest-ever tech deal) blocked by US Presidential order on CFIUS recommendation over 5G/Huawei concerns; target's defensive CFIUS filing; standstill on the shareholder vote; FDI screening and merger control as separate fatal gates | `case-studies/ma-broadcom-qualcomm-national-security-block.md` |
 
-Two additional case studies outside the M&A theme also live in `case-studies/`: `CASE-STUDY-PELOTON-FY27.md` (profitability/turnaround) and `apollo-hospitals-FY27/` (a full multi-document healthcare engagement package — CEO brief, unit-economics teardown, board strategy case, capital allocation model).
 
 **Governance Failure & Market Integrity Case Library** — Five real, publicly documented governance-failure and market-abuse cases live alongside the M&A library in `case-studies/`, each following Context → Mechanism → Regulatory Response → Resolution → Lessons. Read the matching file when a diligence workstream, fraud-risk assessment, credit review, or case-interview scenario turns on trust, disclosure, or control failures rather than deal mechanics:
 
