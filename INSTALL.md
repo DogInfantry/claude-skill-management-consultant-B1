@@ -23,7 +23,7 @@ This needs Claude Code 2.1.275 or later. On an older version, run these two line
 /plugin install management-consultant
 ```
 
-Then ask a question, or call the skill by name: `/management-consultant:management-consultant`.
+Then ask a question, or call the skill by name: `/management-consultant:skill`.
 
 **Update.** Run `/plugin`, open **Marketplaces**, select this one and choose **Update marketplace**. You can turn on automatic updates in the same menu.
 
@@ -101,7 +101,7 @@ You should get a short prompt and nothing else: no structure, no data, no hint. 
 
 | Problem | Try |
 |---|---|
-| Answers sound generic | Call the skill by name, or start with "Use the management consultant skill" |
+| Answers sound generic, or the skill does not start by itself | Call it by name: `/management-consultant:skill`. This happens more often when many other skills are installed |
 | Skill not listed | Restart the app. In Claude Code, run `/reload-plugins` |
 | Old content appears | You probably have an older copy in `~/.claude/skills/management-consultant`. Move it elsewhere and keep the plugin |
 | It gives away the answer in a mock | Say "mock interview, do not reveal anything". On a small model, switch to a larger one |
