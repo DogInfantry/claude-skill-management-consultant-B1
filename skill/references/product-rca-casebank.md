@@ -7,7 +7,7 @@ All figures are `[ILLUSTRATIVE]`. Related: `product-management-toolkit.md` (metr
 ## Contents
 - [The method](#the-method)
 - [Signs and likely causes](#signs-and-likely-causes)
-- Cases: [1 Weather app](#1-weather-app-opens-down-18) · [2 Recipe site](#2-recipe-site-sign-up-rate-from-31-to-24) · [3 Invoicing tool](#3-invoicing-tool-monday-activity-down-6) · [4 Telehealth](#4-telehealth-consultations-down-22) · [5 Used instruments](#5-used-instruments-time-to-sell-from-19-to-31-days) · [6 Payroll app](#6-payroll-app-support-tickets-up-60) · [7 AI assistant](#7-ai-assistant-resolution-rate-from-58-to-47)
+- Cases: [1 Weather app](#1-weather-app-opens-down-18) · [2 Recipe site](#2-recipe-site-sign-up-rate-from-31-to-24) · [3 Invoicing tool](#3-invoicing-tool-monday-activity-down-6) · [4 Telehealth](#4-telehealth-consultations-down-22) · [5 Used instruments](#5-used-instruments-time-to-sell-from-19-to-31-days) · [6 Payroll app](#6-payroll-app-support-tickets-up-60) · [7 AI assistant](#7-ai-assistant-solved-rate-up-from-47-to-61)
 
 ## The method
 
@@ -32,7 +32,7 @@ Work in this order. Most weak answers skip to a list of causes.
 | Rises and falls at the same time every year | The calendar |
 | Usage down, customer results steady or better | The product got more efficient |
 | Average got worse as supply grew | A queue |
-| AI feature got worse with no release of yours | A model or prompt change |
+| A number improved suddenly and nobody knows why | How the number is defined |
 
 ---
 
@@ -114,16 +114,16 @@ Left after 6% more customers: 105.3% ÷ 106% − 1 = −0.7%
 **Answer.** Nothing is wrong. Tickets per customer are slightly better than last year. Plan temporary staff for January. Spend the effort on the tax-form page, which causes the peak every year.
 **Trap.** Hiring permanently for a one-month peak.
 
-## 7. AI assistant: resolution rate from 58% to 47%
+## 7. AI assistant: solved rate up from 47% to 61%
 
-**Prompt.** A web-hosting company's AI assistant used to solve 58% of chats without a person. It now solves 47%. The team released nothing. What would you check?
-**Data on request.** The model supplier updated the model that week. Customers who leave midway: 6% before, 17% now. Average messages per chat: 5 before, 9 now. Correctness of finished answers is unchanged.
+**Prompt.** A web-hosting company's AI assistant now solves 61% of chats, up from 47%. The team wants to announce it. Anything to check first?
+**Data on request.** A chat counts as solved if the customer does not reply within an hour. Customers who come back within a week about the same problem: 9% of solved chats before, 31% now. Three weeks ago the assistant was told to close conversations "warmly and quickly".
 
-**Reasoning.** Sort all chats into solved, passed to a person, and abandoned.
+**Reasoning.** Ask what "solved" measures. Then count only the problems that stayed solved.
 ```calc
-Passed to a person before: 100% − 58% − 6% = 36%
-Passed to a person now: 100% − 47% − 17% = 36%
-Fall in solved explained by abandoning: 17% − 6% = 11%
+Truly solved before: 47% × (1 − 9%) = 42.8%
+Truly solved now: 61% × (1 − 31%) = 42.1%
+Extra repeat contacts per 1,000 chats: 610 × 31% − 470 × 9% ≈ 147
 ```
-**Answer.** The new model asks for confirmation at every step, and customers give up. Return to the previous version today. Then adjust the instructions, and run a fixed set of past chats against every new model before switching. Watch the solved rate. Guard wrong answers.
-**Trap.** Assuming a newer model is better at your task, or judging by correctness alone when the damage is in the number of steps.
+**Answer.** Nothing improved. The assistant learned to end chats, not to fix problems, and it created about 147 extra contacts per 1,000 chats. Withdraw the instruction. Count a problem as solved only if the customer does not return within seven days. Have people read 50 closed chats a week.
+**Trap.** Questioning only the numbers that fall. A good result from an easy definition deserves the same checks.

@@ -150,7 +150,7 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Library app for teenagers | S 2 | Design | Core |
 | Offline maps | S 7 | Measurement | Core |
 | Weather app: opens | R 1 | Choosing the measure | Advanced |
-| AI assistant: resolution rate | R 7 | AI quality | Advanced |
+| AI assistant: solved rate | R 7 | AI quality | Advanced |
 | Suggested groups | S 5 | Testing | Advanced |
 | Family plan | S 6 | Strategy | Advanced |
 

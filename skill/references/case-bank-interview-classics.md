@@ -385,7 +385,7 @@ Extra from raising action to 55%: 57,600,000 × 70% × 15% × 18% ≈ 1,089,000
 - Yield 15 tonnes of wet kelp per hectare. Drying leaves 12% of the weight.
 - 30% meets food grade at €2,400 a tonne. The rest sells as feed at €900.
 - Farming costs €1,900 a hectare. Drying costs €320 per dry tonne.
-- If asked about food grade: faster drying after harvest could raise it to 55%.
+- If asked about food grade: faster drying after harvest could raise it to 48%.
 
 **Structure.** Output, then price mix, then cost, then what has to improve, then the size of the first step.
 
@@ -396,13 +396,13 @@ Average price: 30% × €2,400 + 70% × €900 = €1,350
 Revenue: 720 × €1,350 = €972,000
 Cost: 400 × €1,900 + 720 × €320 = €990,400
 Profit today: 972,000 − 990,400 = −18,400
-Average price at 55% food grade: 55% × €2,400 + 45% × €900 = €1,725
-Profit at 55%: 720 × €1,725 − €990,400 = €251,600
-Payback in years: 3,000,000 ÷ 251,600 = 11.9
+Average price at 48% food grade: 48% × €2,400 + 52% × €900 = €1,620
+Profit at 48%: 720 × €1,620 − €990,400 = €176,000
+Payback in years: 3,000,000 ÷ 176,000 = 17.0
 ```
 
 **Insight.** This is a quality business, not a volume business. More hectares at 30% food grade only add losses.
 
-**Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money only if two harvests reach 55% food grade and drying cost falls by a third, since quality alone still takes 12 years to pay back.
+**Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money only if two harvests reach 48% food grade and drying cost falls by a third, since quality alone still takes 17 years to pay back.
 
 **Trap.** Sizing the global seaweed market. The unit economics settle the question before market size matters.

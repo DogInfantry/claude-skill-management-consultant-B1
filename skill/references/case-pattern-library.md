@@ -282,31 +282,28 @@ Three sub-patterns dominate market entry cases.
 
 People cases look "soft" but crack on the same logic as a sales funnel: find the stage that leaks, split blended ratios into their separate failures, then price the leak against the cost of the fix.
 
-### Pattern 7A: Leaky Hiring Funnel ("Offers Made, Joiners Missing")
+### Pattern 7A: Not Enough Trained People
 
-**Signature:** Applications and interview pass rates look healthy, but "conversion has fallen": offers go out and too few people join. Management's instinct is to raise pay.
+**Signature:** An organisation needs a number of qualified people by a date, misses it every year, and asks for more advertising.
 
-**What's actually happening:** One blended conversion number hides two failures with different causes. **Declines** (the candidate says no) are driven by decision speed and the pay gap against rivals. **Back-outs** (the candidate accepts, then never turns up) are driven by a long offer-to-join gap and counter-offers. Employer brand and candidate experience act on every stage; they are cross-cutting drivers, not a separate stage.
+**What's actually happening:** Plenty of people apply. Most are lost inside the process, often at a step designed for the organisation's convenience: when the course runs, how long checks take, what it costs to take part.
 
 **Critical analyses:**
-1. Rebuild the funnel stage by stage (applicants → interviewed → offered → accepted → joined) and compute every ratio, not only end-to-end
-2. Split "not joining" into offer acceptance (accepted ÷ offers) and join ratio (joined ÷ accepted)
-3. Ask what *changed* when conversion fell: a rival's pay reset, an added interview round, longer notice periods in the talent pool
-4. Collect decline and back-out reasons (a short survey of every decliner) before recommending fixes
-5. Price the leak: cost of vacancy per working day, and interviewer hours burnt on every extra offer the leak forces
+1. List the steps from first interest to first day at work, with the share who pass each
+2. Compare the cost of improving the weakest step with the cost of more applicants
+3. Ask people who left the process why, by step
+4. Separate steps that protect standards from steps that are only habit
 
 **The number that cracks it:** the yield of each step. If 900 apply, 55% pass, 60% of those finish training and 70% of those start, 208 arrive [ILLUSTRATIVE]. Raising the weakest step from 60% to 72% adds 42 people with no extra applicants.
 
-**The "aha" insight:** Declines and back-outs need different fixes. Decision speed and targeted pay benchmarking fix declines; a shorter, actively managed join gap (notice-period buy-outs, pre-joining engagement, a named buddy) fixes back-outs. The leaky funnel also burns interviewer capacity, which is a cost the business feels directly.
+**The "aha" insight:** A leaking process looks like a shortage of interest.
 
 **Common failure modes:**
-- Reading joined ÷ offers as the "acceptance rate", so one blended number is treated as one problem
-- Assuming pay is the only lever
-- Cutting interview rounds without protecting hire quality (merge rounds rather than delete assessment content; track 90-day retention and first-year performance)
+- Lowering the standard to hit the number
+- Spending on adverts that feed the same leak
 
 **Probe questions to plant:**
-- "Of the people who didn't join, how many said no, and how many said yes and then didn't turn up?"
-- "What changed in the process or the market when conversion started falling?"
+- "Of those who qualified, how many never started, and why?"
 
 ---
 
@@ -377,9 +374,9 @@ Worked cases: U6 and U8 in `references/case-bank-unconventional.md`, and case 11
 
 ## Archetype 9: Technology / AI Business Case
 
-### Pattern 9A: "Should We Deploy This?" (Chatbot, Automation, Platform)
+### Pattern 9A: "Should We Deploy This?" (Automation, AI Assistant, Platform)
 
-**Signature:** The client wants to deploy a chatbot, an automation tool or a new platform, and the business case quotes a large gross saving: volume × automation rate × unit cost.
+**Signature:** The client wants to deploy an AI assistant, an automation tool or a new platform, and the business case quotes a large gross saving: volume × automation rate × unit cost.
 
 **What's actually happening:** The gross figure overstates the value. Only fully contained work saves money; escalated work still incurs the technology cost on top of the human cost; the platform carries a fixed monthly cost; adoption ramps; and savings become cash only when capacity is actually released. Risks (wrong answers, security, regulation) are a design constraint, not an appendix.
 
