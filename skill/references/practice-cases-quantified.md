@@ -100,7 +100,7 @@ Margin: 497,640 ÷ 9,280,000 = 5.4%
 **Coaching notes**
 - Strong: converts quality points into cents per kilometre.
 - Weak: adds a standard margin to cost and stops.
-- Push: "What if the rival bids €2.60?" It would be below our cost. Let them win.
+- Push: "What if the rival bids €2.60?" Our tie price falls to about €2.74, which is break-even. Let them win.
 
 ---
 
@@ -218,6 +218,7 @@ Monthly loss rate at which paid customers break even: 26.88 ÷ 237.5 = 11.3%
 - 120-day season, 14 days lost to poor snow. A normal day earns €210,000 with a 70% contribution margin.
 - Snowmaking would save 10 of the 14 days and cost €450,000 a year to run.
 - The chairlift would let in 900 more skiers on each of 25 peak days, at €58 each. It costs €200,000 a year.
+- If asked about a smaller version: lower slopes only costs 60% as much, saves 8 days and costs €320,000 a year to run.
 - Use 15 years at 8%. The present value of €1 a year is €8.559.
 
 **Structure.** Yearly cash from each, value today, the input each depends on, and any smaller version.
@@ -330,13 +331,14 @@ Irrigated claims: 10 × 1.4 = 14
 New premiums: 80 + 43.2 + 23.8 = 147
 New claims: 46 + 38.4 + 14 = 98.4
 New combined ratio: (98.4 + 40.6) ÷ 147 = 94.6%
+Flat 8% rise if nobody leaves: (104 + 40.6) ÷ (140 × 1.08) = 95.6%
 ```
 
-**Recommendation.** No. A flat rise pushes out more irrigated farms, which are the profitable ones, and the ratio gets worse. Price Region B by irrigation. Phase the 35% in over two years, with a discount for drought-resistant seed.
+**Recommendation.** No. A flat rise looks fine on paper, at about 96%, but it speeds up the loss of irrigated farms, the profitable ones, and leaves the cause in place. Pricing by risk reaches 94.6% and keeps them. Price Region B by irrigation. Phase the 35% in over two years, with a discount for drought-resistant seed.
 
 **Coaching notes**
 - Strong: explains why a uniform rise makes the pool riskier.
-- Push: "The regulator caps rises at 15% a year." Then two steps are needed, and new rain-fed policies should be limited meanwhile.
+- Push: "The regulator caps rises at 15% a year." Two steps reach 32% and a third finishes the job. Limit new rain-fed policies meanwhile.
 
 ---
 
@@ -426,9 +428,11 @@ Total cost that goes away: 1.8M + 2.34M + 1.3M = 5.44M
 Margin kept through switching: 12M × 35% × 42% = 1.764M
 Yearly gain: 5.44M − 5.04M + 1.764M = 2.164M
 Cash released: 9M × 70% = 6.3M
+Yearly gain from dropping 750: 2.164M × 750 ÷ 900 = 1.803M
+Cash from dropping 750: 6.3M × 750 ÷ 900 = 5.25M
 ```
 
-**Recommendation.** Drop about 750 over two seasons and keep the 150 replacement parts. Expect about $2M a year and up to $6M in cash. Add a rule that a new product must replace an old one.
+**Recommendation.** Drop about 750 over two seasons and keep the 150 replacement parts. Expect about $1.8M a year and about $5M in cash. Add a rule that a new product must replace an old one.
 
 **Sensitivity.** The case depends on changeover time being used for something. If the freed hours stay idle, only wages saved count, and most of the $2.34M disappears.
 

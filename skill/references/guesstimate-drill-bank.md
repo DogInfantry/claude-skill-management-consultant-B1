@@ -271,7 +271,7 @@ With 85% of slots filled: 52.8 × 85% ≈ 45
 **Scope.** Container moves, loading plus unloading.
 
 ```calc
-Moves per crane hour: 3 × 28 = 84
+Moves an hour, three cranes: 3 × 28 = 84
 Hours worked while a ship is alongside: 24 × 90% = 21.6
 Moves on a full working day: 84 × 21.6 = 1,814.4
 Berth occupied: 1,814.4 × 65% ≈ 1,180
@@ -308,7 +308,7 @@ Vehicles per day: 1,680 × 72.5% = 1,218
 ```
 
 **Insight.** Traffic is one-directional at weekends, so published "72% full" hides sailings that turn cars away.
-**Moves the answer most.** Turnaround time in port. Cutting it from 25 to 15 minutes makes the round trip 140 minutes.
+**Moves the answer most.** Turnaround time in port. Cutting it from 25 to 10 minutes makes the round trip 130 minutes and allows a seventh trip per ship.
 **Common slip.** Counting round trips as sailings, which halves the answer.
 
 ---
@@ -364,7 +364,7 @@ Clinics: 4M ÷ 18,000 ≈ 222
 **Usage method.**
 
 ```calc
-Washes per machine per day: 20 × 4 = 80
+Washes a day, all machines: 20 × 4 = 80
 Wash revenue: 80 × 30 × $4.50 = $10,800
 Drying at 70% of washes: 80 × 30 × 70% × $2.50 = $4,200
 Revenue: $10,800 + $4,200 = $15,000

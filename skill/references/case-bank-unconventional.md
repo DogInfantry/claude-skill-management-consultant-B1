@@ -48,7 +48,7 @@ Saving from it: 180 × 18% × 5,200 = 168,480
 Cost of mentoring: 180 × 48% × 350 = 30,240
 Saving from mentoring: 180 × 48% × 60% × 35% × 5,200 ≈ 94,300
 ```
-**Answer.** Not yet. Most chefs leave before they settle in, so fix the first four months. Mentoring returns about three times its cost. Test the four-day week in three kitchens, since better food and fewer sick days may add value we have not counted.
+**Answer.** Not yet. Most of those who leave go before they settle in, so fix the first four months. Mentoring returns about three times its cost. Test the four-day week in three kitchens, since better food and fewer sick days may add value we have not counted.
 **Trap.** Spreading an expensive fix over everyone when the problem sits with newcomers.
 
 ---

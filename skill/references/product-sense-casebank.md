@@ -53,7 +53,7 @@ Interviewers forgive an ordinary idea with sharp reasoning. They rarely forgive 
 
 ## 3. Improve: a city parking app
 
-**Prompt.** Drivers can pay for street parking by app. Only 38% do. Improve it.
+**Prompt.** Of drivers who open a city's parking app, only 38% finish paying. Improve it.
 
 **Find the step.** Of 100 drivers who open the app: 90 find the zone, 58 finish registration, 52 enter a number plate, 38 pay.
 ```calc
@@ -74,7 +74,7 @@ Share of losses at registration: 32 ÷ 62 = 52%
 **Prompt.** A government office moved licence renewal online. Phone calls went up. Why, and what would you do?
 
 **Think.** Calls rise when people start online and get stuck, or do not trust that it worked. Ask what callers say.
-**Data on request.** 45% of calls ask "Did you receive my form?" 30% are about photo rejection. 25% are other.
+**Data on request.** 45% of calls ask "Did you receive my form?" 30% are about photo rejection. 25% are other. There are 12,000 calls a week. Assume fixing a cause stops two thirds of its calls.
 ```calc
 Calls addressed by a status page and instant photo check: 45% + 30% = 75%
 Calls a week if two thirds of those stop: 12,000 × (1 − 75% × 67%) = 5,970
@@ -111,7 +111,7 @@ Weeks at 3,000 new members a week: 23,552 ÷ 3,000 = 7.9
 ```calc
 Contribution, single: 36 − 4 = 32
 Contribution, family: 60 − 3.2 × 4 = 47.2
-Gain from switchers living alone: 1,000,000 × 9% × 94% × (47.2 − 32) = 1,285,920
+Gain from switchers with no other payer at home: 1,000,000 × 9% × 94% × (47.2 − 32) = 1,285,920
 Loss from pairs who merge into one plan: 1,000,000 × 6% × 9% ÷ 2 × (64 − 47.2) = 45,360
 New households: 70,000 × 47.2 = 3,304,000
 Value of a single customer: 32 ÷ 22% = 145

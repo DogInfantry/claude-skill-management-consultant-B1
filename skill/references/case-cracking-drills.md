@@ -195,7 +195,7 @@ Mix effect: 6,960 − 112 × 66 = −432
 Price effect: 34 × 92 + 78 × 49 − 6,960 = −10
 Total: 792 − 432 − 10 = 350
 ```
-**Answer.** Price barely moved. Customers shifted from premium to standard, which cost $432k. Ask why premium buyers are leaving.
+**Answer.** Price barely moved. Growth came in standard (18 tonnes more) while premium lost 6, so the change in mix cost $432k. Ask why premium is shrinking.
 
 ### E2. Who caused the fall?
 **Question.** Average weekly gym visits fell from 2.0 to 1.7 per member. Which group matters most?
@@ -228,8 +228,9 @@ Cost of lost share: 144 − 126 = 18
 Sales today: 12 × 9 × 80% × 45 × 46 = 178,848
 Sales if every class were full: 12 × 9 × 45 × 46 = 223,560
 Full classes a week needed: 400,000 ÷ (12 × 45 × 46) = 16.1
+Classes a week needed at 80% full: 400,000 ÷ (12 × 45 × 46 × 80%) = 20.1
 ```
-**Answer.** Not by selling harder. Even full classes reach 56% of the target. It needs seven more classes a week, more wheels or higher prices. Check the ceiling before discussing marketing.
+**Answer.** Not by selling harder. Even full classes reach 56% of the target. It needs about seven more classes a week if every class is full, or eleven at today's 80%. Otherwise it needs more wheels or higher prices. Check the ceiling before discussing marketing.
 
 ### E5. Growth rates in your head
 **Question.** Which claims are plausible?

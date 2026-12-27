@@ -134,7 +134,7 @@ Copies to break even: 2,900 ÷ 6.20 ≈ 468
 
 ### B3. Sensors for golf courses
 **Prompt.** A farm-irrigation sensor maker is considering golf courses in Europe. Worth entering?
-**Data.** 5,200 courses spend €42,000 a year on water. Sensors save 18%. Price €9,000 plus €1,200 a year.
+**Data.** 5,200 courses spend €42,000 a year on water. Sensors save 18%. Price €9,000 plus €1,200 a year. A 6% share is realistic.
 **Structure.** Customer's payback, reachable market, route to customers.
 ```calc
 Water saved a year: 42,000 × 18% = 7,560
@@ -143,7 +143,7 @@ Sales at 6% of courses: 5,200 × 6% × 9,000 = 2,808,000
 Yearly fees at 6%: 5,200 × 6% × 1,200 = 374,400
 ```
 **Insight.** The product sells itself on payback, but the market is small and buys once. Greenkeeping contractors serve 20 to 30 courses each, which makes them the right channel.
-**Trap.** Building a direct sales team for a market worth under €3M.
+**Trap.** Building a direct sales team for sales of under €3M.
 
 ### B4. Childcare at night
 **Prompt.** A nursery near a large hospital is asked to open overnight for shift workers. Should it?
@@ -225,7 +225,7 @@ With basic tier: 288 × 2,900 + 270 × 1,300 + 342 × 1.6 × 750 = 1,596,600
 Basic margin that breaks even: (1,692,000 − 835,200 − 410,400) ÷ 270 = 1,653
 Basic price that breaks even: 1,653 + 1,100 = 2,753
 ```
-**Insight.** More customers would have contracts and profit would fall. The new tier replaces repairs that already earned $1,200 a customer.
+**Insight.** More customers would have contracts and profit would fall. The 72 who trade down cost $1,600 each. The 198 who move from paying per repair add only $100 each, because repairs already earned $1,200.
 **Trap.** Judging the tier by how many customers sign.
 
 ### C4. Crane hire

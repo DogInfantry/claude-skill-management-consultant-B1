@@ -83,12 +83,13 @@ Storage now: 40,000 × 88% × $3.60 = $126,720
 Handling now: 35,200 ÷ 9 × $9.50 ≈ $37,156
 Weekly total now: 126,720 + 37,156 = 163,876
 Yearly change: (163,876 − 191,200) × 52 ≈ −1.42M
-Storage fee that restores revenue: (191,200 − 37,156) ÷ 35,200 ≈ $4.38
+Average fee that restores revenue: (191,200 − 37,156) ÷ 35,200 ≈ $4.38
+Fee after week four that gives this average over nine weeks: 3.60 + (4.38 − 3.60) × 9 ÷ 5 ≈ $5.00
 ```
 
 **Insight.** Finance is right. The building earns from movement as well as space. Occupancy went up because pallets stopped moving.
 
-**Close.** Add a long-stay rate after week four, at about $4.40 to $5.00 a week. Set a target for turns as well as occupancy. Put slow pallets on the high, hard-to-reach racks.
+**Close.** Add a long-stay rate of about $5.00 a week after week four. Set a target for turns as well as occupancy. Put slow pallets on the high, hard-to-reach racks.
 
 **Trap.** Celebrating occupancy. Another is proposing more sales effort for a site that is almost full.
 
@@ -96,13 +97,14 @@ Storage fee that restores revenue: (191,200 − 37,156) ÷ 35,200 ≈ $4.38
 
 ## 3. One More Town
 
-**Prompt.** A company rents and washes workwear for small businesses. It has grown sales 15% by winning customers in new towns, and its margin has almost vanished. What is happening?
+**Prompt.** A company rents and washes workwear for small businesses. Sales have grown 15% in two years, and its margin has almost vanished. What is happening?
 
 **Interviewer data**
 - Revenue per stop $38. Laundry and garment cost per stop $12.
 - A van and driver cost $1,150 a day.
 - Stops per van per day: 52 two years ago, 44 now.
 - 60 vans, 250 days a year.
+- If asked where growth came from: customers in new towns.
 
 **Structure.** Margin per van-day = stops × (revenue − laundry cost) − van cost. Check price, laundry cost and stops in turn.
 
@@ -284,7 +286,7 @@ Client plant use after closure: (85 + 28) ÷ 120 = 94%
 
 **Interviewer data**
 - Recurring revenue $12M from 1,900 marinas. There are about 9,000 marinas large enough to buy.
-- Existing customers spend 4% more each year, net of those who leave.
+- Revenue per marina rises about 4% a year, and few leave.
 - Management plans 22% growth for four years. Similar companies sell for 4.5 times revenue.
 - No debt in the base case.
 
@@ -318,7 +320,8 @@ Price for a 25% return: 119.7 ÷ 1.25^4 ≈ 49
 - 210 tools arrive a day. 30 technicians each repair 8 a day.
 - 38% of repairs wait for a part, 12 days on average.
 - 25% need the customer to approve a quote, which takes 6 days.
-- If asked how work is released: tools are sorted by model and each model is worked one day a week.
+- If asked how work is released: each model is worked one day a week, and every tool queues twice, for diagnosis and for repair.
+- If asked about parts: stocking the 40 most-used ones would cut the 38% to 10%.
 
 **Structure.** Compare capacity with arrivals. Then follow one tool through every wait. Work in progress = arrivals × days in the system.
 
@@ -351,7 +354,7 @@ Days per repair: 869.4 ÷ 210 = 4.14
 **Interviewer data**
 - 120,000 homes at risk. A 2% chance of flooding a year on average. Average damage $24,000.
 - Warnings: reach 70% of homes, 40% of those act, and acting cuts damage by 18%. $1.6M a year.
-- Doors: 5,000 homes with an 8% yearly chance. $3,500 each, 15-year life, 60% less damage.
+- Doors: 5,000 homes with an 8% yearly chance. $3,500 each, 15-year life, 60% less damage. The cost can be financed over the 15 years.
 
 **Structure.** Damage avoided per dollar for each option. Then who benefits, and what could raise each result.
 
@@ -400,6 +403,6 @@ Payback in years: 3,000,000 ÷ 251,600 = 11.9
 
 **Insight.** This is a quality business, not a volume business. More hectares at 30% food grade only add losses.
 
-**Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money if two harvests reach 60% food grade.
+**Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money only if two harvests reach 55% food grade and drying cost falls by a third, since quality alone still takes 12 years to pay back.
 
 **Trap.** Sizing the global seaweed market. The unit economics settle the question before market size matters.

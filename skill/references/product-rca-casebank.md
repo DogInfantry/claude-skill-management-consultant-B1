@@ -53,7 +53,7 @@ Income lost a day: 1.512M ÷ 1,000 × $2.50 = $3,780
 ## 2. Recipe site: sign-up rate from 31% to 24%
 
 **Prompt.** The share of visitors who create an account fell from 31% to 24%. The design team is preparing a new sign-up page. Should they?
-**Data on request.** Unpaid visitors: 80,000 a week, converting at 34% before and after. Paid visitors: 20,000 a week before, 120,000 now.
+**Data on request.** Unpaid visitors: 80,000 a week, converting at 34% before and after. Paid visitors: 20,000 a week before, converting at 19%. Now 120,000, converting at 17.3%.
 
 **Reasoning.** Check mix before touching the page.
 ```calc
@@ -62,16 +62,16 @@ Now: (80,000 × 34% + 120,000 × 17.3%) ÷ 200,000 ≈ 24%
 Paid sign-ups before: 20,000 × 19% = 3,800
 Paid sign-ups now: 120,000 × 17.3% = 20,760
 ```
-**Answer.** The page works as well as ever. The company bought six times as many low-intent visitors. Total sign-ups rose from 31,000 to about 48,000. The real question is whether 17,000 extra paid sign-ups were worth the advertising.
+**Answer.** Nearly all of the fall is mix. Unpaid visitors sign up as before, and paid ones only slightly less. The company bought six times as many low-intent visitors. Total sign-ups rose from 31,000 to about 48,000. The real question is whether 17,000 extra paid sign-ups were worth the advertising.
 **Trap.** Redesigning a page because an average moved.
 
 ## 3. Invoicing tool: Monday activity down 6%
 
 **Prompt.** Weekly active accounts on an invoicing tool look normal, but Mondays are down 6% and Sundays are up. What happened?
-**Data on request.** Started on the last Sunday of October. Only accounts in Europe. No release that week.
+**Data on request.** Started on the last Sunday of March. Only accounts in Europe. No release that week.
 
-**Reasoning.** Two neighbouring days moving in opposite directions, starting when European clocks change, is a sign of time-stamping rather than behaviour.
-**Answer.** Clocks moved back an hour and the data feed kept the summer offset. Early Monday activity is being counted as Sunday. Nothing happened to customers. Store times in a standard zone, convert when displaying, and re-run the affected days.
+**Reasoning.** Two neighbouring days moving in opposite directions, starting when European clocks go forward, is a sign of time-stamping rather than behaviour.
+**Answer.** Clocks moved forward an hour and the data feed kept the winter offset. Early Monday activity is being counted as Sunday. Nothing happened to customers. Store times in a standard zone, convert when displaying, and re-run the affected days.
 **Trap.** Inventing a behavioural story, such as "small firms now invoice on Sundays".
 
 ## 4. Telehealth: consultations down 22%

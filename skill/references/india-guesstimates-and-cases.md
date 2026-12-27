@@ -121,7 +121,7 @@ Trucks a day over 60 days: 10,833 ÷ 60 ≈ 181
 
 ### 1. Handloom cooperative
 **Prompt.** A weavers' cooperative earns ₹150 a saree selling to traders. Should it sell online?
-**Data.** Trader price ₹3,000. Online price ₹5,200. Yarn ₹900, wages ₹1,500, overhead ₹450. Online adds 18% platform fee, ₹180 shipping, ₹500 marketing and ₹56 for returns.
+**Data.** It makes 12,000 sarees a year. Trader price ₹3,000. Online price ₹5,200. Yarn ₹900, wages ₹1,500, overhead ₹450. Online adds 18% platform fee, ₹180 shipping, ₹500 marketing and ₹56 for returns.
 ```calc
 Through traders: 3,000 − 900 − 1,500 − 450 = 150
 Online: 5,200 − 900 − 1,500 − 450 − 5,200 × 18% − 180 − 500 − 56 = 678
@@ -202,7 +202,7 @@ Interest a year: 16.44cr × 11% ≈ 1.81cr
 Cash released at 85 days: 48cr × 40 ÷ 365 ≈ 5.26cr
 Interest saved: 5.26cr × 11% ≈ 0.58cr
 ```
-**Answer.** The business funds its customers. Cutting 40 days would lift profit by about a quarter. Offer 1% off for payment in 45 days, sell the largest export invoices to a bank, and stop stocking slow sizes.
+**Answer.** The business funds its customers. Cutting 40 days would lift profit by about a quarter before any discount. Offer 1% off for payment in 45 days, but only to the slowest payers, since giving it to everyone would cost almost as much as it saves. Sell the largest export invoices to a bank, and stop stocking slow sizes.
 **Trap.** Stretching small suppliers. The law limits how long small firms can be made to wait, and they are the weakest link.
 
 ### 8. Rooms in a temple town
