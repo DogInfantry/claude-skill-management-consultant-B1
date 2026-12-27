@@ -47,7 +47,16 @@ Third-party logistics (3PL) providers and contract logistics operate at 6-10% EB
 
 **Why it matters:** OEE is the single most important operational metric for manufacturing because it directly translates to cost and capacity. A production line with 60% OEE running at full utilization is equivalent to only having 60% of its capacity available—a USD 10M/year facility running at 60% OEE has the effective capacity of a USD 6M facility. Most manufacturing improvement engagements begin with OEE diagnosis: identifying whether the business is primarily constrained by availability (equipment failures), performance (speed), or quality (rework). A facility losing 20% to availability, 5% to performance, and 10% to quality has a very different improvement roadmap than one losing 5% to availability, 15% to performance, and 5% to quality. OEE also provides a clear target for improvement—moving from 65% to 80% OEE increases effective capacity by 23% without capital investment.
 
-**Numeric example [ILLUSTRATIVE]: a batch reactor at the bottleneck.** Planned time = 8,760 h − 760 h annual shutdown = 8,000 h. Availability 0.85 gives 6,800 running hours; performance = ideal 16 h ÷ actual 20 h cycle = 0.80; quality 0.95. OEE = 0.85 × 0.80 × 0.95 = 64.6%, i.e., 6,800 ÷ 20 × 0.95 = 323 good batches a year (check: 323 × 16 h ÷ 8,000 h = 64.6%). SMED on inter-batch cleaning cuts the cycle to 17.8 h (performance ≈ 0.90), preventive maintenance lifts availability to 0.90 and error-proofing lifts quality to 0.97: OEE = 0.90 × 0.90 × 0.97 ≈ 78.5%, about 392 good batches, +21.5% output (+69 batches) with no capex. Output scales with the ratio of OEEs and with 1 ÷ cycle time, so cutting a 20 h cycle to 16 h lifts output 25%, not 20%. Only hours saved at the bottleneck count. Worked drill: `references/case-bank-unconventional.md` (U3).
+**Example [ILLUSTRATIVE]: a bottling line.**
+
+```calc
+Availability: 13 ÷ 16 = 81.25%
+Performance: 20,800 ÷ 24,000 = 86.7%
+OEE: 81.25% × 86.7% × 98% = 69.0%
+Extra output if availability reaches 90%: 90 ÷ 81.25 − 1 = 10.8%
+```
+
+Only time saved at the bottleneck counts. Practice: E2 in `references/case-bank-worked.md`.
 
 ### On-Time In-Full (OTIF) Delivery
 

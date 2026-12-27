@@ -333,6 +333,6 @@ M&A success in TMT varies; cultural integration and retention of talent is often
 - **Regional content and live sports** are the main share drivers; regional-language originals cost far less per viewing hour than global tentpole titles.
 - **Regulation:** streaming content falls under a self-regulatory code with no pre-certification, plus age-rating and grievance-redress duties (verify current rules). This is lighter than "strict censorship", but content risk remains.
 - **Spine [ILLUSTRATIVE]:** 10M paying subscribers × (₹150 ARPU − ₹50 variable cost) × 12 = ₹1,200 crore contribution against ₹1,500 crore a year of content, technology and marketing, which is a ₹300 crore loss. Break-even needs ₹1,500 crore ÷ (₹100 × 12) = 12.5M paying subscribers.
-- **Error fixed:** "profit = market size (₹) × share × ARPU − fixed costs" → a rupee market size times ARPU double-counts value, and the formula drops variable content and distribution costs; use subscribers × (ARPU − variable cost per subscriber) − fixed costs.
+- **Common slip:** multiplying a market size in rupees by ARPU, which counts value twice. Start from subscribers.
 - **Aha:** in a low-ARPU market, the economics turn on content cost per subscriber and bundling, not on the headline subscriber count. Entry through a telco distribution partnership usually beats building reach alone.
 

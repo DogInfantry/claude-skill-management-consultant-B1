@@ -11,7 +11,7 @@
 
 ---
 
-**TL;DR:** Install this skill and your AI assistant (Claude, Codex, Gemini, Copilot, Ollama, or any other LLM) works like an MBB-grade management consultant, coaching you through case interviews, applying strategy frameworks, sizing markets, and turning messy business problems into board-ready answers. 138 reference modules distilled from public consulting knowledge. Free and open-source; contributions welcome.
+**TL;DR:** Install this skill and your AI assistant (Claude, Codex, Gemini, Copilot, Ollama, or any other LLM) works like an MBB-grade management consultant, coaching you through case interviews, applying strategy frameworks, sizing markets, and turning messy business problems into board-ready answers. 137 reference files, with every practice calculation machine-checked. Free and open-source; contributions welcome.
 
 ---
 
@@ -30,13 +30,13 @@ Works in any other AI agent too: **Codex, GitHub Copilot, Gemini, Cursor, and Ol
 
 ## What Is This?
 
-The **MBB Management Consultant AI Skill** is a structured knowledge system that installs into your AI assistant (Claude, Codex, Gemini, GitHub Copilot, Ollama, and more), giving it the cognitive architecture of a senior strategy consultant. It is not a simple prompt; it is 138 reference modules, organized around 5 knowledge pillars, covering every dimension of consulting work from MECE issue trees and Pyramid Principle communication to M&A due diligence, GenAI enterprise strategy, and case interview coaching.
+The **MBB Management Consultant AI Skill** is a structured knowledge system that installs into your AI assistant (Claude, Codex, Gemini, GitHub Copilot, Ollama, and more), giving it the cognitive architecture of a senior strategy consultant. It is not a simple prompt; it is 137 reference modules, organized around 5 knowledge pillars, covering every dimension of consulting work from MECE issue trees and Pyramid Principle communication to M&A due diligence, GenAI enterprise strategy, and case interview coaching.
 
 Unlike generic AI prompts, this skill:
 - Applies **hypothesis-driven thinking**: forms a point of view before gathering data
 - Structures every problem **MECE** (Mutually Exclusive, Collectively Exhaustive)
 - Leads every output with the **governing thought** (Pyramid Principle)
-- Draws from **10+ industry reference files** and 138 deep-knowledge modules
+- Draws from **10+ industry reference files** and 137 deep-knowledge modules
 - Follows the **MBB operating model**: Frame → Structure → Analyse → Synthesise → Deliver
 
 **Compatible with:** Claude (Code, Free, Pro, Teams), OpenAI Codex, Google Gemini, GitHub Copilot, Cursor, Ollama (local models), and any other LLM you can paste context into.
@@ -53,24 +53,24 @@ flowchart LR
     D --> E["4. Synthesise"]
     E --> F["5. Deliver"]
 
-    B -.->|reads| G[("138 Reference Files")]
+    B -.->|reads| G[("137 Reference Files")]
     C -.-> G
     D -.-> G
     E -.-> G
     F -.->|"Board-ready output"| H["✅ Client Value"]
 ```
 
-> **Frame → Structure → Analyse → Synthesise → Deliver.** Every problem flows through the same consulting operating system, drawing from 5 knowledge pillars and 138 reference modules.
+> **Frame → Structure → Analyse → Synthesise → Deliver.** Every problem flows through the same consulting operating system, drawing from 5 knowledge pillars and 137 reference modules.
 
 ---
 
 ## Knowledge Architecture
 
-The 138 reference files are organized across five knowledge pillars:
+The 137 reference files are organized across five knowledge pillars:
 
 ```mermaid
 mindmap
-  root((138 Reference Modules))
+  root((137 Reference Modules))
     Problem-Solving
       MECE Issue Trees
       Hypothesis Trees
@@ -119,9 +119,9 @@ mindmap
 
 ## What This Is
 
-This repository contains a consulting knowledge base for AI assistants: [Claude](https://claude.ai), OpenAI Codex, Google Gemini, GitHub Copilot, Ollama, and any other LLM. When installed, it gives the assistant a structured senior-consultant workflow, built around MBB-style problem-solving and communication patterns built by distilling publicly available MBB frameworks, case prep resources, and consulting methodology into a single knowledge base.
+This repository contains a consulting knowledge base for AI assistants: [Claude](https://claude.ai), OpenAI Codex, Google Gemini, GitHub Copilot, Ollama, and any other LLM. When installed, it gives the assistant a structured senior-consultant workflow, built around established problem-solving, analysis and communication methods.
 
-This is not a simple prompt. It is a structured knowledge system with 138 reference files covering every dimension of consulting work, from MECE issue trees and Pyramid Principle communication to due diligence, post-merger integration, GenAI enterprise strategy, and case interview coaching.
+This is not a simple prompt. It is a structured knowledge system with 137 reference files covering every dimension of consulting work, from MECE issue trees and Pyramid Principle communication to due diligence, post-merger integration, GenAI enterprise strategy, and case interview coaching.
 
 **It is completely free.**
 
@@ -192,7 +192,7 @@ flowchart TD
 
 ## Knowledge Sources & IP Notice
 
-This project contains **no proprietary, confidential, or insider material** from any consulting firm or client engagement. Everything here is derived from publicly available sources only.
+This project contains **no proprietary, confidential, or insider material** from any consulting firm or client engagement. Practice cases are scenarios written for this library, and illustrative figures are labelled.
 
 **What this knowledge base does NOT contain:**
 
@@ -228,11 +228,11 @@ management-consultant-claude-skill/
 ├── README.md                    <- You are here
 ├── INSTALL.md                   <- Step-by-step setup guide
 ├── FRAMEWORKS.md                <- Complete consulting frameworks reference
-├── CASE-STUDIES.md              <- 3 worked case examples with full solutions
+├── CASE-STUDIES.md              <- 5 worked case examples with full solutions
 │
 └── skill/
     ├── SKILL.md                 <- The main skill definition (install this)
-    └── references/              <- 138 deep-knowledge reference files
+    └── references/              <- 137 deep-knowledge reference files
         ├── frameworks.md
         ├── case-interview.md
         ├── guesstimation.md
@@ -374,14 +374,14 @@ This skill is built for active practice, not just passive reading.
 
 | File | Use it for |
 |------|------------|
-| [`case-practice-index.md`](./skill/references/case-practice-index.md) | Every case and drill indexed by sector, case type and difficulty, plus a four-week practice ladder. Start here. |
-| [`case-type-cheat-sheets.md`](./skill/references/case-type-cheat-sheets.md) | One-page cards for profitability, market entry, new product, pricing, M&A and growth cases |
-| [`practice-cases-quantified.md`](./skill/references/practice-cases-quantified.md) | 19 worked cases: issue tree, math shown, recommendation, coaching notes |
-| [`case-bank-worked.md`](./skill/references/case-bank-worked.md) | 47 compact drills across profitability, entry, pricing, deals and operations |
-| [`case-bank-unconventional.md`](./skill/references/case-bank-unconventional.md) | Prompts no standard framework fits (hiring funnel, OEE, chatbot savings, and more) |
-| [`guesstimate-drill-bank.md`](./skill/references/guesstimate-drill-bank.md) | 35 guesstimates by method, each with a sanity anchor |
-| [`case-cracking-drills.md`](./skill/references/case-cracking-drills.md) | Fast math, exhibit reading, 90-second structures, error hunts |
-| [`product-rca-casebank.md`](./skill/references/product-rca-casebank.md) / [`product-sense-casebank.md`](./skill/references/product-sense-casebank.md) | PM and analyst rounds: metric-drop root cause, product design, experiments |
+| [`case-practice-index.md`](./skill/references/case-practice-index.md) | Start here. Every case by type, sector and level, with a four-week plan |
+| [`case-bank-interview-classics.md`](./skill/references/case-bank-interview-classics.md) | 12 mock-interview cases with data held back for the interviewer |
+| [`practice-cases-quantified.md`](./skill/references/practice-cases-quantified.md) | 12 longer cases where the numbers change the answer |
+| [`case-bank-worked.md`](./skill/references/case-bank-worked.md) | 24 short cases, one idea each |
+| [`case-bank-unconventional.md`](./skill/references/case-bank-unconventional.md) | 8 cases on people, public services, technology and impact |
+| [`guesstimate-drill-bank.md`](./skill/references/guesstimate-drill-bank.md) | 24 estimates by method |
+| [`case-cracking-drills.md`](./skill/references/case-cracking-drills.md) | Quick math, charts, structures, spotting errors |
+| [`product-rca-casebank.md`](./skill/references/product-rca-casebank.md) and [`product-sense-casebank.md`](./skill/references/product-sense-casebank.md) | Product and analyst rounds |
 
 **For self-study and groundwork:**
 - Work through the 5 case studies in [CASE-STUDIES.md](./CASE-STUDIES.md) before attempting live cases
@@ -440,7 +440,7 @@ See **[CASE-STUDIES.md](./CASE-STUDIES.md)** for 5 fully worked cases. Each incl
 | **The Falling Star** | Profitability | $800M specialty beverage company, margins declining 3 years running | Issue tree, cost/revenue disaggregation, root cause identification |
 | **New Frontier** | Market Entry | European athletic apparel brand evaluating US expansion | Market sizing, 3C's, entry mode selection, go/no-go recommendation |
 | **The Big Question** | Market Sizing | PE fund sizing the US pet insurance market for acquisition due diligence | Bottom-up sizing, TAM/SAM/SOM, assumption stress-testing |
-| **The Compounder's Dilemma** | Capital Allocation (real engagement) | Listed hospital group balancing bed expansion, digital burn and shareholder returns | SCQA, trilemma framing, board-ready recommendation |
+| **The Compounder's Dilemma** | Capital allocation (independent analysis of a listed company) | Listed hospital group balancing bed expansion, digital burn and shareholder returns | SCQA, trilemma framing, board-ready recommendation |
 | **The Leverage Ceiling** | PE / LBO | Mid-market fund testing an 8.0x buyout against a 25% IRR, 3.0x MOIC hurdle | Returns math, value-creation levers, price and leverage limits |
 
 
@@ -455,7 +455,7 @@ No on both. It's model-agnostic: Claude, Codex, Gemini, Copilot, Ollama, or any 
 No. This is an independent, open-source project. "McKinsey-style" and "MBB" are used descriptively, referring to a publicly understood standard of consulting practice. There is no affiliation with or endorsement from any firm.
 
 **Q: What makes this different from just prompting an LLM to "think like a consultant"?**
-A prompt gives the model a behavioral instruction. This skill gives it a 138-file knowledge system (specific frameworks, case interview formats, industry metrics, and analytical tools) that it actively references during problem-solving. The depth and consistency of output is qualitatively different.
+A prompt gives the model a behavioral instruction. This skill gives it a 137-file knowledge system (specific frameworks, case interview formats, industry metrics, and analytical tools) that it actively references during problem-solving. The depth and consistency of output is qualitatively different.
 
 **Q: Can I use this for real client work?**
 Yes. The skill is designed for real problem-solving, not just practice. Many frameworks (issue trees, profitability analysis, market sizing, org design) apply directly to live business problems. That said, always exercise professional judgment: the AI's output is a thinking tool, not professional advice.

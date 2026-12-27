@@ -4,9 +4,9 @@ Deep, partner-level knowledge of India's major promoter-led business groups (the
 
 **Why houses, not just companies.** In India, a disproportionate share of formal-sector profit, capital, and political access sits inside a dozen family-controlled groups. Reading a listed subsidiary in isolation misses the parent's cross-subsidy, capital-allocation logic, brand umbrella, and succession politics. You reason better when you hold the whole house.
 
-### Naming & discretion
+### About the figures
 
-This file is **named-company intelligence** — profiling Tata, Reliance, Adani, and the rest by name is the entire point, exactly as the sector-vertical files name real firms. That is a **different lane** from the *Source Discretion* rule in `SKILL.md`, which governs the provenance of practice cases and guesstimates. Keep the two straight: name houses freely here and in industry analysis; never attribute a practice case to a source. Figures (market caps, revenues, headcount) drift — treat all financials here as **approximate, directional benchmarks**, label anything you extrapolate as `[ILLUSTRATIVE]`, and refresh hard numbers before quoting them to a client.
+Market values, revenues and headcounts move. Treat them as approximate, label anything extrapolated `[ILLUSTRATIVE]`, and refresh before quoting to a client.
 
 ---
 

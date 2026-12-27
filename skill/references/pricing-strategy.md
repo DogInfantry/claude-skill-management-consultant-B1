@@ -73,13 +73,13 @@ Per new belt:
 
 **Setting the price inside the range.** Cost floor (unit cost $7,000) < reference ($10,000) < price < EVC ($19,750). Pricing *at* EVC leaves the customer no reason to switch. A new entrant typically captures 30–60% of the differentiation value. At **$15,000**, the supplier takes ~51% ($5,000 of the $9,750) and the customer saves $4,750 a belt, which is $9,500 (≈18%) off the 36-month total cost of $54,000. That saving is the sales story.
 
-**Error fixed:** "The belt lasts 50% longer, so it is worth 50% more: $15,000" -> that is only the life-adjusted reference. Adding avoided changeovers, energy and switching cost gives an EVC of **$19,750**. (Candidates compare purchase prices instead of total cost over an equal horizon. The largest value is often avoided downtime, not the product.)
+**Common slip.** Pricing on life alone. A belt that lasts 50% longer is worth more than 50% extra once avoided changeovers and energy are counted.
 
 **Aha.** EVC differs by segment because the differentiation drivers do. A site that runs 24/7 loses far more per changeover than a single-shift site, so one list price either under-prices the first or prices the second out. Use the EVC drivers to set segment prices or value-based tiers.
 
 **Trap.** Building EVC from the supplier's view of product benefits instead of the customer's P&L, and forgetting negative differentiation (switching cost, new-supplier risk). Also check that the claimed benefit exists in use. A "longer life" is worth nothing if the customer replaces the product on a fixed schedule anyway.
 
-For a full B2B case with the three-lens triangulation, landed cost and channel margin, see Case 15 in `references/practice-cases-quantified.md`. For drill-length pricing cases, see Part C of `references/case-bank-worked.md`.
+For drill-length pricing cases, see Part C of `references/case-bank-worked.md`. For a B2B pricing-unit case, see case 7 in `references/case-bank-interview-classics.md`.
 
 ---
 
@@ -138,82 +138,66 @@ Bundling combines multiple offerings at a discount to list — increases perceiv
 
 ## Scarcity and Auction Pricing
 
-When supply is fixed and tiny and buyers' willingness to pay is wide and hard to observe, a posted price is a guess that is either too low (the seller forgoes surplus, and a resale market captures it) or too high (the product goes unsold). Auctions let buyers reveal what the product is worth. Typical cases are inaugural or limited-edition goods, landing slots, spectrum, prime real estate and one-off luxury experiences.
+When supply is small and fixed, and buyers differ widely in what they would pay, a list price is a guess. Too low and resellers take the gain. Too high and the item sits unsold.
 
-**Run the capacity and demand checks before choosing a mechanism.** Worked example [ILLUSTRATIVE]: a private operator flies a 10-seat luxury space round trip (3 premium, 7 standard seats). A flight takes 24 hours, followed by 48 hours of turnaround maintenance.
+**Three checks first**
+1. How many people could and would buy, compared with the number for sale?
+2. What truly limits supply: cost, capacity or choice?
+3. Do buyers want attention or privacy?
 
+**Choosing the method**
+
+| Situation | Use |
+|---|---|
+| Few items, buyers influenced by each other | Open auction |
+| Buyers want privacy, or one buyer scares off others | Sealed bids |
+| Several identical items | One clearing price for all winners |
+| Many items, modest spread in value | List price with deposits and a waiting list |
+| Few serious bidders | Any of these, with a reserve price |
+
+**Worked example [ILLUSTRATIVE].** A distillery releases 40 casks a year. At £20,000 they sell out in an hour, and some are resold for twice that.
+
+```calc
+Interested buyers: 6,000 × 4% = 240
+Buyers per cask: 240 ÷ 40 = 6
+Income at the list price: 40 × 20,000 = 800,000
+Ten casks at auction, thirty at a new list price: 10 × 38,000 + 30 × 24,000 = 1,100,000
 ```
-Capacity:  8,760 h ÷ (24 + 48) h           ≈ 121 flights/yr at most
-Plan:      12 flights/yr                     → one flight per ~730 h (≈30 days);
-           the binding constraint (launch windows, crew, licensing) must be stated
-Posted-price anchor: 3 × $20M + 7 × $2M      = $74M per flight
-           × 12 flights                      = $888M/yr; 36 premium + 84 standard seats
-Cost floor: ($10M vehicle amortisation + $15M operating) ÷ 10 seats = $2.5M/seat average
 
-Demand pool (premium): a $20M seat at ≤5% of net worth → ≥ $400M net worth
-           ~6,000 such individuals × 3% interested and medically eligible ≈ 180 buyers
-           at 36 seats/yr → ~5 years of demand; at 121 flights (363 seats/yr) → ~6 months
-Demand pool (standard): $2M at ≤5% → ≥ $40M net worth; ~150,000 × 1% ≈ 1,500 buyers
-           at 84 seats/yr → ~18 years
-```
+Auction the ten most distinctive casks to learn what the best buyers will pay. Use that to set a higher list price for the rest, and keep a share for long-standing members. Set the reserve at the list price, not at cost.
 
-Demand, not turnaround, is the binding constraint for the premium class. Ration flights to protect scarcity. Note also the class economics: three premium seats at a $15M floor raise $45M, which is 1.8× the full flight cost. Standard seats then earn pure contribution, so their price should follow willingness to pay, not allocated cost.
+**Insight.** Scarcity pricing starts with counting buyers, not costs.
 
-**Mechanism design:**
-- **Class-based tiers.** Auction only the class with few units and the widest spread in willingness to pay (premium seats, the inaugural flight, seat number one). Sell the deeper class at a posted price with deposits and a waitlist.
-- **Ascending (open) auction.** Use it when bidders' values are interdependent, as with status goods, where each bidder's value rises with others' visible interest. Public bidding lifts the price and creates a published anchor for later posted prices. The winner pays roughly the second-highest valuation.
-- **Sealed-bid (first-price) auction.** Use it when bidders want discretion, when a dominant bidder would deter others from entering an open auction, or when collusion is a risk. Risk-averse bidders bid closer to their true value in a first-price sealed auction.
-- **The theory baseline.** With independent private values and risk-neutral bidders, formats yield the same expected revenue (revenue equivalence). Choose the format by which of those assumptions fails.
-- **Reserve price.** Set it at the higher of the cost floor and the posted price you could otherwise get, never at cost alone. It matters most when bidders are few. With two serious bidders valuing a seat at $30M and $16M, an ascending auction clears at ~$16M. A $22M reserve lifts that to $22M (+$6M), at the risk of no sale if the top value falls below the reserve.
-- **Several identical units.** A uniform price (all winners pay the highest losing bid) encourages truthful bidding. Pay-as-bid extracts more when bidders shade little but invites shading.
-
-**Error fixed:** "At $10,000 an hour, saving two weeks of travel justifies a $15–25M seat" -> 2 weeks × 24 h × $10,000 = **$3.36M**, far below the price. (For a once-in-a-lifetime experience, time saved is the wrong value driver. Status, experience and scarcity drive willingness to pay, and the benchmarks, a ~$0.45M suborbital hop and a $50M+ multi-day orbital mission [ILLUSTRATIVE], frame it.)
-
-**Error fixed:** "A $20M premium seat is half the $50M orbital benchmark" -> half is $25M; $20M is **40%**. And "24-hour flights with 48-hour turnaround allow about 12 flights a year" -> the turnaround allows ~**121**; 12 needs a stated constraint.
-
-**Aha.** Scarcity pricing is a demand-pool problem, not a cost problem. Count the buyers who can afford the seat, divide by the seats sold a year, and ration supply so the queue lasts. Then let an auction find the top of the distribution.
-
-**Trap.** Offering early-bird discounts on a product whose demand exceeds supply. That just transfers surplus to the first buyers. Use non-refundable deposits and prices that rise as seats fill.
+**Trap.** Early-bird discounts on something that sells out anyway.
 
 ---
 
-## Access and Tiered Pricing in Emerging Markets
+## Access and Tiered Pricing
 
-When the objective is broad access, typically for patented medicines, vaccines, seeds or essential technology in low- and middle-income markets, price is set by tier and channel, not by one global value calculation. The economics follow Ramsey logic: recover common costs such as R&D from the markets least sensitive to price (high-income), and price the most price-sensitive tiers towards marginal cost plus a contribution.
+Some products should reach people who cannot pay the main price: vaccines, essential medicines, seeds, learning software. Charge each group what fits its means, recover shared costs from those who can pay, and stop cheap supply leaking back.
 
-**Design the tiers:**
-- **Segment by ability to pay** (income group, or GNI per capita bands), not by geography alone. Set the reference for each tier from what the payer buys today (e.g., the annual cost of the incumbent regimen).
-- **Tier floor = marginal cost** (COGS + distribution). Anything above it contributes to R&D recovery, which is judged across all tiers over the remaining exclusivity window.
-- **Channels.** Serve upper-middle-income markets through private branded sales. Serve lower-middle-income markets through government tenders, and low-income markets through donor-funded pooled procurement, often with multi-year volume commitments that de-risk uptake.
-- **Voluntary licensing.** License generic makers to supply the lowest tier for a royalty. The originator gives up margin it would barely earn there, gains speed and volume, and removes the case for a compulsory licence.
-- **Compulsory-licensing risk.** A government can authorise generic production without the patent holder's consent on public-health grounds. The incentive grows with the gap between the tender price and the generic cost. A licence in one market also sets a precedent and invites reference pricing in higher tiers.
-- **Leakage controls.** Use differentiated packs, controlled distribution and confidential net prices, so low-tier product does not flow back into high-price markets and high-income payers do not reference low-tier prices.
-- **Protection is territorial.** Exclusivity comes from patents and regulatory data protection filed in each market. The patent term runs from filing, not grant, so check the remaining years before fixing the recovery window.
+**Design rules**
+- Group by ability to pay, not only by country.
+- The lowest price should cover the cost of making and delivering one more unit.
+- Match the channel to the group: private sale, government tender, donor purchase or a licence to a local maker.
+- Limit leakage with different packs, controlled distribution and confidential net prices.
+- Remember that a government may respond to a high price by licensing a local producer or by quoting your low price elsewhere.
 
-**Worked tier check [ILLUSTRATIVE]: once-yearly patented therapy, marginal cost $4 per dose.**
+**Worked example [ILLUSTRATIVE].** A firm sells a poultry vaccine that costs $0.35 a dose. Large farms buy 4M doses at $1.80. A government would buy 10M doses for smallholders. A local maker could supply 12M more under licence at $0.45, paying 6%.
 
-```
-Tier / channel                           Patients   Price    Contribution/yr
-Upper-middle income, private branded       0.5M     $400     0.5M × $396 = $198M
-Lower-middle income, government tender     3.0M     $40      3.0M × $36  = $108M
-                                           (or)     $15      3.0M × $11  =  $33M
-Low income, voluntary licence to generics 10.0M     $8 generic × 5% royalty = $4M
-
-Compulsory-licence (CL) incentive in the tender tier (local generic supply at $6/dose):
-  at $40: budget $120M vs $18M → government saves $102M/yr → P(CL) ≈ 60%
-  at $15: budget  $45M vs $18M → saves $27M/yr            → P(CL) ≈ 10%
-  If CL happens: tender contribution → 0, and precedent halves the private tier (−$99M)
-
-Expected contribution/yr
-  at $40: $198M − 60% × $99M + 40% × $108M + $4M = $185.8M
-  at $15: $198M − 10% × $99M + 90% × $33M  + $4M = $221.8M   → $15 wins by $36M/yr
+```calc
+Large farms: 4M × (1.80 − 0.35) = 5.8M
+Government at $0.60: 10M × (0.60 − 0.35) = 2.5M
+Licence income: 12M × 0.45 × 6% = 324k
+Government at $0.90 if it accepts: 10M × (0.90 − 0.35) = 5.5M
+Expected at $0.90 with a 50% chance it backs a local rival: 50% × 5.5M − 50% × 20% × 5.8M = 2.17M
 ```
 
-**Error fixed:** "Price the tender tier at $40 because it earns $108M against $33M at $15" -> **$15** maximises expected contribution across tiers ($221.8M vs $185.8M) once the compulsory-licence probability and its spillover to the private tier are priced in. (Candidates optimise each tier in isolation. The tiers are linked through licensing precedent and reference pricing.)
+At $0.90 the firm might also lose a fifth of its large-farm sales to the new rival. The lower price earns more on average and protects the main market.
 
-**Aha.** In access pricing the constraint is not willingness to pay but **policy tolerance**. The sustainable price in each tier is the highest one that does not trigger a compulsory licence, diversion or reference-pricing contagion. R&D is recovered from the portfolio of tiers, above all the high-income markets, not from each tier's own price.
+**Insight.** The limit is what the buyer's government will tolerate, not what the buyer would pay.
 
-**Trap.** Building one "emerging-market price" from R&D ÷ doses. That ignores marginal cost, the time value of money, the remaining patent life, uptake ramps, and the fact that tenders and donors, not patients, are the payers. For the full recovery-floor arithmetic (epidemiological funnel, discounted doses, tier cross-subsidy), see Case 14 in `references/practice-cases-quantified.md`.
+**Trap.** Setting one "emerging-market price" by dividing development cost by doses. That cost is recovered across all groups, mainly the richest.
 
 ---
 

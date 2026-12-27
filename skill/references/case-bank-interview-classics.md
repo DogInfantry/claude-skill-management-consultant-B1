@@ -1,274 +1,408 @@
-# Case Bank — Interview Classics (Practice Menu + Worked Exemplars)
+# Interview Case Set
 
-A curated bank of the **classic interview-case archetypes** that recur across published MBA casebooks and firm prep materials — re-engineered into native structure and rewritten in this skill's own voice. This is the *interview-flavoured* companion to `case-bank-worked.md` (compact sector drills) and `practice-cases-quantified.md` (a few full-length, deeply worked cases). Where those emphasise real-world business texture, this file preserves the **feel of a live interview case** — the evocative one-line prompt, the firm's house style, the single exhibit, the "so what" at the end.
+Twelve complete cases for mock interviews. Each one separates what the candidate hears from what the interviewer holds back.
 
-**Sourcing & taste.** Case names and sectors are kept deliberately vivid (Army Hotel, Burger Palace, Elena's Electronics, Knight Perfumes) because that flavour is the point — a bland "Company X in Industry Y" teaches nothing about reading a real prompt. Firm-style tags (McKinsey-style, BCG-style, Bain-style, etc.) are kept as *descriptors of interview format and difficulty*, not claims of affiliation. All figures are **[ILLUSTRATIVE]** — demonstrative anchors, not real data. Nothing here is proprietary firm IP; these are widely-circulated public archetypes distilled into original worked form.
+All figures are `[ILLUSTRATIVE]`. Score with `case-facilitation-and-scoring.md`. Shorter drills: `case-bank-worked.md`. Longer cases: `practice-cases-quantified.md`.
 
-**How to use.** As a candidate: read only the **Prompt**, structure it cold, then check yourself against **Structure → Spine → Aha → Trap**. As an interviewer/coach: give only the Prompt, release each data point when the candidate asks for the right node, and grade against `case-facilitation-and-scoring.md`. Reason *from* these patterns — don't recite them.
+## Contents
+| # | Case | Type | Sector | Level |
+|---|---|---|---|---|
+| 1 | [Night Ferry](#1-night-ferry) | Profitability | Transport | Core |
+| 2 | [Full but Poorer](#2-full-but-poorer) | Profitability | Logistics | Advanced |
+| 3 | [One More Town](#3-one-more-town) | Profitability | Business services | Core |
+| 4 | [Quiet Walls](#4-quiet-walls) | Market entry | Building materials | Core |
+| 5 | [Vet on Wheels](#5-vet-on-wheels) | New service | Animal health | Advanced |
+| 6 | [Gallery in Your Ear](#6-gallery-in-your-ear) | Pricing | Culture | Core |
+| 7 | [Pallets That Linger](#7-pallets-that-linger) | Pricing | Logistics | Advanced |
+| 8 | [Two Bakeries](#8-two-bakeries) | Acquisition | Food | Advanced |
+| 9 | [Harbour Software](#9-harbour-software) | Investment | Software | Advanced |
+| 10 | [Fourteen Days](#10-fourteen-days) | Operations | Consumer durables | Core |
+| 11 | [High Water](#11-high-water) | Public sector | Government | Core |
+| 12 | [Kelp](#12-kelp) | Sizing and investment | Agriculture | Core |
 
-Pairs with: `case-types.md` (framework selection), `case-pattern-library.md` (archetypes), `case-cracking-drills.md` (math, exhibit, structuring drills), `case-facilitation-and-scoring.md` (interviewer mode + rubric), `structured-case-approach.md` (the "isolate before you explain" move).
+## How to run a case
 
----
-
-## The Practice Menu — a case universe by type
-
-A working menu of interview-classic prompts, organised by case type with an industry and a house-style/difficulty tag. Difficulty: ● easy · ●● medium · ●●● hard (weighted to structure + quant + creativity). Pull one, structure it, then build the full case live — most have a canonical crack noted in the exemplars below or in the sibling files.
-
-### Market Entry / New Market
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| Army Hotel — should a PE-backed operator run hotels on army bases? | Hospitality | McKinsey-style | ●● |
-| Burger Palace — enter a new country's QSR market? | Restaurants / F&B | Candidate-led | ●● |
-| Hawaiian Smoothies — launch a smoothie chain in a new region | F&B | BCG-style | ●● |
-| GreenShield Health Insurance — enter a new insurance segment | FS / Insurance | Strategy&-style | ●● |
-| Electro Chargers — EV-charging network entry | Automotive / Infra | Candidate-led | ●● |
-| Coolant Co. — enter an adjacent electronics category | Consumer electronics | Interviewer-led | ●● |
-| Retirement Apartment Complexes — enter senior-living real estate | Real estate | — | ●●● |
-
-### Profitability / Turnaround
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| Breast Cancer Surgery — falling hospital-service margin | Healthcare | LEK-style | ● |
-| Contact Lenses — declining product-line profit | Consumer products | McKinsey-style | ●● |
-| Electric Utility — regulated-utility profit squeeze | Energy | McKinsey-style | ●● |
-| German Telecom — carrier margin erosion | Telecom | BCG-style | ●● |
-| Knight Perfumes — men's-fragrance profit decline (US, e-comm) | CPG | Interviewer-led | ●● |
-| Bank Co. — Midwest retail-bank profit decline | FS | Interviewer-led | ●● |
-| Sueño Mattress — mattress-maker margin loss | Consumer products | KPMG-style | ● |
-| Race to the Bottom — airline profitability under fare war | Airlines | Candidate-led | ●● |
-| Provision Squeeze — Indian private bank: fees down, provisions up | FS / Banking | Interviewer-led | ●●● |
-
-### Growth / Revenue
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| Cleaning Products — 3-year growth strategy | Consumer products | McKinsey-style | ● |
-| Finance Co — grow a lending book | FS | Bain-style | ●●● |
-| Pharmaceutical Rare Disease — grow an orphan-drug franchise | Pharma | BCG-style | ●●● |
-| Happy Bellies — baby-food revenue growth | CPG | Interviewer-led | ●●● |
-| Smart Cards — grow a payments-card business | TMT | McKinsey-style | ●● |
-
-### M&A / Investment Decision
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| Coffee and Tea Apparel — should two brands merge? | Retail / Apparel | Deloitte-style | ●● |
-| Linda's Great Burgers — acquire a rival chain? | F&B | McKinsey-style | ●● |
-| Cruise Line Acquisition — buy a cruise operator? | Travel | BCG-style | ●●● |
-| Deepwater Inc. — greenlight an offshore-energy project? | Energy | — | ●●● |
-| Lola Lo's Zoo — invest in a new attraction? | Entertainment | — | ●●● |
-| Apache Helicopter — make-or-invest in a defence line? | Industrial / Defence | — | ●●● |
-| Smart Radiators — acquire a smart-home maker? | Consumer electronics | Candidate-led | ●● |
-| Stuck-in-the-Middle Airline — PE buy-and-fix of a mid-cost Indian carrier | Airlines | Interviewer-led | ●●● |
-| Premium Brand Sunset — full-service carrier absorbs a premium JV airline | Airlines | Interviewer-led | ●● |
-
-### Pricing / Revenue Management
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| New Vaccine — price a novel vaccine at US launch | Pharma | LEK-style | ●● |
-| Lost Patent — defend revenue as a drug goes off-patent | Pharma | ATK-style | ●●● |
-
-### Operations / Non-traditional
-| Case | Industry | Style | Diff |
-|---|---|---|---|
-| Heavy Attrition — fix frontline turnover | Healthcare | ZS-style | ● |
-| White Boards — insource vs. outsource a component | Durable goods | Bain-style | ●● |
-| Katrina — non-profit disaster-response design | Non-profit | BCG-style | ●● |
-| Avalon Education Policy — design a national education policy | Public sector | Interviewer-led | ●● |
-| Jurassic Vale — size & assess a theme-park concept | Entertainment | Candidate-led | ●● |
-| Lux Rides — unconventional luxury-mobility problem | Automotive / Luxury | Candidate-led | ●●● |
+1. Read the **Prompt** and stop. Do not mention the case type.
+2. Give a line from **Interviewer data** only when the candidate asks for it or clearly needs it to move on.
+3. Compare their structure with **Structure**. A different tree that covers the problem is fine.
+4. Let them work the **Numbers** aloud. Correct a slip only if it would waste the rest of the case.
+5. Ask for a 30-second recommendation, then compare with **Close**.
+6. A case is used up once the answer has been shown. Re-test with a new one.
 
 ---
 
-## Worked Exemplars
+## 1. Night Ferry
 
-Seventeen fully cracked cases spanning every type above. Format: **Prompt** (what the candidate hears) → **Clarify** (the 2–3 questions that actually matter) → **Structure** (the tailored tree) → **Spine** (the quantified/logical crack) → **Aha** (the insight that closes it) → **Trap** (what sinks most candidates). Numbers are **[ILLUSTRATIVE]**.
+**Prompt.** Our client runs one overnight ferry between two ports, 350 crossings a year. Yearly profit has dropped by about €1.8M in two years, although cabins are fuller than ever. The owner wants to know why and what to do.
 
-### 1. Army Hotel — Market Entry (Hospitality, McKinsey-style, ●●)
-**Prompt.** A private-equity firm can win a concession to build and run hotels on military bases, serving families visiting enlisted personnel. Should they take it?
-**Clarify.** What's the investor's return bar and horizon? Is demand (visitor volume) contracted or open-market? Who bears the build cost — us or the base?
-**Structure.** Two-fold investor lens: (1) **standalone attractiveness** — market size × our capturable share × unit economics; (2) **fit & risk** — concession terms, exit, base-closure risk. Entry-profitability tree: `Revenue (rooms × occupancy × ADR) − Cost (build/amortised + run) vs. hurdle IRR`.
-**Spine.** Demand is unusually *predictable and captive* — visitors come for a fixed reason to a fixed place with few substitutes near base. Anchor occupancy off enlisted headcount × visit frequency × length of stay; benchmark ADR to a mid-tier chain (e.g. a Hampton Inn at ~$75/night [ILLUSTRATIVE]). The swing variable is **concession length vs. payback period** — a 10-year concession against a 12-year payback kills it regardless of demand.
-**Aha.** A captive, low-substitute demand pool makes revenue forecastable; the deal lives or dies on **concession terms and exit**, not on demand risk.
-**Trap.** Sizing the market beautifully, then never pressure-testing whether the concession outlasts the payback.
+**Interviewer data**
+- Cabins: 200. Occupancy 82% then, 84% now. Revenue per cabin €165 then, €168 now.
+- Freight deck: 1,800 lane metres. Fill 78% then, 61% now. Price €14 per lane metre, unchanged.
+- Fuel per crossing: €21,000 then, €23,000 now. Other costs flat.
+- If asked what changed: departure moved from 20:00 to 22:30 last year, because passengers preferred it.
 
-### 2. Burger Palace — Market Entry (QSR, candidate-led, ●●)
-**Prompt.** A domestic burger chain wants to enter a new country. Go or no-go?
-**Clarify.** Objective — profit, footprint, or strategic beachhead? Entry mode open (own vs. franchise vs. JV)? Time horizon?
-**Structure.** 3C-into-entry: **Country/Customer** (market size, taste fit, income, existing QSR penetration) · **Competition** (incumbents, local chains, real-estate scarcity) · **Company** (right to win — brand, supply chain, capital) → **Entry mode & economics**.
-**Spine.** Market = eating-out occasions × QSR share × burger share × spend × our capturable share. The decisive node is usually **local taste/format fit and supply chain**, not raw market size — a huge market you can't serve profitably (cold chain, local beef norms) is a no.
-**Aha.** Entry is a *right-to-win* question, not a *market-size* question; a smaller market you can dominate beats a giant one you can only rent share in.
-**Trap.** Declaring "big market → enter" without an entry-mode and unit-economics check.
+**Structure.** Profit per crossing = cabins + freight + onboard spend − fuel − fixed. Compare each line before and after, then explain the one that moved.
 
-### 3. Contact Lenses — Profitability (Consumer products, McKinsey-style, ●●)
-**Prompt.** A contact-lens maker's profits are down. Diagnose and fix.
-**Clarify.** Revenue or cost driven? Which product line/channel? Industry down too, or just us?
-**Structure.** `Profit = Σ(price − unit cost) × volume` by **product** (dailies vs. monthlies) and **channel** (optometrist vs. retail vs. online). Isolate before explaining.
-**Spine.** Split the decline: if industry is flat and we're down, it's **share/company-specific**. Dailies carry higher price but higher COGS/unit; a mix-shift toward a low-contribution SKU or a margin-thin online channel can erode blended margin with revenue flat.
-**Aha.** "Profit down" with flat revenue is a **mix or cost** story — decompose contribution by SKU and channel before touching price.
-**Trap.** Jumping to "raise prices" before locating whether the leak is price, cost, or mix.
-
-### 4. Knight Perfumes — Profitability (CPG, interviewer-led, ●●)
-**Prompt.** A men's-fragrance brand (deodorant spray, mild perfume, strong perfume; US; online + quick-commerce) has seen profit fall this past year, across all three lines by volume. Find why and restore it.
-**Clarify.** Two-fold objective (why + how to fix)? All SKUs falling on *volume* (given)? Channels — pure e-comm/q-comm (given)?
-**Structure.** All lines down on volume ⇒ a **demand or availability** problem, not one bad SKU. Tree: **Demand** (category trend, our share, brand/marketing, price vs. substitutes) × **Availability/Channel** (platform visibility, stock-outs, rising q-commerce take-rates squeezing margin) × **Cost** (input, fulfilment).
-**Spine.** Volume falling across the board with an online-only footprint points at **channel economics or discoverability**: a q-commerce platform raising commissions or de-ranking the brand hits all SKUs at once. Size margin bridge: contribution/unit × Δvolume + Δtake-rate × revenue.
-**Aha.** Uniform volume decline across SKUs is rarely product-level — look one layer up at **category demand or the platform gate** every SKU shares.
-**Trap.** Building a per-SKU relaunch plan when the shared cause is a channel/discoverability shift.
-
-### 5. Race to the Bottom — Profitability (Airlines, candidate-led, ●●, case-math heavy)
-**Prompt.** A carrier's profit is collapsing amid a fare war. What's happening and what do we do?
-**Clarify.** Which routes/segments? Load factor vs. yield moving? Cost structure fixed vs. variable?
-**Structure.** Airline profit = `(RASK − CASK) × ASK`. Decompose: **yield** (fare × load) vs. **unit cost** (fuel, labour, ownership). In a fare war, yield falls; the question is whether marginal routes still beat **variable** cost.
-**Spine.** With mostly fixed costs, the trap is matching every fare cut. Keep any route where price ≥ variable cost/seat (it contributes to fixed overhead); cut routes below it. Quantify contribution per seat-mile before pruning.
-**Aha.** In a high-fixed-cost business, the decision rule is **contribution vs. variable cost**, not profit vs. fully-loaded cost — you fly a "loss-making" route if it still covers its variable cost.
-**Trap.** Blanket fare-matching or blanket route cuts instead of a contribution-margin scalpel.
-
-### 6. Cleaning Products — Growth (Consumer products, McKinsey-style, ●)
-**Prompt.** A household-cleaning maker wants a 3–5 year growth strategy. Where should growth come from?
-**Clarify.** Growth of revenue or profit? Organic vs. inorganic on the table? Any capability/geographic constraints?
-**Structure.** Growth tree: **Market analysis** (size, growth, drivers) → **Organic** (existing products: price/volume; new products; new segments/channels/geos) → **Inorganic** (M&A, synergies, fit). Prioritise by attractiveness × right-to-win.
-**Spine.** Rank the boxes: adjacent segments/channels where the brand already has permission beat white-space bets. Size the top 2 levers (e.g. new eco-line into existing retail × penetration × price) before recommending.
-**Aha.** Growth strategy is a **prioritised portfolio of moves**, not a single idea — lead with the 20% of levers carrying 80% of the upside.
-**Trap.** Listing every Ansoff box without sizing or sequencing them.
-
-### 7. Coffee and Tea Apparel — M&A (Retail/Apparel, Deloitte-style, ●●)
-**Prompt.** A coffee-and-tea retailer is considering merging with an apparel brand. Should it?
-**Clarify.** Strategic rationale — growth, cost synergy, diversification? Return bar? Cultural/brand fit concern?
-**Structure.** M&A tree: **Why** (strategic logic) · **Target attractiveness** (standalone economics) · **Synergies** (revenue: cross-sell, channel; cost: shared retail/back-office; dis-synergies) · **Deal** (price, integration risk, alternatives) → NPV vs. price.
-**Spine.** The revenue-synergy story (sell apparel to coffee footfall) is usually **over-claimed** — different purchase occasion, different customer intent. Stress cross-sell attach rate hard; most value, if any, is in **shared real estate/back-office cost**.
-**Aha.** Revenue synergies in unrelated-adjacency merges are the first thing to distrust; **prove the cross-sell** before it earns a place in the model.
-**Trap.** Accepting management's synergy number without a reality check on customer overlap.
-
-### 8. Cruise Line Acquisition — M&A / Investment (Travel, BCG-style, ●●●)
-**Prompt.** A PE fund is weighing the purchase of a cruise operator. Attractive at the asking price?
-**Clarify.** Entry multiple & hold period? Fleet age/capex needs? Cyclicality/where in the cycle?
-**Structure.** LBO-lite lens: **Market** (demand growth, cyclicality, seasonality) · **Asset** (fleet age, maintenance capex, occupancy/yield) · **Deal** (leverage, entry/exit multiple, cash generation) → IRR/MOIC.
-**Spine.** Cruise economics hinge on **occupancy × onboard spend × yield** against a huge fixed asset with heavy maintenance capex. Model free cash after dry-dock capex; test IRR to occupancy and fuel. Cyclicality means **entry timing** dominates.
-**Aha.** For a capital-heavy cyclical, returns are made on **buy price and maintenance-capex discipline**, not on optimistic yield growth.
-**Trap.** Modelling smooth yield growth and ignoring the lumpy dry-dock capex that eats the cash flow.
-
-### 9. New Vaccine — Pricing (Pharma, LEK-style, ●●)
-**Prompt.** A firm is launching a novel vaccine in the US. What price?
-**Clarify.** Objective — profit, access, share? Competing prophylaxis? Payer/reimbursement context?
-**Structure.** Pricing triangulation: **Cost floor** (R&D-inclusive, unit) · **Competitive reference** (existing prophylaxis/standard of care) · **Value ceiling** (economic value = downstream treatment cost avoided × efficacy). Then payer & volume.
-**Spine.** Value-based ceiling = cost-of-illness avoided (hospitalisations × cost × cases prevented). Price between reference and value, adjusted for payer willingness and access goals. Volume × (price − unit cost) − launch cost.
-**Aha.** Novel therapy pricing is anchored to **economic value created (illness avoided)**, not cost-plus — the ceiling is what the health system saves.
-**Trap.** Cost-plus pricing that leaves most of the created value on the table, or a price payers won't reimburse.
-
-### 10. Lost Patent — Revenue Defence / Pricing (Pharma, ATK-style, ●●●)
-**Prompt.** A blockbuster drug is about to lose patent protection. How do we defend revenue?
-**Clarify.** Time to LOE? Share of portfolio? Generic-entry expectation (how many entrants)?
-**Structure.** Post-LOE revenue = branded-retained + adjacent recapture. Levers: **product** (authorised generic, next-gen reformulation, OTC switch), **channel/patient** (loyalty, bundling), **portfolio** (pipeline replacement). Time-box each.
-**Spine.** Generics typically take the majority of volume within a year at a fraction of price [ILLUSTRATIVE], so defending the *molecule's* revenue is largely futile — value shifts to **authorised generic capture + next-gen switch + replacing the revenue from pipeline**.
-**Aha.** After LOE you don't defend the old revenue line — you **manage the decline and shift the base** to an authorised generic and the next asset.
-**Trap.** Pouring marketing into a branded product whose price advantage legally evaporated.
-
-### 11. White Boards — Make vs. Buy / Sourcing (Durable goods, Bain-style, ●●)
-**Prompt.** A maker of a durable good is deciding whether to keep producing a key component in-house or outsource it. Which?
-**Clarify.** Objective — cost, quality, flexibility, strategic control? Volume & utilisation of the in-house line? Supplier landscape?
-**Structure.** Total-cost-to-serve comparison: **In-house** (variable + allocated fixed + capex/D&A + quality/flex) vs. **Outsource** (unit price + logistics + coordination + IP/strategic risk). Plus strategic: is this component a source of differentiation?
-**Spine.** Compare **relevant** costs only: if outsourcing, the in-house *fixed* cost may not disappear (stranded assets) — use avoidable cost, not fully-loaded. If the component is core to differentiation, weight strategic control above a small unit-cost gap.
-**Aha.** Make-vs-buy turns on **avoidable cost + strategic control**, not headline unit price — stranded fixed costs and lost differentiation sink naïve outsourcing.
-**Trap.** Comparing outsource price to fully-loaded in-house cost and ignoring which costs actually go away.
-
-### 12. Heavy Attrition — Operations / Org (Healthcare, ZS-style, ●)
-**Prompt.** A healthcare provider is bleeding frontline staff. Stop the attrition.
-**Clarify.** Which roles/sites? Voluntary vs. involuntary? Benchmark vs. sector turnover?
-**Structure.** Attrition tree: **why they leave** (pay, workload/burnout, management, progression, alternatives) × **where** (role/site concentration). Diagnose drivers → size cost of attrition (replacement + productivity loss) → targeted interventions.
-**Spine.** Quantify the *cost* of a leaver (recruit + onboard + ramp + overtime backfill) to justify spend, then attack the top 1–2 drivers where turnover concentrates. Often it's **workload + progression**, not headline pay.
-**Aha.** Attrition is an **economic** problem — size the cost of a leaver first; that reframes retention spend from "soft cost" to hard ROI.
-**Trap.** A blanket pay rise when the driver is burnout/scheduling at two specific sites.
-
-### 13. Avalon Education Policy — Non-traditional / Public (Public sector, interviewer-led, ●●)
-**Prompt.** A national government wants a new 10-year education policy across three goals — **access, quality, accountability**. What initiatives should it include?
-**Clarify.** Targets per goal (e.g. access gap ~80% of schools; quality ≥ "B" on an index; ≥90% graduate employability)? Budget/constraints? Short- vs. long-term mix?
-**Structure.** Structure *by the client's own goals* — Access / Quality / Accountability — each with initiatives split **short-term (quick wins)** vs. **structural (10-year)**. This is a design case: MECE the solution space, don't diagnose a problem.
-**Spine.** Under each goal, generate initiatives and prioritise by impact × feasibility × cost. Access: infrastructure, transport, subsidies, digital. Quality: teacher training, curriculum, standards. Accountability: assessment, data systems, outcome-linked funding. Sequence and cost the top few.
-**Aha.** For a **design/"what should we do"** case, the client's stated objectives *are* your top-level structure; the value is in prioritised, sequenced, costed initiatives — not a diagnosis.
-**Trap.** Treating a design prompt like a diagnostic one, or brainstorming an unstructured list with no prioritisation.
-
-### 14. Jurassic Vale — Market Sizing + Investment (Entertainment, candidate-led, ●●)
-**Prompt.** An investor is considering a novelty theme-park concept. Size the opportunity and advise.
-**Clarify.** Region/catchment? Ticket-price assumption? One-off novelty or repeat-visit model?
-**Structure.** Size demand bottom-up: **catchment population × visit propensity × frequency × capture**, plus tourists. Then investment lens: `Revenue (tickets + F&B + merch) − (build capex amortised + opex) vs. hurdle`.
-**Spine.** Bottom-up annual visitors = addressable population (within X-hour drive) × % who visit/year × our share + inbound tourists. Revenue/visitor = ticket + ancillary. Test payback of the build capex against attendance; novelty concepts risk a **decay curve** after year one.
-**Aha.** Size **bottom-up from the catchment**, and for a novelty attraction, explicitly model **attendance decay** — year-one crowds don't annuitise.
-**Trap.** Top-down "1% of the country" sizing, and assuming flat attendance for a novelty product.
-
-### 15. Stuck-in-the-Middle Airline — PE Acquisition & Turnaround (Airlines, interviewer-led, ●●●)
-**Prompt.** A private-equity fund wants to buy a mid-cost Indian airline, positioned between the dominant low-cost carrier and the full-service incumbents. The plan is to fix its profitability and exit in 5–7 years. Should the fund do it, and at what price?
-**Clarify.** Is the fund foreign or domestic, and does it want control? How much primary capital will the turnaround need? What is the return bar (20%+ IRR is typical for a turnaround)? Is the fleet owned or leased, and how old is it?
-**Structure.** Four gates in sequence. (1) **Can we own it?** Foreign investment in a domestic airline above 49% needs government approval, and substantial ownership and effective control must stay with Indian nationals (verify current rules). A foreign fund therefore needs a domestic partner or a minority structure. (2) **Can a middle carrier earn its cost of capital?** Use `(RASK − CASK) × ASK`, with CASK benchmarked against the low-cost leader and RASK against the full-service carriers. (3) **What is it worth?** Use lease-adjusted EV/EBITDAR, a DCF with an India risk premium, and precedent deals. (4) **Returns and risk.** Trace entry price → EBITDAR fix → exit multiple → IRR, then stress the result for fuel and fare wars. The exit is an IPO or a strategic sale.
-**Spine.** [ILLUSTRATIVE] 30 bn ASKs a year:
+**Numbers**
+```calc
+Cabin revenue then: 200 × 82% × €165 = €27,060
+Cabin revenue now: 200 × 84% × €168 = €28,224
+Freight then: 1,800 × 78% × €14 = €19,656
+Freight now: 1,800 × 61% × €14 = €15,372
+Freight change: €15,372 − €19,656 = −€4,284
+Net change per crossing: 1,164 − 4,284 − 2,000 = −5,120
+Per year: −5,120 × 350 = −1,792,000
 ```
-Today      RASK ₹4.40 − CASK ₹4.60 (fuel 1.80 · rent + D&A 0.80 · other 2.00) = −₹0.20 per ASK
-           Revenue ₹13,200 cr · EBIT −₹600 cr · EBITDAR = −600 + 2,400 = ₹1,800 cr
-Fix (Y5)   RASK +₹0.20 (ancillaries, revenue management)             +₹600 cr
-           other CASK −₹0.15 (utilisation, fleet simplification)      +₹450 cr
-           EBITDAR ₹2,850 cr · EBIT +₹450 cr (capacity held flat)
-Price      7.0× EBITDAR = EV ₹12,600 cr − lease liabilities ₹7,500 − net debt ₹1,200
-           = equity ₹3,900 cr, + ₹1,000 cr primary to fund the loss years = ₹4,900 cr cheque
-Exit (Y5)  6.5× × 2,850 = EV ₹18,525 cr − 7,500 − 1,200 (held flat) = equity ₹9,825 cr
-           → 2.0× MOIC ≈ 15% IRR: below the hurdle
-Walk-away  20% IRR needs 1.2^5 = 2.49× → cheque ≤ ₹3,950 cr → EV ≤ ₹11,650 cr ≈ 6.5× EBITDAR
-Fuel       +10% jet fuel = +₹540 cr of cost ≈ 30% of today's EBITDAR
-```
-Half a turn of EBITDAR (₹900 cr) is nearly a quarter of the ₹3,900 cr equity price. Once leases count as debt, the equity is a thin slice, so the **entry price** moves the IRR more than any operating lever does.
-**Error fixed:** valuing the carrier on P/E, or on EV/EBITDA with leases ignored → use lease-adjusted EV/EBITDAR (a loss-making airline has no meaningful P/E, and applying 7.0× while forgetting ₹7,500 cr of lease liabilities puts the equity at ₹11,400 cr, nearly 3× the true ₹3,900 cr).
-**Error fixed:** "renegotiate fuel contracts" as a headline cost lever → treat fuel as a risk to hedge where possible, not a lever (jet fuel is priced by state oil-marketing companies and carries heavy state taxes). Put the fix in utilisation, fleet simplification and ancillaries.
-**Aha.** The investment case must explain how a stuck-in-the-middle carrier can match the low-cost leader's costs or the full-service carriers' yields; mid-market Indian airlines have repeatedly failed. The deal is won on **entry price and a credible CASK fix**, not on traffic growth.
-**Trap.** Letting India's passenger growth stand in for the investment case, and calling it a "strong opportunity" without a single returns calculation.
 
-### 16. Provision Squeeze — Profitability (Indian private bank, interviewer-led, ●●●)
-**Prompt.** A private bank with pan-India operations, strongest in the south and west, has seen profit fall for 3–4 quarters, more than its peers. Find the root causes and fix them.
-**Clarify.** Is the problem bank-wide or in particular branches? (Bank-wide.) Are peers down too? (Yes, by about 15% [ILLUSTRATIVE], less than the client.) Which lines moved? Interest income is on plan, so ask about interest expense, fees, opex and provisions.
-**Structure.** Use the bank's own P&L, not a generic revenue-minus-cost tree:
-```
-PBT = NII (interest income − interest expense)            ← avg earning assets × NIM
-    + other income: fees & commissions (transaction, advisory, third-party distribution), treasury
-    − opex                                                 ← cost-to-income ratio
-    − provisions: regulatory / specific (NPAs, standard-asset minimums)
-                  + management overlay (expected defaults) ← credit cost
-```
-Then split every line that moved into **client-specific** and **industry-wide** parts. That split explains why the client fell further than peers.
-**Spine.** [ILLUSTRATIVE] ₹ crore, last year → this year:
-```
-NII            9,000 → 9,450    +450   interest income on plan, interest expense in line; NIM held
-Other income   4,000 → 3,400    −600   distribution commissions 1,500 → 900; other fees flat
-Opex           6,000 → 5,850    +150
-Provisions     2,000 → 3,400  −1,400   regulatory 1,800 → 2,000; management overlay 200 → 1,400
-PBT            5,000 → 3,600  −1,400   (−28%)
-```
-Provisions alone equal the whole net fall, but peers raised overlays too, because the industry expected defaults to rise. Without the fee leak the client's PBT would be ₹4,200 cr, down 16% and in line with peers. The **extra 12 points are the ₹600 cr fee drop**. That drop is even across products and coincides with the cross-sell force moving from 100% in-house to 50% outsourced. Check that the timing matches, then walk the sales funnel for the outsourced half: leads per branch, conversion, ticket size and persistency. Distribution income is mostly trail commission on AUM, so first rule out a market-wide fall in AUM or premiums and a regulatory cut in commission rates. Either would also have hit peers.
-**Error fixed:** listing interest expense as a generic cost next to opex → net it against interest income first to get NII (deposit costs move with the rate cycle, and a separate interest-expense line hides margin compression).
-**Error fixed:** "provisions rose, so the regulator must have raised the requirement" → split provisions into regulatory and management overlay (here ₹1,200 cr of the ₹1,400 cr rise is a discretionary overlay; the regulatory part rose only ₹200 cr).
-**Aha.** When interest income is on plan, the profit fall lies in **fees** (distribution execution) and **provisions** (management's call on expected defaults), and only the fee leak is client-specific. Fix the cross-sell engine: train and certify the outsourced agents and set sales protocols. Watch mis-selling complaints and persistency, because outsourced distribution raises conduct risk. Track credit cost, slippage and provision coverage against peers.
-**Trap.** "Fixing" profit by provisioning less. An overlay should be released only when the expected losses fail to appear; cutting it to hit a number is earnings management. Diversifying the loan book is a long-term risk fix, not a quick profit lever. The move to expected-credit-loss provisioning will change the split between regulatory provisions and overlays, so verify its timing.
+**Insight.** The visible business improved while the invisible one left. Hauliers need to arrive before morning delivery slots, and the later sailing misses them.
 
-### 17. Premium Brand Sunset — M&A Synergies & Integration (Airlines, interviewer-led, ●●)
-**Prompt.** A large full-service carrier is absorbing a premium full-service airline that it runs as a joint venture with a foreign partner. The merged airline will fly only under the acquirer's brand. How big are the synergies, and how can the integration avoid losing the premium customers?
-**Clarify.** How big is each airline? [ILLUSTRATIVE] The acquirer has ~$5B revenue, ~220 aircraft and ~6,000 weekly flights, with a strong international network but inconsistent service. The target has ~$1B revenue, ~50 aircraft and ~2,300 weekly flights, and is known for service. Where do they overlap? (Domestic routes overlap; the target holds the premium customers and the acquirer the international reach.) One brand or two? (One.) What does the JV partner receive? (A minority stake in the merged airline, so it shares the synergy value.)
-**Structure.** `Net synergy = cost synergies + revenue synergies × flow-through − dis-synergies (attrition) − one-off integration cost, phased`. Then build the integration plan (backend first, customer-facing later) and set the risks and KPIs.
-**Spine.** [ILLUSTRATIVE]
-```
-Revenue synergy  5% × $6.0B combined revenue                              = $300M top line
-                 × 40% flow-through (extra passengers on flights that fly
-                   anyway, less distribution, catering, airport charges)  = $120M profit
-Cost synergy     3% × cost base; thin-margin carriers: costs ≈ revenue ≈ $6.0B = $180M
-Dis-synergy      premium attrition: 5% of the target's $1B at 60% flow-through = −$30M
-Run-rate         120 + 180 − 30                                           ≈ $270M a year
-One-off cost     ~1.5× run-rate                                           ≈ $405M
-Year 1           50% of cost + 20% of revenue synergy − full attrition
-                 = 90 + 24 − 30 = $84M, less $405M one-off                ≈ −$320M
-Utilisation      6,000 ÷ 220 ≈ 27 vs 2,300 ÷ 50 = 46 departures per aircraft per week
-```
-The utilisation gap mostly reflects a long-haul widebody fleet against a domestic narrowbody one. Compare **block hours per aircraft by fleet type** before claiming a utilisation synergy.
-**Error fixed:** adding the revenue uplift to the cost savings ($300M + $135M = "$435M of value") → convert revenue at its flow-through first (revenue is top line, savings are bottom line; net of attrition the total is ≈ $270M here).
-**Error fixed:** assuming costs are 75% of revenue ($4.5B base, $135M savings) → that implies a 25% operating margin, which no full-service carrier earns; on a near-break-even cost base of ~$6.0B the same 3% is ~$180M. State which base you used; quoting $135M in the maths and $180M in the synthesis shows the number was never anchored.
-**Aha.** Retiring the premium brand turns the target's best customers into the **largest dis-synergy**. Integrate the backend first (network, fleet, scheduling, then the loyalty-programme merger). Keep a distinct premium product and service standard on key routes, and subtract expected attrition from the revenue synergy. Track premium-cabin load factor, yield and retention of top-tier loyalty members, not just overall load factor.
-**Trap.** Presenting one "$435M" headline that adds top line to bottom line and ignores one-off costs, attrition and phasing. In fact the first-year P&L impact is negative.
+**Close.** Move departure back to around 20:30. Even if cabins lose 3 points of occupancy, that costs about €1,000 a crossing against up to €4,284 of freight. Test with the five largest hauliers before changing the timetable.
+
+**Trap.** Building a passenger marketing plan because the prompt talks about cabins. Fuel is a real cost but explains less than a third of the gross decline.
 
 ---
 
-## Building your own crack fast
+## 2. Full but Poorer
 
-For any interview classic, the 60–90 second move is: (1) restate the **objective** and success metric, (2) pick the **type** (`case-types.md`) and lay a *tailored* MECE tree — "revenue from X" beats "revenue", (3) state a **Day-1 hypothesis** and the branch you'd test first, (4) signal the **quant** you'd run and the **exhibit** you'd want. Then drive. The exemplars above show the shape; the drills in `case-cracking-drills.md` build the reflexes; `case-facilitation-and-scoring.md` grades the result.
+**Prompt.** A cold-storage operator has filled its warehouse to 88%, up from 80%. Revenue has fallen. The chief executive thinks the finance team has made a mistake. Have they?
+
+**Interviewer data**
+- 40,000 pallet positions.
+- Storage fee $3.60 per pallet per week. Handling fee $9.50 per pallet, charged once and covering in and out.
+- Average stay was 4 weeks. It is now 9.
+- If asked who the new customers are: importers holding safety stock.
+
+**Structure.** Revenue = storage (pallets in house × weekly fee) + handling (pallets passing through × fee). Pallets passing through = pallets in house ÷ weeks of stay.
+
+**Numbers**
+```calc
+Storage then: 40,000 × 80% × $3.60 = $115,200
+Handling then: 32,000 ÷ 4 × $9.50 = $76,000
+Weekly total then: 115,200 + 76,000 = 191,200
+Storage now: 40,000 × 88% × $3.60 = $126,720
+Handling now: 35,200 ÷ 9 × $9.50 ≈ $37,156
+Weekly total now: 126,720 + 37,156 = 163,876
+Yearly change: (163,876 − 191,200) × 52 ≈ −1.42M
+Average fee that restores revenue: (191,200 − 37,156) ÷ 35,200 ≈ $4.38
+Fee after week four that gives this average over nine weeks: 3.60 + (4.38 − 3.60) × 9 ÷ 5 ≈ $5.00
+```
+
+**Insight.** Finance is right. The building earns from movement as well as space. Occupancy went up because pallets stopped moving.
+
+**Close.** Add a long-stay rate of about $5.00 a week after week four. Set a target for turns as well as occupancy. Put slow pallets on the high, hard-to-reach racks.
+
+**Trap.** Celebrating occupancy. Another is proposing more sales effort for a site that is almost full.
+
+---
+
+## 3. One More Town
+
+**Prompt.** A company rents and washes workwear for small businesses. Sales have grown 15% in two years, and its margin has almost vanished. What is happening?
+
+**Interviewer data**
+- Revenue per stop $38. Laundry and garment cost per stop $12.
+- A van and driver cost $1,150 a day.
+- Stops per van per day: 52 two years ago, 44 now.
+- 60 vans, 250 days a year.
+- If asked where growth came from: customers in new towns.
+
+**Structure.** Margin per van-day = stops × (revenue − laundry cost) − van cost. Check price, laundry cost and stops in turn.
+
+**Numbers**
+```calc
+Contribution per stop: $38 − $12 = $26
+Van-day then: 52 × $26 − $1,150 = $202
+Van-day now: 44 × $26 − $1,150 = −$6
+Break-even stops: 1,150 ÷ 26 = 44.2
+Yearly effect: 60 × 250 × (202 + 6) = 3,120,000
+```
+
+**Insight.** Each new customer looks profitable at $26. The van that visits them is not. The unit of profit is the route, not the customer.
+
+**Close.** Set a minimum density before opening a town. Serve thin towns every second week with double the garments, which nearly halves the van-days. Sell or swap routes that cannot reach 48 stops.
+
+**Trap.** Cutting laundry cost. Even a 10% saving gives $1.20 a stop, about $53 a van-day, a quarter of what density lost.
+
+---
+
+## 4. Quiet Walls
+
+**Prompt.** A Portuguese maker of cork flooring wants to sell acoustic wall panels for offices. Should it, and how?
+
+**Interviewer data**
+- Office acoustic panels in its target countries: €420M a year, growing 8%.
+- 35% of purchases are specified by architects, who already know the brand. The rest goes through contractors on price.
+- Expected share of the architect segment by year 3: 6%. Contribution margin 38%.
+- New line €3.5M. Added fixed cost €2.1M a year.
+- If asked about rules: panels need fire certification, nine months and €0.3M.
+
+**Structure.** Is the reachable segment big enough? Can cork win there? Do the economics clear the hurdle? What must be true first?
+
+**Numbers**
+```calc
+Market in year 3: 420 × 1.08^3 ≈ 529
+Architect segment: 529 × 35% = 185.15
+Revenue at 6%: 185.15 × 6% ≈ 11.1
+Contribution: 11.1 × 38% ≈ 4.2
+Year-3 profit before tax, €M: 4.2 − 2.1 = 2.1
+Break-even share of the segment: 2.1 ÷ (185.15 × 38%) ≈ 3%
+```
+
+**Insight.** The headline market is €420M, but the winnable part is a third of it. Within that part the client needs only half its expected share to break even.
+
+**Close.** Go, in two steps. Spend €0.3M on certification and a small outsourced batch. Commit the €3.5M line once ten architect practices have specified the product.
+
+**Trap.** Applying the 6% to the full market, which triples the prize. Another is leaving fire certification to a "risks" list when it decides the timing.
+
+---
+
+## 5. Vet on Wheels
+
+**Prompt.** A group of 30 veterinary clinics wants to launch vans that visit pets at home. Is it a good idea?
+
+**Interviewer data**
+- A van costs $140,000 and lasts 5 years. A vet and nurse cost $165,000 a year. Running costs are $30,000.
+- 7 visits a day, 240 days. A clinic vet sees 14.
+- Revenue per visit $145 plus a $35 travel fee. Variable cost is 30% of the $145.
+- 40% of van visits would come from existing clinic customers.
+
+**Structure.** Van economics on their own, then the effect on the clinics, then what would make it work.
+
+**Numbers**
+```calc
+Visits per year: 7 × 240 = 1,680
+Contribution per visit: 145 × 70% + 35 = 136.5
+Yearly contribution: 1,680 × 136.5 = 229,320
+Van profit: 229,320 − 165,000 − 30,000 − 140,000 ÷ 5 = 6,320
+Clinic contribution lost: 1,680 × 40% × 145 × 70% = 68,208
+Net effect: 6,320 − 68,208 = −61,888
+At 9 visits and 20% from clinics: 9 × 240 × 136.5 − 223,000 − 9 × 240 × 20% × 101.5 = 27,992
+```
+
+**Insight.** The van breaks even alone and loses money for the group. Two things fix it: denser routes and customers the clinics do not reach.
+
+**Close.** Pilot two vans, limited to areas without a clinic and to visits that suit the home, such as elderly pets and end-of-life care. Book by postcode and day to reach nine visits. Stop if fewer than 80% of customers are new after six months.
+
+**Trap.** Approving on the van's own profit. If clinics are full with a waiting list, though, the lost visits get refilled and the answer changes. Good candidates ask.
+
+---
+
+## 6. Gallery in Your Ear
+
+**Prompt.** A museum rents audio guides for $6. Few visitors take one. The director is choosing between a paid app and including the guide in the ticket. Which?
+
+**Interviewer data**
+- 900,000 visitors a year. Ticket $16.
+- Devices: 8% take-up, $1 handling per use, $150,000 fixed.
+- App: $3, expected take-up 18%, 15% store commission, $90,000 a year to run.
+- Included: ticket rises $0.75. Research suggests 1.5% fewer visitors. Same $90,000 to run.
+
+**Structure.** Compare yearly contribution of three options, then test the assumption each depends on, then consider the museum's mission.
+
+**Numbers**
+```calc
+Devices today: 900,000 × 8% × ($6 − $1) − 150,000 = 210,000
+App: 900,000 × 18% × $3 × 85% − 90,000 = 323,100
+Included, extra ticket income: 900,000 × 98.5% × $0.75 = 664,875
+Included, lost tickets: 900,000 × 1.5% × $16 = 216,000
+Included, total: 664,875 − 216,000 − 90,000 = 358,875
+Visitor loss at which both tie: (675,000 − 90,000 − 323,100) ÷ (675,000 + 14,400,000) ≈ 1.74%
+```
+
+**Insight.** Including the guide wins by a little and rests on one fragile number. If visitors fall by more than about 1.7%, the app is better.
+
+**Close.** Include it, because every visitor gets a better experience and the money is at least as good. Run a six-week price test first, and keep the app as the fallback.
+
+**Trap.** Reporting a $36,000 difference as a clear win when the visitor-loss estimate could easily be off by half a point.
+
+---
+
+## 7. Pallets That Linger
+
+**Prompt.** A firm rents wooden pallets to manufacturers at $5.50 a trip. Trips are steady but profit is falling, and it keeps having to buy more pallets. How should it change its pricing?
+
+**Interviewer data**
+- A pallet used to return in 30 days. It now takes 48.
+- Collection and handling cost $3.20 a trip. Owning a pallet costs $9 a year.
+- The spread is wide: some customers return in 20 days, others in 75.
+
+**Structure.** Profit per pallet per year = trips per year × (price − handling) − ownership cost. Then ask what drives trips per year, and who controls it.
+
+**Numbers**
+```calc
+Trips per year then: 365 ÷ 30 = 12.2
+Trips per year now: 365 ÷ 48 = 7.6
+Profit per pallet then: 12.2 × ($5.50 − $3.20) − $9 = $19.06
+Profit per pallet now: 7.6 × ($5.50 − $3.20) − $9 = $8.48
+New price, 20-day customer: 3.90 + 20 × 0.045 = 4.80
+New price, 48-day customer: 3.90 + 48 × 0.045 = 6.06
+New price, 75-day customer: 3.90 + 75 × 0.045 = 7.275
+Profit per pallet at 48 days: 7.6 × ($6.06 − $3.20) − $9 ≈ $12.74
+```
+
+**Insight.** The client sells time but charges for trips. Slow customers get weeks of free use, paid for by fast ones.
+
+**Close.** Move to $3.90 a trip plus 4.5 cents a day. Fast customers pay 13% less and will welcome it. Slow ones pay more or speed up, and both outcomes help. Start with contract renewals and give every customer a report on their own return time.
+
+**Trap.** A flat price rise. It drives away the fast, profitable customers and keeps the slow ones.
+
+---
+
+## 8. Two Bakeries
+
+**Prompt.** An industrial bread maker can buy a smaller rival for €66M. The board likes the savings from closing one plant. Should it buy?
+
+**Interviewer data**
+- Target: revenue €80M, EBITDA €6M, maintenance capex €2M across both plants after closure.
+- Closing the target's smaller plant saves €3.4M a year.
+- Joint flour buying: 2% off €50M.
+- Expect to lose 5% of the target's revenue, at a 30% contribution margin.
+- One-off costs €7M. The board wants an 11% pre-tax cash return.
+- If asked about capacity: the client can make 120,000 tonnes and makes 85,000. The plant to be closed makes 28,000.
+
+**Structure.** What is the target worth alone? What are the net savings? Can they be delivered? What is the highest price that meets the hurdle?
+
+**Numbers**
+```calc
+Lost customers: 80 × 5% × 30% = 1.2
+Net yearly savings, €M: 3.4 + 50 × 2% − 1.2 = 3.2
+EBITDA after savings: 6 + 3.2 = 9.2
+Cash return: (9.2 − 2) ÷ (66 + 7) = 9.9%
+Highest price at 11%: (9.2 − 2) ÷ 11% − 7 = 58.5
+Client plant use after closure: (85 + 28) ÷ 120 = 94%
+```
+
+**Insight.** At €66M the seller is paid for savings the buyer has to earn. The same plan also runs the remaining plant at 94%, with no room for holiday peaks.
+
+**Close.** Bid up to €58M. Keep one line from the closed plant for peak weeks, or show that peak demand can be met at 94%. Walk away above that price.
+
+**Trap.** Leaving out lost customers and one-off costs. Together they move the return by about three points.
+
+---
+
+## 9. Harbour Software
+
+**Prompt.** A private equity fund can buy a company that sells booking software to marinas, for $60M. Revenue grows 22% a year. The fund needs a 25% yearly return over four years. Invest?
+
+**Interviewer data**
+- Recurring revenue $12M from 1,900 marinas. There are about 9,000 marinas large enough to buy.
+- Revenue per marina rises about 4% a year, and few leave.
+- Management plans 22% growth for four years. Similar companies sell for 4.5 times revenue.
+- No debt in the base case.
+
+**Structure.** What does the plan need to be true? What is it worth at exit? What price gives the required return?
+
+**Numbers**
+```calc
+Revenue in year 4: 12 × 1.22^4 ≈ 26.6
+Revenue per marina now: 12,000,000 ÷ 1,900 ≈ 6,316
+Revenue per marina in year 4: 6,316 × 1.04^4 ≈ 7,389
+Marinas needed: 26,600,000 ÷ 7,389 ≈ 3,600
+Share of all marinas: 3,600 ÷ 9,000 = 40%
+Exit value: 26.6 × 4.5 = 119.7
+Yearly return at $60M: (119.7 ÷ 60)^(1 ÷ 4) − 1 ≈ 18.9%
+Price for a 25% return: 119.7 ÷ 1.25^4 ≈ 49
+```
+
+**Insight.** The return misses the hurdle even if everything goes to plan, and the plan needs the company to nearly double its share of a small market.
+
+**Close.** Decline at $60M. Offer about $49M, or come back if the company can show a second product, such as payments, that raises revenue per marina.
+
+**Trap.** Accepting 22% growth without asking how many customers are left to win.
+
+---
+
+## 10. Fourteen Days
+
+**Prompt.** A power-tool maker promises repairs in 5 days and takes 14. The service manager has asked for ten more technicians. Do you agree?
+
+**Interviewer data**
+- 210 tools arrive a day. 30 technicians each repair 8 a day.
+- 38% of repairs wait for a part, 12 days on average.
+- 25% need the customer to approve a quote, which takes 6 days.
+- If asked how work is released: each model is worked one day a week, and every tool queues twice, for diagnosis and for repair.
+- If asked about parts: stocking the 40 most-used ones would cut the 38% to 10%.
+
+**Structure.** Compare capacity with arrivals. Then follow one tool through every wait. Work in progress = arrivals × days in the system.
+
+**Numbers**
+```calc
+Technician capacity: 30 × 8 = 240
+Load on technicians: 210 ÷ 240 = 87.5%
+Tools in the building: 210 × 14 = 2,940
+Waiting for parts: 210 × 38% × 12 = 957.6
+Waiting for approval: 210 × 25% × 6 = 315
+Everything else, mainly batching: 2,940 − 957.6 − 315 = 1,667.4
+Parts wait falling from 38% to 10%: 210 × 28% × 12 = 705.6
+Batching wait cut by 5 days: 210 × 5 = 1,050
+Left in the building: 2,940 − 705.6 − 315 − 1,050 = 869.4
+Days per repair: 869.4 ÷ 210 = 4.14
+```
+
+**Insight.** Technicians have spare time. Tools spend almost all of the 14 days waiting, not being repaired. More people would shorten none of the three waits.
+
+**Close.** Decline the hires. Stock the 40 most-used parts, let customers pre-approve repairs up to a set price, and work every model daily. That reaches about four days.
+
+**Trap.** Treating a long queue as proof of too little capacity.
+
+---
+
+## 11. High Water
+
+**Prompt.** A regional government can spend about $1.6M a year on protecting homes from floods. It is choosing between text-message warnings for everyone and flood doors for a few. Which is better value?
+
+**Interviewer data**
+- 120,000 homes at risk. A 2% chance of flooding a year on average. Average damage $24,000.
+- Warnings: reach 70% of homes, 40% of those act, and acting cuts damage by 18%. $1.6M a year.
+- Doors: 5,000 homes with an 8% yearly chance. $3,500 each, 15-year life, 60% less damage. The cost can be financed over the 15 years.
+
+**Structure.** Damage avoided per dollar for each option. Then who benefits, and what could raise each result.
+
+**Numbers**
+```calc
+Expected damage a year: 120,000 × 2% × $24,000 = $57,600,000
+Avoided by warnings: 57,600,000 × 70% × 40% × 18% ≈ 2,903,000
+Value per dollar, warnings: 2,903,000 ÷ 1,600,000 = 1.8
+Avoided by doors: 5,000 × 8% × $24,000 × 60% = $5,760,000
+Yearly cost of doors: 5,000 × $3,500 ÷ 15 ≈ $1,167,000
+Value per dollar, doors: 5,760,000 ÷ 1,167,000 = 4.9
+Extra from raising action to 55%: 57,600,000 × 70% × 15% × 18% ≈ 1,089,000
+```
+
+**Insight.** Risk is concentrated. The 5,000 most exposed homes carry four times the average risk, so protecting them is worth more per dollar than reaching everyone.
+
+**Close.** Fund the doors first. Use what remains for a smaller warning service focused on getting people to act, because action is the weak link, not reach. Publish the selection rule so it is seen as fair.
+
+**Trap.** Choosing on homes reached. Warnings reach 17 times more homes and avoid half the damage.
+
+---
+
+## 12. Kelp
+
+**Prompt.** An investor wants to put €3M into a 400-hectare kelp farm. Dried kelp sells to food and animal-feed makers. Would you invest?
+
+**Interviewer data**
+- Yield 15 tonnes of wet kelp per hectare. Drying leaves 12% of the weight.
+- 30% meets food grade at €2,400 a tonne. The rest sells as feed at €900.
+- Farming costs €1,900 a hectare. Drying costs €320 per dry tonne.
+- If asked about food grade: faster drying after harvest could raise it to 48%.
+
+**Structure.** Output, then price mix, then cost, then what has to improve, then the size of the first step.
+
+**Numbers**
+```calc
+Dry output: 400 × 15 × 12% = 720
+Average price: 30% × €2,400 + 70% × €900 = €1,350
+Revenue: 720 × €1,350 = €972,000
+Cost: 400 × €1,900 + 720 × €320 = €990,400
+Profit today: 972,000 − 990,400 = −18,400
+Average price at 48% food grade: 48% × €2,400 + 52% × €900 = €1,620
+Profit at 48%: 720 × €1,620 − €990,400 = €176,000
+Payback in years: 3,000,000 ÷ 176,000 = 17.0
+```
+
+**Insight.** This is a quality business, not a volume business. More hectares at 30% food grade only add losses.
+
+**Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money only if two harvests reach 48% food grade and drying cost falls by a third, since quality alone still takes 17 years to pay back.
+
+**Trap.** Sizing the global seaweed market. The unit economics settle the question before market size matters.
