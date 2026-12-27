@@ -9,9 +9,13 @@ All figures are `[ILLUSTRATIVE]` and machine-checked. Full mocks: `case-bank-int
 ## Contents
 - [Part A: Profitability](#part-a-profitability) (A1-A7)
 - [Part B: New markets and products](#part-b-new-markets-and-products) (B1-B6)
-- [Part C: Pricing](#part-c-pricing) (C1-C4)
-- [Part D: Deals](#part-d-deals) (D1-D4)
+- [Part C: Pricing](#part-c-pricing) (C1-C8)
+- [Part D: Deals](#part-d-deals) (D1-D8)
 - [Part E: Operations](#part-e-operations) (E1-E3)
+- [Part F: Growth](#part-f-growth) (F1-F5)
+- [Part G: People and organisation](#part-g-people-and-organisation) (G1-G4)
+- [Part H: Public sector](#part-h-public-sector) (H1-H4)
+- [Part I: Synthesis](#part-i-synthesis) (I1-I3)
 
 ---
 
@@ -241,6 +245,61 @@ If 25% of customers leave: 420 × 75% × 360 = 113,400
 **Insight.** The hourly rate is fine. The billing unit is wrong, because cost starts when the crane leaves the yard.
 **Trap.** Raising the hourly rate, which punishes the long jobs that already pay.
 
+### C5. Seats or documents?
+**Prompt.** A document tool charges $30 a user each month. Investors want it to charge per document. Should it?
+**Data.** 500 customers with 20 users each. They process 900,000 documents a month. The busiest 100 customers process 70% of them.
+**Structure.** The price that keeps income level, what each group would then pay, who leaves, and a mixed option.
+```calc
+Income today: 500 × 20 × 30 = 300,000
+Level price per document: 300,000 ÷ 900,000 = 0.33
+Busy customer today: 20 × 30 = 600
+Busy customer at that price: 900,000 × 70% ÷ 100 × 300,000 ÷ 900,000 = 2,100
+Quiet customer at that price: 900,000 × 30% ÷ 400 × 300,000 ÷ 900,000 = 225
+Mixed plan, busy: 450 + (6,300 − 1,000) × 0.12 = 1,086
+Mixed plan, total: 100 × 1,086 + 400 × 450 = 288,600
+```
+**Insight.** Pure usage pricing sends the best customers a bill 3.5 times larger. A base fee with 1,000 documents included keeps income within 4% and lets it grow with use.
+**Trap.** Switching everyone at once. Offer the plan to new customers first.
+
+### C6. Paying an AI by result
+**Prompt.** A company sells an AI support agent. Customers want to pay only for problems it solves. What price works?
+**Data.** Each attempt costs $0.42. The agent solves 60% on average, but only 35% for customers with poor help pages. A person costs the customer $5.20 per problem.
+**Structure.** Cost per solved problem, room below the customer's alternative, and who carries the risk of failure.
+```calc
+Cost per solved problem: 0.42 ÷ 60% = 0.70
+Cost when only 35% are solved: 0.42 ÷ 35% = 1.20
+Margin at $1.50, typical customer: 1.50 − 0.70 = 0.80
+Margin at $1.50, weak customer: 1.50 − 1.20 = 0.30
+Customer saves per problem: 5.20 − 1.50 = 3.70
+Solve rate at which the seller earns nothing: 0.42 ÷ 1.50 = 28%
+```
+**Insight.** Paying by result moves the risk to the seller, so the seller must control quality. Ask for a clean-up of help pages before launch and a monthly minimum.
+**Trap.** Leaving "solved" undefined. Agree that the customer did not come back within seven days.
+
+### C7. Pay for the year
+**Prompt.** A $50-a-month subscription loses 4% of customers a month. Marketing proposes a yearly plan at the price of ten months. Finance says it gives away two months. Who is right?
+**Structure.** Compare $500 now with what a monthly customer really pays over a year.
+```calc
+Months a customer pays on average in the first year: (1 − 96%^12) ÷ 4% = 9.7
+Income from a monthly customer: 50 × 9.68 = 484
+Yearly plan: 50 × 10 = 500
+```
+**Insight.** Marketing. The average monthly customer pays for 9.7 months, so the yearly plan earns slightly more and the cash arrives at once.
+**Trap.** Offering it to customers who would have stayed all year anyway. Show it at sign-up, not to long-standing users.
+
+### C8. Paint by the part
+**Prompt.** A coating supplier sells powder at $9 a kilogram. Its engineers know how to cut customers' waste, which would reduce its own sales. What should it do?
+**Data.** A part uses 0.24 kg today and could use 0.19. Powder costs $5.50 a kilogram to make.
+**Structure.** What both sides earn when the supplier sells kilograms, then when it sells coated parts.
+```calc
+Customer pays per part today: 0.24 × 9 = 2.16
+Supplier earns per part today: 0.24 × (9 − 5.50) = 0.84
+Supplier earns at $2.02 per part: 2.02 − 0.19 × 5.50 = 0.975
+Customer saves: 1 − 2.02 ÷ 2.16 = 6.5%
+```
+**Insight.** Changing the unit turns saving powder from a threat into profit for both.
+**Trap.** Keeping the kilogram price and offering waste advice for free.
+
 ---
 
 ## Part D: Deals
@@ -297,6 +356,61 @@ Total paid if earnings are $4.5M: 24 + 6 × (4.5 − 4) = 27
 **Insight.** Pay $24M now and $6 for each extra dollar of earnings, up to $6M. Each side is paid according to its own forecast.
 **Trap.** Splitting the difference at $27M. Also settle how earnings are measured, since the seller will run the business that year.
 
+### D5. The biogas plant
+**Prompt.** A utility can buy a biogas plant for $14M. It makes a healthy profit today. Buy?
+**Data.** 48,000 MWh a year at $62 under a contract with six years left. After that, about $38 for nine more years. Running cost $1.1M. Required return 9%.
+**Structure.** Cash under the contract, cash after it, value today, highest price.
+```calc
+Yearly cash under contract, $M: 48,000 × 62 ÷ 1M − 1.1 = 1.876
+Yearly cash after it, $M: 48,000 × 38 ÷ 1M − 1.1 = 0.724
+Value of the six contract years: 1.876 × (1 − 1.09^(−6)) ÷ 9% = 8.42
+Value of the nine later years: 0.724 × (1 − 1.09^(−9)) ÷ 9% ÷ 1.09^6 = 2.59
+Highest price: 8.42 + 2.59 = 11.01
+```
+**Insight.** Today's profit belongs to the contract, not to the plant. Pay about $11M.
+**Trap.** Valuing it as a multiple of this year's earnings.
+
+### D6. The valve maker's service arm
+**Prompt.** A valve maker can buy a repair firm for $8.8M. It wants a 14% return. Does the deal work?
+**Data.** The firm earns $1.1M. The client has 14,000 valves in use and services 12% of them, at $420 a year and a 38% margin. It hopes to reach 25%.
+**Structure.** Return on its own, extra service profit, then the service share needed.
+```calc
+Return alone: 1.1 ÷ 8.8 = 12.5%
+Extra profit at 25%: 14,000 × 13% × 420 × 38% = 290,472
+Return with it: (1.1 + 0.29) ÷ 8.8 = 15.8%
+Service share needed for 14%: 12% + (8.8 × 14% − 1.1) ÷ (14,000 × 420 × 38% ÷ 1M) = 17.9%
+```
+**Insight.** The deal needs service share to rise from 12% to 18%, not to 25%. Ask the repair firm's current customers whether they would sign.
+**Trap.** Debating the 25% when 18% is the number that matters.
+
+### D7. Language schools
+**Prompt.** An investor can buy a chain of language schools for $16.8M, seven times its earnings. A change to student visas is being discussed. How would you handle it?
+**Data.** 9,000 students at $1,400. 35% come from abroad. The change could halve that group. Contribution margin 55%.
+**Structure.** Size the risk, see what it does to the price, then share it with the seller.
+```calc
+Income at risk: 9,000 × 35% × 50% × 1,400 = 2,205,000
+Earnings at risk, $M: 2.205 × 55% = 1.21
+Earnings if it happens, $M: 2.4 − 1.21 = 1.19
+Price as a multiple of those earnings: 16.8 ÷ 1.19 = 14.1
+Pay now at five times: 5 × 2.4 = 12
+Pay later if visas are unchanged: 16.8 − 12 = 4.8
+```
+**Insight.** One rule could halve earnings. Pay $12M now and $4.8M after two years if the rule stays.
+**Trap.** Averaging the two outcomes into one "expected" price. The buyer will live in one of them.
+
+### D8. Twenty years of parking
+**Prompt.** A city offers a 20-year right to run 1,800 parking spaces for $40M. What is it worth?
+**Data.** $9 a day, 55% full. Costs $0.9M a year. Income after costs grows 2% a year. Required return 8%.
+**Structure.** First-year cash, value of 20 growing years, then what could go wrong.
+```calc
+First-year income: 1,800 × 9 × 55% × 365 = 3,252,150
+First-year cash, $M: 3.252 − 0.9 = 2.352
+Value of 20 years growing at 2%: 2.352 × (1 − (1.02 ÷ 1.08)^20) ÷ (8% − 2%) = 26.7
+Value if cash shrinks 1% a year instead: 2.352 × (1 − (0.99 ÷ 1.08)^20) ÷ (8% + 1%) = 21.5
+```
+**Insight.** Worth about $27M, or $21M if fewer people drive. At $40M, someone is assuming large price rises. Ask the city whether they are allowed.
+**Trap.** Adding up 20 years of cash without allowing for time.
+
 ---
 
 ## Part E: Operations
@@ -339,3 +453,205 @@ Cost of dirtier recycling: 22,000 × 3% × 95 = 62,700
 ```
 **Insight.** Half the visits does not mean half the trucks, because each stop takes longer. The saving is still large and the side effect small.
 **Trap.** Claiming a 50% saving. The real figure is 37.5%.
+
+---
+
+## Part F: Growth
+
+### F1. The gap
+**Prompt.** A café chain with $10M in sales wants $13M in three years. Its cafés grow 4% a year. Is that possible without opening many more?
+**Data.** Breakfast could add $0.6M, office catering $0.9M, one new café $0.7M. Past projects delivered about 80% of plan.
+**Structure.** What happens with no action, the gap, moves that fill it, and a realistic discount.
+```calc
+Sales with no new action: 10 × 1.04^3 = 11.25
+Gap: 13 − 11.25 = 1.75
+Three moves at 80%: (0.6 + 0.9 + 0.7) × 80% = 1.76
+```
+**Insight.** Just possible, with nothing to spare. The real task is $1.75M, not $3M.
+**Trap.** Listing ideas before working out the gap.
+
+### F2. More from the same customers
+**Prompt.** A lab-supplies distributor wants to grow. Sales wants 100 new customers. What would you do first?
+**Data.** Customers spend about $90,000 a year on such supplies. 200 medium customers buy 20% of that from the client. Similar ones buy 35%. A new customer costs $6,000 to win and buys 15% in year 1.
+```calc
+Raising 200 customers to 35%: 200 × 90,000 × 15% = 2,700,000
+Winning 100 new ones: 100 × 90,000 × 15% = 1,350,000
+Cost of winning them: 100 × 6,000 = 600,000
+```
+**Insight.** Existing customers offer twice the sales with no acquisition cost. Find out what they buy elsewhere and why.
+**Trap.** Counting customers instead of their spending.
+
+### F3. The plateau
+**Prompt.** A podcast-hosting company adds 2,000 customers every month and has stopped growing. Why?
+**Data.** 40,000 customers. 5% leave each month.
+```calc
+Customers leaving a month: 40,000 × 5% = 2,000
+Ceiling if losses fall to 4%: 2,000 ÷ 4% = 50,000
+Ceiling if sign-ups rise 10%: 2,000 × 1.1 ÷ 5% = 44,000
+```
+**Insight.** Every subscription business has a ceiling: new customers ÷ loss rate. Cutting losses by one point beats 10% more marketing.
+**Trap.** Calling it a marketing problem because growth used to come from marketing.
+
+### F4. Board games abroad
+**Prompt.** A board-game maker can sell abroad itself or license its games to local publishers. Which?
+**Data.** Own sales: 60,000 games at $11 contribution, $380,000 fixed cost, $500,000 tied up in stock. Licensing: 110,000 games at $1.90 each.
+```calc
+Own sales: 60,000 × 11 − 380,000 = 280,000
+Licensing: 110,000 × 1.90 = 209,000
+Own sales at 70% of plan: 42,000 × 11 − 380,000 = 82,000
+Licensing at 70% of plan: 77,000 × 1.90 = 146,300
+```
+**Insight.** Own sales win only if the plan comes true, and they need half a million in stock. License in most countries. Sell directly in the one market the company knows best.
+**Trap.** Comparing $11 with $1.90 per game.
+
+### F5. The waiting list
+**Prompt.** A driving school has a nine-week waiting list and wants to hire ten more instructors. Is that the best first step?
+**Data.** 40 instructors, 30 lessons a week each, 46 weeks, $55 a lesson. 28% contribution. 30% of instructors leave each year. Training one costs $4,500.
+```calc
+Income per instructor: 30 × 46 × 55 = 75,900
+Gain from ten more instructors: 10 × 75,900 × 28% = 212,520
+People to train to end up with ten more: 10 + 40 × 30% = 22
+Training cost: 22 × 4,500 = 99,000
+Gain from an 8% price rise with the list still full: 40 × 75,900 × 8% = 242,880
+```
+**Insight.** A long queue says the price is low. Raising it 8% earns more than ten instructors, at once and without training. Use part of it to pay instructors enough to stay.
+**Trap.** Treating every shortage as a hiring problem.
+
+---
+
+## Part G: People and organisation
+
+### G1. How many supervisors?
+**Prompt.** A warehouse has 45 supervisors for 360 workers. Head office wants 12 workers per supervisor. Sensible?
+**Data.** A supervisor costs $68,000. They spend 14 hours a week on rosters and reports.
+```calc
+Workers per supervisor today: 360 ÷ 45 = 8
+Supervisors at 12: 360 ÷ 12 = 30
+Saving: 15 × 68,000 = 1,020,000
+Hours a week of paperwork: 45 × 14 = 630
+Full-time jobs that paperwork equals: 630 ÷ 40 ≈ 16
+```
+**Insight.** Paperwork takes the time of 16 supervisors, almost exactly the number to be cut. Automate it first, then let numbers fall as people leave. Watch accidents.
+**Trap.** Applying a benchmark without asking what the role does all day.
+
+### G2. Paid to discount
+**Prompt.** A machinery dealer's sales staff hit every target while profit falls. Why?
+**Data.** Sales $60M. Average discount rose from 9% to 14%. Staff earn 2% of sales.
+```calc
+Sales at list price: 60 ÷ 86% = 69.8
+Sales at the old discount: 69.8 × 91% = 63.5
+Profit lost to extra discount: 63.5 − 60 = 3.5
+Commission a salesperson loses by giving 5% off a $100,000 machine: 5,000 × 2% = 100
+```
+**Insight.** A $5,000 discount costs the seller $100 and the company $5,000. Pay on margin, and require approval above 10%.
+**Trap.** Sales training. The staff are doing what they are paid to do.
+
+### G3. Two studios, one payroll
+**Prompt.** Two design studios with 85 and 60 people are merging. The plan promises $855,000 a year in savings. What is missing?
+**Data.** Nine duplicated roles at $95,000. The smaller studio pays 8% less, on an average of $72,000. After mergers like this, 12% of people leave, and replacing each costs $30,000.
+```calc
+Promised saving: 9 × 95,000 = 855,000
+Matching pay: 60 × 72,000 × 8% = 345,600
+One-off cost of leavers: 145 × 12% × 30,000 = 522,000
+First-year effect: 855,000 − 345,600 − 522,000 = −12,600
+Later years: 855,000 − 345,600 = 509,400
+```
+**Insight.** Nothing is saved in year 1, and three fifths of the promise after that. Name who stays, and tell them, on the first day.
+**Trap.** Assuming pay can stay different for long. People compare.
+
+### G4. Fewer desks
+**Prompt.** Staff at an insurer come in two days a week on average. Finance wants to cut desks from 1,500 to 600. Agree?
+**Data.** 1,500 staff. A desk costs $9,800 a year. On Tuesdays, 78% come in.
+```calc
+Desks needed on average: 1,500 × 2 ÷ 5 = 600
+Desks needed on Tuesday: 1,500 × 78% = 1,170
+Saving at 600 desks: 900 × 9,800 = 8,820,000
+Saving at 1,170 desks: 330 × 9,800 = 3,234,000
+Desks if the busiest day falls to 50%: 1,500 × 50% = 750
+```
+**Insight.** Plan for the busiest day, not the average. Spreading team days across the week is worth more than any furniture deal.
+**Trap.** Dividing days by five and cutting on that basis.
+
+---
+
+## Part H: Public sector
+
+### H1. Missed appointments
+**Prompt.** A city clinic has 180 appointments a day and 22% of patients do not come. The waiting time is six weeks. What would you do?
+**Data.** Text reminders cut missed visits to 15%.
+```calc
+Lost a day now: 180 × 22% = 39.6
+Lost a day with reminders: 180 × 15% = 27
+Seen a day with reminders and 12% overbooking: 180 × 112% × 85% = 171.4
+Extra patients a day: 171.4 − 180 × 78% = 31
+```
+**Insight.** Reminders plus careful overbooking add 31 patients a day, like hiring two doctors. Do not overbook clinics where delay is dangerous.
+**Trap.** Fining people who miss visits. It falls on those with the least control over their time.
+
+### H2. The empty bus
+**Prompt.** A rural bus costs $310,000 a year and carries 21 people a day. Should the council cancel it?
+**Data.** 300 days a year. Shared taxis booked by phone would need a $17 subsidy per trip and might double use.
+```calc
+Trips a year: 21 × 300 = 6,300
+Subsidy per bus trip: 310,000 ÷ 6,300 = 49.2
+Taxi cost with twice the trips: 12,600 × 17 = 214,200
+Saving: 310,000 − 214,200 = 95,800
+Trips at which taxis cost as much as the bus: 310,000 ÷ 17 ≈ 18,240
+```
+**Insight.** Replace it rather than cancel it. Taxis serve twice the people for less, up to about 18,000 trips a year. Keep phone booking for people without smartphones.
+**Trap.** Judging the service by cost per trip alone. For some riders it is the only way to a hospital.
+
+### H3. The unclaimed benefit
+**Prompt.** 90,000 people qualify for a heating benefit, and about 61% receive it. The ministry plans a $0.9M awareness campaign. Is that the best use of money?
+**Data.** 72% of those who qualify start the form, and 85% of those finish it. A campaign would raise starts by 5 points. A pre-filled form costs $0.4M and would raise finishing to 95%.
+```calc
+Receiving it now: 72% × 85% = 61.2%
+Extra people from the campaign: 90,000 × 5% × 85% = 3,825
+Extra people from the form: 90,000 × 72% × 10% = 6,480
+Cost per extra person, campaign: 900,000 ÷ 3,825 ≈ 235
+Cost per extra person, form: 400,000 ÷ 6,480 ≈ 62
+```
+**Insight.** Fix the form first. It reaches more people at a quarter of the cost, and a campaign afterwards works better.
+**Trap.** Assuming people do not claim because they do not know.
+
+### H4. Keeping cool
+**Prompt.** A city has $2.1M to protect elderly residents from heat. Cooling centres or reflective roofs?
+**Data.** Twelve centres cost $540,000 a year in total and serve 9,000 people. Reflective paint on social housing costs $2.1M, lasts ten years and covers 14,000 residents.
+```calc
+Centres, cost per person a year: 540,000 ÷ 9,000 = 60
+Roofs, cost per person a year: 2,100,000 ÷ 10 ÷ 14,000 = 15
+Years of centres the budget buys: 2,100,000 ÷ 540,000 = 3.9
+```
+**Insight.** Roofs protect more people for a quarter of the yearly cost, and they work at night, when frail people cannot travel. Keep a few centres where homes cannot be painted.
+**Trap.** Comparing this year's spending. One option is a service, the other lasts ten years.
+
+---
+
+## Part I: Synthesis
+
+Read the findings. In 60 seconds, give one sentence that answers the question, then three reasons at most.
+
+### I1. The toy library
+**Question.** Should this toy-rental start-up raise money to expand to five cities?
+**Findings.** (a) Members love it: 9 out of 10 would recommend it. (b) Members stay 14 months. (c) Each new member costs $85 and contributes $11 a month. (d) 40% of toys come back needing repair. (e) Repairs take 60% of staff time. (f) Two rivals closed last year. (g) The warehouse is 95% full.
+```calc
+Value of a member: 14 × 11 = 154
+Value compared with cost: 154 ÷ 85 = 1.8
+```
+**A good answer.** "Not yet. Fix repairs in one city first. Members stay and pay back what they cost, but only 1.8 times. Repairs consume most of the staff and grow with every new member. Five cities would multiply the weakest part of the business."
+**Why it works.** It answers, uses four findings and leaves out three. Rivals closing is interesting and changes nothing.
+**Trap.** Reporting all seven findings in order.
+
+### I2. When the evidence disagrees
+**Question.** Why are customers leaving this meal-kit company?
+**Findings.** (a) In the exit survey, 58% choose "too expensive". (b) Prices have not changed in two years. (c) People who had a late delivery in the first month leave three times as often. (d) Late deliveries doubled last spring, when losses began. (e) People who leave spend more on food afterwards.
+**A good answer.** "Late deliveries, not price. Losses started when delays doubled, and people who suffer an early delay leave three times as often. Price is the easy box to tick. Prices have not moved, and leavers go on to spend more elsewhere."
+**Why it works.** It trusts behaviour and timing over stated reasons, and it explains the finding that disagrees.
+**Trap.** Averaging the two stories: "price and delivery are both factors".
+
+### I3. The one-minute update
+**Question.** The chair asks, "Where are we on the new factory?" The project has 40 open issues.
+**Findings.** (a) Building work is on schedule. (b) The packing machine will arrive seven weeks late. (c) Without it, the factory can run at 60%. (d) A rented machine costs $90,000 and arrives on time. (e) Peak season starts four weeks after the planned opening. (f) Hiring is at 80%.
+**A good answer.** "We will open on time, but we need your approval today for $90,000. The packing machine is seven weeks late, and without it we would enter peak season at 60%. A rented machine closes the gap. Everything else is on track, and hiring is the item I am watching."
+**Why it works.** Status, decision, reason, reassurance, in that order.
+**Trap.** Starting with what has been done.

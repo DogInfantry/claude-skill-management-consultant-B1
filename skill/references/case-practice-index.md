@@ -28,7 +28,7 @@ Use this page to choose the next case. Open only the file you need.
 
 Never do two cases from the same sector in a row. If the same skill scores below 2 twice, drill it before the next case.
 
-**File codes:** M = `case-bank-interview-classics.md` (mock format) · Q = `practice-cases-quantified.md` · W = `case-bank-worked.md` · U = `case-bank-unconventional.md` · N = `india-guesstimates-and-cases.md` · R = `product-rca-casebank.md` · S = `product-sense-casebank.md` · C = `case-interview.md`
+**File codes:** M = `case-bank-interview-classics.md` (mock format) · Q = `practice-cases-quantified.md` · W = `case-bank-worked.md` · U = `case-bank-unconventional.md` · N = `india-guesstimates-and-cases.md` · R = `product-rca-casebank.md` · S = `product-sense-casebank.md` · C = `case-interview.md` · A = `ai-assisted-case-interview.md` (solved live with an AI tool)
 
 ## Profitability
 
@@ -50,6 +50,7 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Adhesives and the small customer | Q 3 | Chemicals | Advanced |
 | Crop insurance | Q 9 | Insurance | Advanced |
 | Credit for corner shops | N 10 | Financial services | Advanced |
+| Car washes, with an AI tool | A 1 | Services | Foundation |
 
 ## Market entry and new products
 
@@ -69,6 +70,7 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Vet on wheels | M 5 | Animal health | Advanced |
 | Refill station | W B6 | Retail | Advanced |
 | Sweets that travel | N 6 | Food | Advanced |
+| Moving crates, with an AI tool | A 2 | Rental | Core |
 
 ## Pricing
 
@@ -82,6 +84,10 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Pallets that linger | M 7 | Logistics | Advanced |
 | Translators with AI | W C2 | Business services | Advanced |
 | Service contracts | W C3 | Instruments | Advanced |
+| Pay for the year | W C7 | Software | Foundation |
+| Paint by the part | W C8 | Chemicals | Core |
+| Seats or documents? | W C5 | Software | Advanced |
+| Paying an AI by result | W C6 | AI | Advanced |
 
 ## Growth
 
@@ -90,6 +96,12 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Climbing gyms | Q 4 | Leisure | Core |
 | Sharing tractors | N 4 | Agriculture | Core |
 | Online language lessons | Q 5 | Education | Advanced |
+| The gap | W F1 | Food | Foundation |
+| The plateau | W F3 | Software | Foundation |
+| More from the same customers | W F2 | Distribution | Core |
+| Board games abroad | W F4 | Consumer goods | Core |
+| The waiting list | W F5 | Education | Advanced |
+| Planting videos, with an AI tool | A 3 | Subscription | Advanced |
 
 ## Deals and investment
 
@@ -104,6 +116,10 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Two bakeries | M 8 | Food | Advanced |
 | Harbour software | M 9 | Software | Advanced |
 | Selling the test laboratory | W D3 | Chemicals | Advanced |
+| The valve maker's service arm | W D6 | Industrials | Core |
+| The biogas plant | W D5 | Energy | Advanced |
+| Language schools | W D7 | Education | Advanced |
+| Twenty years of parking | W D8 | Infrastructure | Advanced |
 
 ## Operations
 
@@ -133,6 +149,14 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | The court's old computer system | U 4 | Government | Advanced |
 | One kitchen, five charities | U 7 | Non-profit | Advanced |
 | Reading tutors | U 8 | Non-profit | Advanced |
+| Paid to discount | W G2 | Industrials | Foundation |
+| How many supervisors? | W G1 | Logistics | Core |
+| Fewer desks | W G4 | Insurance | Core |
+| Two studios, one payroll | W G3 | Design | Advanced |
+| Missed appointments | W H1 | Health | Foundation |
+| The unclaimed benefit | W H3 | Welfare | Core |
+| Keeping cool | W H4 | Cities | Core |
+| The empty bus | W H2 | Transport | Core |
 
 ## Product
 
@@ -156,10 +180,18 @@ Never do two cases from the same sector in a row. If the same skill scores below
 
 ## Estimates and skill drills
 
+| Synthesis exercise | Where | Level |
+|---|---|---|
+| The toy library | W I1 | Core |
+| When the evidence disagrees | W I2 | Advanced |
+| The one-minute update | W I3 | Core |
+
+
 | What | Where |
 |---|---|
 | 24 estimates by method | `guesstimate-drill-bank.md` |
 | 5 India estimates | `india-guesstimates-and-cases.md` |
+| Working with an AI tool: the loop, checks and scoring | `ai-assisted-case-interview.md` |
 | Quick math, charts, structures, 12 errors to find, 6 changes to explain | `case-cracking-drills.md` |
 
 ## Choosing the next case

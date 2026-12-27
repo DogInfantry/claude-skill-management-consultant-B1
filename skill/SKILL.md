@@ -65,6 +65,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | File | Use for |
 |---|---|
 | `references/case-practice-index.md` | Choose the next case or a study plan |
+| `references/ai-assisted-case-interview.md` | Cases solved live with an AI tool: method, checks, scoring, 3 practice runs |
 | `references/case-type-cheat-sheets.md` | One card per case type |
 | `references/case-types.md` | Full playbook per case type |
 | `references/case-interview.md` | Interview process, formats and opening moves |
@@ -72,7 +73,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | `references/case-facilitation-and-scoring.md` | Run, score and coach a mock |
 | `references/case-bank-interview-classics.md` | 12 mock cases with held-back data |
 | `references/practice-cases-quantified.md` | 12 longer number-led cases |
-| `references/case-bank-worked.md` | 24 short cases |
+| `references/case-bank-worked.md` | 48 short cases, including growth, people, public sector and synthesis |
 | `references/case-bank-unconventional.md` | 8 cases on people, public services, technology and impact |
 | `references/case-pattern-library.md` | Recurring patterns, tell-tale signs and failure modes |
 | `references/case-cracking-drills.md` | Math, charts, structures, spotting errors |
@@ -172,9 +173,10 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 ### AI
 | File | Use for |
 |---|---|
-| `references/genai-enterprise-strategy.md` | AI strategy, cost, governance and rollout |
+| `references/genai-enterprise-strategy.md` | AI strategy, use cases, business case, governance and law |
+| `references/ai-product-and-agent-economics.md` | Script, model or agent, cost per completed task, testing, limits |
 | `references/ai-ml-analytics.md` | Data science use cases and value |
-| `references/ai-orchestration.md` | Combining people, models and agents |
+| `references/ai-orchestration.md` | Using AI on a project: dividing work, checking, client data, pricing |
 | `references/pyramid-to-diamond.md` | How AI changes consulting teams |
 
 ### Communication
@@ -241,7 +243,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 ### India
 | File | Use for |
 |---|---|
-| `references/india-sector-primers.md` | 28 sectors: size, structure, drivers, terms |
+| `references/india-sector-primers.md` | 34 sectors: size, structure, drivers, terms |
 | `references/india-corporate-houses.md` | Business groups |
 | `references/india-guesstimates-and-cases.md` | Dated benchmark numbers, 5 estimates, 10 cases |
 | `references/india-pm-cases.md` | Product interviews with India examples |

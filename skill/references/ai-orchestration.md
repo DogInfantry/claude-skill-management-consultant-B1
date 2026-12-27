@@ -1,345 +1,209 @@
-# AI Orchestration for Management Consultants
+# Working with AI on a Project
 
-**A Practitioner Reference for Leading AI-Enabled Transformations**
+How a consultant divides work between people, models and agents, checks the result, protects the client and prices the work. For AI strategy, use `genai-enterprise-strategy.md`. For design and cost of an AI product, use `ai-product-and-agent-economics.md`.
 
----
+Facts about models were checked in December 2026. Worked figures are `[ILLUSTRATIVE]` and machine-checked.
 
-## Table of Contents
+## Contents
+- [Your job when AI does the first draft](#your-job-when-ai-does-the-first-draft)
+- [Dividing the work](#dividing-the-work)
+- [Briefing an AI](#briefing-an-ai)
+- [Ways to combine agents](#ways-to-combine-agents)
+- [Checking AI work](#checking-ai-work)
+- [What to know about models](#what-to-know-about-models)
+- [Getting the data ready](#getting-the-data-ready)
+- [Protecting the client](#protecting-the-client)
+- [Team and roles](#team-and-roles)
+- [Selling and pricing](#selling-and-pricing)
+- [Staying independent of vendors](#staying-independent-of-vendors)
+- [Is the client ready?](#is-the-client-ready)
 
-1. [The Three-Layer AI Framework](#the-three-layer-ai-framework)
-2. [The Consultant as AI Orchestrator](#the-consultant-as-ai-orchestrator)
-3. [AI Literacy for Senior Consultants](#ai-literacy-for-senior-consultants)
-4. [Selling AI-Enabled Consulting](#selling-ai-enabled-consulting)
-5. [Technical Agnosticism and Platform Neutrality](#technical-agnosticism-and-platform-neutrality)
-6. [Cybersecurity and Data Privacy](#cybersecurity-and-data-privacy-for-consultants)
+## Your job when AI does the first draft
 
----
+Drafting becomes cheap. Four things do not:
 
-## The Three-Layer AI Framework
+1. **Asking the right question.** A model answers the one it is given.
+2. **Knowing what is missing.** It cannot see the politics, the failed attempt in 2019 or the number nobody trusts.
+3. **Checking.** You sign the page, so you are responsible for every figure on it.
+4. **Getting people to act.** That still happens in rooms.
 
-Modern AI transformation follows a sequential, risk-managed progression from data foundations to autonomous operations.
+Use the time saved to talk to more customers, test the answer harder or finish sooner. Do not use it to make a longer deck.
 
-### Layer 1: Data Engineering (Months 1-3)
+## Dividing the work
 
-The foundation. Without this, AI is science fiction.
+| Work | AI | Person |
+|---|---|---|
+| Framing the problem | Suggests angles you missed | Decides the question with the client |
+| Desk research | Finds, reads and summarises | Opens the source for every fact used |
+| Interviews | Drafts the guide, transcribes, groups themes | Asks, listens, notices what is avoided |
+| Data work | Writes code, cleans, charts | Agrees definitions, checks totals to a known figure |
+| Modelling | Builds the first version, tests cases | Chooses assumptions, reviews formulas |
+| Storyline and pages | Drafts and shortens | Writes the headline, cuts pages |
+| Recommendation | Argues the other side | Decides |
+| Client meetings | Prepares likely questions | Everything else |
 
-- **Data Pipelines**: ETL/ELT frameworks that move data from legacy systems (SAP, Salesforce, databases) into a unified lake or warehouse. Consultants should understand CDC (Change Data Capture) and event streaming.
-- **Data Provenance**: Every data point needs lineage—where it originated, transformations applied, last refresh. Clients often discover data quality issues here.
-- **Continuous Quality Checks**: Automated anomaly detection, completeness monitoring, outlier flagging. This reduces hallucinations downstream.
-- **Bias Detection**: Statistical audits to identify representation gaps, protected attribute leakage, and historical data bias before training models.
-- **Governance Layer**: Data catalogues, access controls, RBAC, audit logs. Non-negotiable for regulated sectors.
+**A simple test.** Give AI the task if checking takes much less time than doing. If checking means doing the work again, do it yourself.
 
-**Consultant's Role**: Scope the data estate, identify schema gaps, define quality SLAs, design governance policy.
+A task takes 6 hours by hand. Drafting with AI takes half an hour and checking takes 1.5.
 
-### Layer 2: Analytics & AI (Months 2-4)
+```calc
+Hours with AI: 0.5 + 1.5 = 2.0
+Hours when a third of drafts must be redone: 2.0 + 6 ÷ 3 = 4.0
+```
 
-Raw data becomes intelligence.
+## Briefing an AI
 
-- **Supervised Learning Models**: Predictive analytics—churn prediction, demand forecasting, pricing optimization. Models inherit data quality; garbage in equals garbage out.
-- **Unsupervised Learning**: Clustering, anomaly detection for customer segmentation or fraud detection.
-- **Real-Time Dashboards**: Looker, Tableau, Power BI connected to ML pipelines. Decision-makers need live insights, not batch reports.
-- **Feature Engineering**: Domain experts work with data engineers to create meaningful variables from raw data. This step often yields the highest ROI.
+Brief it as you would a capable new colleague who knows nothing about the client.
 
-**Consultant's Role**: Define KPIs, design metrics architecture, validate model assumptions, frame business logic constraints.
+1. **Purpose.** What decision is this for, and who reads it?
+2. **Task.** One result, stated plainly.
+3. **Material.** The files and facts to use, and whether it may search for more.
+4. **Method and limits.** Definitions, period, currency, what to leave out.
+5. **Output.** Format, length and an example if style matters.
+6. **Honesty.** Mark assumptions, cite the source for each fact, and say what it could not find.
 
-### Layer 3: UX Automation & Agents (Months 3-6)
+> "The board decides on Friday whether to close two depots. Using the attached cost file only, calculate the yearly saving for each depot in FY26 rupees. Leave out head-office cost. Give a table with the formula for each line, then list any cost you were unsure how to treat. Do not make a recommendation."
 
-Orchestration—the layer where AI becomes *autonomous*.
+Newer models follow instructions closely. Say what you want once. Piling on "be thorough" and "check twice" mostly adds length and cost.
 
-- **Multi-Agent Systems**: Specialized agents for research, analysis, draft generation, scenario modeling. Each agent is narrowly scoped; orchestrators chain them.
-- **Workflow Automation**: Document processing, contract review, recommendation engines. Humans review, agents execute.
-- **Self-Correcting Systems**: Agents that detect errors, retry with different prompts, escalate when uncertain.
-- **Human-in-the-Loop**: Feedback loops where human corrections train better prompts and workflows.
+## Ways to combine agents
 
-**Consultant's Role**: Design UX workflows, define escalation rules, set guardrails, integrate with existing systems.
+| Pattern | How it works | Use when |
+|---|---|---|
+| **One agent** | Does the whole task | Start here. Usually enough |
+| **Chain** | Each step feeds the next, with a check between | Steps are fixed and different |
+| **Side by side** | Several take separate parts | Parts do not depend on each other, such as ten competitors |
+| **Maker and checker** | One drafts, a fresh one looks for faults | Mistakes are costly and can be described |
+| **Lead and helpers** | One plans, hands out work, combines | The job is too large for one to hold |
 
-### Governance and Risk Controls
+More agents mean more cost and more joins where facts get lost. Add one only when you can say what it fixes.
 
-- **Layer 1**: Data quality SLAs, lineage audits, compliance controls
-- **Layer 2**: Model validation, performance monitoring, drift detection
-- **Layer 3**: Output review gates, hallucination detection, audit trails, user feedback loops
+**Between steps,** pass structured results with sources, not paragraphs. Keep the raw material, so that any figure can be traced back.
 
-**Timeline**: 3-6 months for full stack depends on data maturity. Ready-state clients (strong data governance, clean schemas): 3-4 months. Legacy estates: 6+ months.
+**A checker must be independent.** Give it the source and the draft, not the first agent's reasoning. Ask it for faults, not for an opinion. Then check its findings, because checkers also invent problems.
 
----
+## Checking AI work
 
-## The Consultant as AI Orchestrator
+| Level | What | Check |
+|---|---|---|
+| **Light** | Sorting, formatting, first ideas | Read a sample |
+| **Normal** | Summaries, code, charts | Match totals to a known figure. Open the sources you rely on |
+| **Full** | Anything a client will see or act on | Every number and name traced to a source by a person |
 
-Your role has evolved. You are no longer a "manager of junior analysts." You are an orchestrator of human-AI pods.
+**Seven quick questions**
+1. Does each fact have a source, and does the source say that?
+2. Do totals match something already agreed?
+3. Is any precise figure there without a source?
+4. Are dates, currency and units the same throughout?
+5. Is it mixing cause with two things that move together?
+6. What would I expect to see that is not here?
+7. Does it agree with me too easily?
 
-### Designing AI-Augmented Workflows
+**Signs of invention:** round percentages credited to "studies", quotations nobody can find, reports with plausible titles, and rows of a table that are too neat.
 
-Traditional consulting workflow:
-1. Research (analyst, 40 hours)
-2. Analysis & synthesis (manager, 20 hours)
-3. Draft generation (associate, 15 hours)
-4. Client review cycles (partner, 10 hours)
+**Keep a short log** of mistakes found: task, type and how it was caught. After a month it tells you where to check harder and where to relax.
 
-**AI-Augmented workflow:**
-1. Research (AI agent + analyst oversight, 8 hours)
-2. Analysis & synthesis (AI preprocessing + manager judgment, 12 hours)
-3. Draft generation (AI + human edit, 4 hours)
-4. Client review cycles (partner validation only, 3 hours)
+## What to know about models
 
-**Productivity multiplier: 4-5x time compression, improved quality.**
+- **They predict text.** They can reason well and still state something false in the same calm voice.
+- **They hold a lot, but not evenly.** Leading models accept about a million tokens at once, very roughly 550,000 English words. Choose the material anyway. A short, relevant pack beats everything you have.
+- **They reason for longer if told to.** Many now have an effort setting. Use low for simple tasks and high for difficult ones. It affects cost and time as well as quality. Older advice about lowering "temperature" does not apply to several of the newest models, which no longer accept the setting.
+- **Use code for sums.** Ask the tool to calculate with code and show it.
+- **Knowledge stops at a date.** For anything recent, supply the document or allow a search.
+- **The same request can give different answers.** For work that must be repeatable, save the prompt, the model version and the inputs.
+- **Models built for prediction** (demand, churn, fraud) are different from language models. They need past data, a separate test set and regular checks as the world changes. See `ai-ml-analytics.md`.
 
-### Prompt and Workflow Design
+## Getting the data ready
 
-Chaining is power. Orchestrate agents sequentially:
+Three layers, built in this order. You do not need to finish one everywhere before starting the next: do all three for one use.
 
-- **Agent 1 (Research)**: "Search market reports, regulatory filings, competitor websites. Synthesize 5-10 key insights per domain."
-- **Agent 2 (Structuring)**: "Take Agent 1's output. Organize into MECE framework: market size, growth, margins, key players, regulatory risks."
-- **Agent 3 (Draft)**: "Generate executive summary, 3 scenarios, recommendations with confidence levels. Cite sources."
-- **Agent 4 (QA)**: "Fact-check claims against source documents. Flag unverified assertions. Suggest alternative framings."
+| Layer | Must be true | Question to ask |
+|---|---|---|
+| **1. Data** | The right data exists, someone owns it, people agree what it means | "Show me last month's number from two systems. Do they match?" |
+| **2. Analysis** | Measures and definitions are agreed and tested | "What decision changes if this moves?" |
+| **3. Action** | Output reaches people in the tools they use, with limits and a way back | "What happens in the first hour after it is wrong?" |
 
-**Critical design principle:** Each agent outputs structured data (JSON/tables), not prose. Structure enables the next agent to validate, iterate, and improve.
+Unfinished data is the usual reason for delay. Test it in week one with a real question.
 
-### Quality Control: When Humans Must Intervene
+## Protecting the client
 
-AI generates; humans validate. Know what to trust:
+**Before any client data goes into a tool**
+- Check the contract, the client's own AI policy and your firm's approved list.
+- Confirm where the data goes, how long it is kept and that it will not be used for training.
+- Remove names and personal details that the task does not need.
+- Never use a personal account.
+- Tell the client where AI is used in the work. Agree it at the start.
 
-- **Trust**: Data aggregation, pattern matching, scenario permutation, time-series extrapolation (with confidence intervals)
-- **Verify**: Client-facing claims, regulatory interpretations, financial models, strategic recommendations
-- **Override**: When algorithmic output contradicts client context you know (org politics, market timing, regulatory stance)
+**Risks to look for in a client's systems**
 
-**Hallucination Detection Checklist:**
-- Is every claim traceable to a source document?
-- Do numeric outputs have confidence intervals or error bands?
-- Is the logic transparent (show reasoning) or a black box (weights hidden)?
-- Does the recommendation align with client constraints (budget, timeline, risk appetite)?
+| Risk | Example | Control |
+|---|---|---|
+| **Hidden instructions** | A supplier's PDF tells the agent to approve it | Treat outside text as data, and approve risky actions by hand |
+| **Too much access** | An assistant can read every salary | Its own identity, least access, regular review |
+| **Leaks** | Staff paste contracts into a free tool | An approved tool that is easier to use, and clear rules |
+| **Exposed keys** | A password saved in shared code | Secret storage, scanning, rotation |
+| **Bad source data** | An out-of-date policy still in the library | Owners and expiry dates for documents |
+| **No record** | Nobody can say why a claim was refused | Logs of inputs, actions and approvals |
 
-### Human-AI Pod Structure
+Rules by country: [the law section](genai-enterprise-strategy.md#the-law-december-2026).
 
-Optimal team: 1 partner (orchestrator) + 1-2 AI specialists (prompt engineers) + 1 analyst + 3-4 AI agents.
+## Team and roles
 
-- **Partner**: Strategy, client relationship, judgment calls, escalations
-- **AI Specialist**: Agent design, workflow optimization, model tuning
-- **Analyst**: Research, data validation, QA of AI outputs
-- **Agents**: Parallel execution of research, analysis, drafting, scenario modeling
+A team can be smaller, but it still needs experienced people at the start, to set the question, and at the end, to check the answer.
 
----
+| Role | Does |
+|---|---|
+| **Lead** | Owns the question, the client and the answer |
+| **Expert in the subject** | Says what is plausible and what is missing |
+| **Analyst** | Runs the AI work, checks it and keeps the evidence trail |
+| **Data or AI engineer** | Joins when systems must be connected or a tool will stay |
 
-## AI Literacy for Senior Consultants
+**Train juniors on purpose.** If they only check, they never learn what good looks like. Have them do the first one by hand, then compare. How firms are changing shape: `pyramid-to-diamond.md`.
 
-You don't need to code. You do need mental models.
+## Selling and pricing
 
-### Core Concepts
+If work takes fewer hours, charging by the hour gives the gain away and rewards slowness.
 
-**Large Language Models (LLMs):**
-- Pattern-matching systems trained on billions of words. Incredibly good at synthesis; prone to confabulation.
-- Token limits: every LLM has a maximum context window (GPT-4: 128k tokens ≈ 100 pages). Design workflows to stay within limits.
-- Temperature & sampling: higher temperature = more creative but less reliable. Use low (0.3) for client work.
+| Model | Works when | Watch |
+|---|---|---|
+| **Fixed price for a defined result** | Scope is clear | Changes in scope |
+| **Subscription or retained team** | The need continues | Agree what is included |
+| **Share of the benefit** | The benefit can be measured and you influence it | Baseline, timing, a cap |
+| **By the hour** | The scope is truly unknown | Say why, and set a limit |
 
-**Machine Learning Models:**
-- Supervised learning (labeled data): high accuracy but requires labeled training sets. Expensive to create.
-- Unsupervised learning (unlabeled data): finds patterns without labels but harder to interpret.
-- *Drift*: Models degrade over time as real-world data changes. Requires retraining cadence.
+**Example.** A project used to take 1,200 hours at a cost of $110 an hour and sold for $240,000, or $200 an hour. With AI it takes 750 hours plus $9,000 of tools.
 
-**Analytics:**
-- Correlation ≠ causation. Even clear patterns can be confounded.
-- Simpson's Paradox: aggregated trends can reverse when disaggregated. Always slice by segment.
+```calc
+Old margin: 240,000 − 1,200 × 110 = 108,000
+New cost: 750 × 110 + 9,000 = 91,500
+Margin if hours are billed at the old $200 rate: 750 × 200 − 91,500 = 58,500
+Margin at a fixed price of $210,000: 210,000 − 91,500 = 118,500
+```
 
-### Failure Modes: Know Them to Avoid Them
+The client pays 12.5% less and gets it sooner. The firm earns more than before. Billing by the hour would nearly halve the margin.
 
-| Failure Mode | Cause | Example | Mitigation |
-|---|---|---|---|
-| **Hallucination** | LLM generates plausible but false information | Agent invents analyst name or cites non-existent study | Cross-check all claims against source documents |
-| **Bias** | Training data reflects historical inequities | Model predicts higher churn for minority customer segments | Audit predictions by demographic group; adjust model weights |
-| **Data Leakage** | Model trains on future information it shouldn't have access to | Predicting Q4 sales using Q4 data included in training set | Enforce strict temporal separation between train/test data |
-| **Overfitting** | Model memorizes noise rather than true patterns | High accuracy on historical data but fails on new customers | Use hold-out test sets; monitor real-world performance drift |
-| **Concept Drift** | Real world changes, model assumption breaks | Model trained pre-pandemic; now irrelevant | Retraining cadence; live monitoring dashboards |
+**Do not promise** "five times faster". Promise a date, a result and how it will be checked.
 
-### Privacy and Regulatory Landscape
+## Staying independent of vendors
 
-**GDPR (EU):**
-- Right to explanation: users can request why AI made a decision about them
-- Data minimization: collect only what's necessary
-- Avoid "automated decision-making" without human review for decisions affecting individuals
+- Recommend from a test on the client's own cases, and say so if you have a commercial tie to a vendor.
+- Keep instructions, examples and tests outside the vendor's product, in the client's hands.
+- Prefer common ways to connect tools and data over private ones.
+- Ask for the exit before signing: export format, notice before a model is withdrawn, price changes.
+- Accept some lock-in when it buys speed. Just write down what leaving would cost.
 
-**EU AI Act (2024):**
-- High-risk systems (recruitment, credit scoring, law enforcement): require impact assessments, human oversight, transparency
-- Prohibited: social credit systems, subliminal manipulation
-- As a consultant, you must assess client AI system risk classifications and design governance accordingly
+## Is the client ready?
 
-**US Landscape (fragmented by sector):**
-- Healthcare (HIPAA): de-identification requirements before using in AI training
-- Finance (Gramm-Leach-Bliley): consumer data encryption, incident notification
-- California (CCPA): users can opt out of data sales
+Score each from 1 to 5.
 
-**Practical Rule:** If client data contains PII (names, emails, health data, financial records), assume GDPR applies globally if any EU customers exist. Anonymize or contractually forbid AI model training on that data.
+| Area | 1 | 5 |
+|---|---|---|
+| **Purpose** | "We need AI" | A named problem with a cost |
+| **Data** | Scattered, disputed | Owned, trusted, reachable |
+| **People** | Nobody has the time | Business owner and builder named |
+| **Control** | No rules, or a ban | Clear limits and quick approval |
+| **Will to change** | A tool added to the old process | Leaders ready to change roles and targets |
 
-### Model Risk: Trust Calibration
-
-Three questions before acting on AI output:
-
-1. **Is the prediction probabilistic or binary?** Probabilistic (0.73 churn risk) is more trustworthy than binary (WILL churn). Ask for confidence intervals.
-2. **How was the model trained?** Recent data? Cross-validated? Backtested on hold-out periods? Or a black box?
-3. **What's the cost of being wrong?** Recommending a feature (low cost if wrong) vs. restructuring a division (high cost). Scale verification effort accordingly.
-
----
-
-## Selling AI-Enabled Consulting
-
-The value proposition has shifted.
-
-### Service Offering Design
-
-Traditional: "We'll research your market, analyze competitors, and deliver a 100-slide deck. 12 weeks, $500k."
-
-**AI-Enabled:** "We'll automate research and initial analysis using AI agents, freeing your leadership team to focus on strategy validation and decision-making. Faster, cheaper, better quality. 6 weeks, $300k. Option to expand: we embed an AI pod inside your team for 6 months post-engagement."
-
-**What to Automate:**
-- Literature reviews, market research aggregation
-- Data cleaning and exploratory analysis
-- Draft generation (frameworks, scenarios, financials)
-- Performance benchmarking across peers
-
-**What Stays Manual:**
-- Strategy framing and problem definition
-- Client stakeholder validation
-- High-stakes assumptions (e.g., growth rate) and overrides
-- Change management and organizational design
-
-### Pricing Models
-
-**Effort-Based (Legacy):** $X per day × people × weeks. Transparent but doesn't reward AI leverage.
-
-**Value-Based (Better):** Price based on outcomes—e.g., "We'll identify $5M in cost savings. Fee: $300k (6% of savings)." Aligns incentives but requires confidence in models.
-
-**Hybrid (Practical):** "Base fee of $250k covers research, analysis, and initial recommendations using AI agents. If findings exceed 15% cost savings, we earn $50k bonus. If less than 10%, we rebate $50k." Shares risk, rewards results.
-
-**AI Readiness Assessment as Gateway:** Sell a 4-week diagnostic ($75k) to assess data maturity, skill gaps, and AI readiness. Output: roadmap for full transformation. Converts 60% to Phase 2 engagements.
-
-### Building AI Business Cases for Clients
-
-Clients fear AI. Address directly:
-
-**Fear:** "AI will eliminate jobs."
-**Reframe:** "AI augments and accelerates your team. Analyst productivity increases 4-5x. You redeploy headcount to higher-value work: strategy, client relationships, innovation. Net: smaller team doing bigger impact."
-
-**Financial Model:**
-- Cost savings: 200 hrs/month automation → 2 FTE reduction → $300k annual savings
-- Revenue uplift: faster insights enable faster product launches → $2M incremental revenue
-- One-time cost: 6 months implementation, $500k
-- Payback: 3-4 months
-
-**Roadmap:**
-- Phase 1 (Months 1-3): Data readiness + pilot agents
-- Phase 2 (Months 4-6): Full orchestration + embed team in client
-- Phase 3 (Months 7-12): Expand to adjacent use cases, optimize cost
-
----
-
-## Technical Agnosticism and Platform Neutrality
-
-Your advisory must not be hostage to vendor interests.
-
-### Cloud Architecture Principles
-
-Clients choose AWS, Azure, or GCP. Your framework should be **portable**:
-
-- **Containers (Docker/Kubernetes):** Decouple application from infrastructure. AWS ECS = Azure AKS = GCP GKE in functionality. Know all three.
-- **Data Warehouse Agnostic:** Recommend Snowflake (runs on all clouds), not BigQuery (GCP-only) or Redshift (AWS-specific), unless client already locked in.
-- **API-First Integration:** APIs (REST, GraphQL) outlive platforms. Avoid proprietary SDKs.
-
-### Avoid Vendor Lock-In
-
-**Lock-In Risk Checklist:**
-- Does the vendor control data export? (Bad: Salesforce API rate limits data extraction)
-- Are costs transparent and portable? (Bad: AWS RI pricing rewards long-term commitment)
-- Can you replace components? (Bad: vendor-specific ML frameworks; good: open-source TensorFlow)
-
-**Recommendation Pattern:**
-"We'll architect on [cloud provider], but design so components are replaceable. If you need to migrate in Year 3, we can do so with 2-3 months effort instead of 6-12."
-
-### API Economy and Integration Architecture
-
-Modern enterprises are **API-first**:
-
-- Understand REST (CRUD operations), webhooks (event-driven), and GraphQL (query language).
-- Design integration patterns: sync (real-time) vs batch (nightly), point-to-point vs hub-and-spoke.
-- Know when to use middleware (MuleSoft, Zapier, n8n) vs custom code.
-
-### Zero Trust Architecture Basics
-
-Assume breach. Never trust based on network location.
-
-- Verify every user, every device, every request.
-- Micro-segmentation: divide network into zones, require authentication between each.
-- As a consultant, you should know this framework enough to spot when a client's AI deployment violates it (e.g., sharing credentials, storing secrets in code).
-
----
-
-## Cybersecurity and Data Privacy for Consultants
-
-Every management consultant now touches cybersecurity. Know the landscape.
-
-### Why Cyber Literacy Matters
-
-AI deployments attract attackers. Data breaches cost millions in fines and reputation damage. A consultant recommending AI without thinking through security is negligent.
-
-### Common Vulnerability Patterns in Enterprise AI
-
-| Vulnerability | Risk | Example | Control |
-|---|---|---|---|
-| **Credential Hardcoding** | Attackers find API keys in source code repos | Employee commits AWS key to GitHub; attacker mines crypto | Use secrets manager (AWS Secrets Manager, HashiCorp Vault) |
-| **Model Inversion** | Attackers reconstruct training data from model outputs | Attacker queries ML model repeatedly to recover customer records | Add differential privacy, limit query rates |
-| **Prompt Injection** | Attacker manipulates AI agent via malicious input | User inputs SQL injection into chatbot; agent executes query | Input validation, sandboxed execution, prompt shields |
-| **Data Exfiltration via AI** | Employee uses public ChatGPT with client data | Analyst pastes contract into ChatGPT for analysis; OpenAI trains on it | Data use agreements, on-prem LLMs, redaction before AI |
-| **Model Poisoning** | Attacker corrupts training data to degrade model | Competitor injects biased data into your churn model | Data validation, model versioning, monitoring |
-
-### Data Governance Frameworks
-
-Consultants should understand (and help clients implement):
-
-- **Metadata Management:** Know what data exists, where, who owns it, access levels.
-- **Classification:** Public, internal, confidential, restricted. Apply controls accordingly.
-- **Retention Policies:** How long to keep data? Legal holds? GDPR right to be forgotten?
-- **Audit Logging:** Every access recorded. Detective controls for breach investigation.
-
-### Sector-Specific Regulatory Requirements
-
-- **Healthcare (HIPAA):** Encrypt all PHI at rest and in transit. Audit logs mandatory. Business associate agreements required.
-- **Finance (PCI DSS, Gramm-Leach-Bliley):** Encryption, tokenization, PCI compliance for payment data. Regular penetration testing.
-- **Public Sector (FedRAMP):** If selling to US government, FedRAMP authorization needed. High bar.
-- **Automotive (ISO 26262):** Functional safety standards. AI used in autonomous systems requires safety validation.
-
-**As Consultant:** Ask early: "What regulatory bodies oversee your data? What's your compliance status today?" Design your AI architecture to *inherit* compliance, not bolt it on later.
-
----
-
-## Quick Reference: Consultant's AI Readiness Scorecard
-
-Rate client 1-5 on each dimension. Scores below 3 require remediation before AI pilots.
-
-| Dimension | Score 5 | Score 1 | What to Recommend |
-|---|---|---|---|
-| **Data Maturity** | Unified warehouse, >2yr history, automated quality checks | Data in silos, legacy systems, manual processes | Months 1-3: Data consolidation & governance |
-| **Talent** | Data engineers, ML engineers, product managers | No technical staff, hiring freeze | Recommend fractional hires or managed services |
-| **Governance** | Data governance office, CISO, risk framework | No framework, C-suite skeptical | Start with governance assessment |
-| **Regulatory** | Compliance officer, audit programs, vendor management | No awareness, high-risk industry | Regulatory impact assessment (mandatory) |
-| **Executive Alignment** | CEO/CFO committed to ROI metrics | CEO interested, CFO focused on cost | Spend 2 weeks on alignment before scoping |
-
-**If Total Score < 12/25:** Recommend governance and foundation engagement before transformation.
-**If Total Score 12-20/25:** 6-month transformation with strong consulting support.
-**If Total Score > 20/25:** 3-month transformation, focus on optimization and scaling.
-
----
-
-## Summary: Your Orchestration Mandate
-
-As a consultant, your job is to:
-
-1. **Architect** the three-layer AI framework for client context
-2. **Design** human-AI workflows that preserve judgment where it matters
-3. **Govern** AI systems to mitigate bias, hallucination, and regulatory risk
-4. **Build** the business case: time/cost savings, revenue uplift, talent redeployment
-5. **Advise** on vendor/platform strategy without bias
-6. **Protect** client data and reputation through security and privacy controls
-
-You are not the technologist building the system. You are the orchestrator designing how humans and AI work together to create competitive advantage.
-
----
-
-**Last Updated:** April 2026
-**Version:** 2.0 — AI Orchestration Framework
+- **Any score of 1:** fix that first. The total does not matter.
+- **Mostly 2 and 3:** do one narrow use from start to finish, and build the missing parts for it.
+- **Mostly 4 and 5:** redesign a whole process.

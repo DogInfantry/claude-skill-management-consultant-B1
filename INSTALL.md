@@ -138,7 +138,7 @@ Then open the folder in your agent of choice — the matching context file is pi
   ollama create management-consultant -f Modelfile
   ollama run management-consultant
   ```
-  > **Lite scope**: the Modelfile bakes the consultant *persona and method* into a system prompt — it does **not** embed the full library of 137 reference files. For deep specialist work, attach `skill/SKILL.md` and the relevant `skill/references/*` files to the conversation.
+  > **Lite scope**: the Modelfile bakes the consultant *persona and method* into a system prompt — it does **not** embed the full library of 139 reference files. For deep specialist work, attach `skill/SKILL.md` and the relevant `skill/references/*` files to the conversation.
 - **Any other LLM (ChatGPT, etc.)**: attach or paste `skill/SKILL.md` as context (same as Method 3), and reference the files under `skill/references/` as needed.
 
 ---

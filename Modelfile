@@ -2,7 +2,7 @@
 #
 # Builds a local model with the MBB consultant persona + method baked into the
 # system prompt. This is the LITE packaging: it does NOT embed the full
-# library of 137 reference files (too large for a system prompt). For deep
+# library of 139 reference files (too large for a system prompt). For deep
 # specialist work, attach skill/SKILL.md and the relevant skill/references/*
 # files to the conversation.
 #

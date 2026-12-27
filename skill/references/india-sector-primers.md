@@ -1,8 +1,8 @@
 # India Sector Primers — Market Structure at a Glance
 
-Fast, partner-level orientation for twenty-eight Indian sectors: the market shape, who leads, the value chain, the KPIs to speak in, the regulator, and the recurring case tension. Use immediately after problem framing on any India engagement or case, alongside `references/india-corporate-houses.md` (who the incumbents are) and `references/industry-heuristics.md` / `references/industry-intelligence.md` (global sector economics). Companion to `references/industry-heuristics.md`.
+Fast, partner-level orientation for thirty-four Indian sectors: the market shape, who leads, the value chain, the KPIs to speak in, the regulator, and the recurring case tension. Use immediately after problem framing on any India engagement or case, alongside `references/india-corporate-houses.md` (who the incumbents are) and `references/industry-heuristics.md` / `references/industry-intelligence.md` (global sector economics). Companion to `references/industry-heuristics.md`.
 
-**All figures are approximate, directional benchmarks** for structuring, not sourced facts — market sizes and growth rates move, so refresh before quoting to a client and label anything you extrapolate `[ILLUSTRATIVE]`. **Figures are dated** (mostly ~FY25–FY26 or CY2025, as stated next to each number; FY = April–March) and go stale within a year, so re-check the latest release before any client use. Every size is only as good as its metric: read the **Size & growth** bullet (what is measured, as of when, over which window) before quoting it, and run the checks in [Sizing traps across sectors](#sizing-traps-across-sectors).
+**All figures are approximate, directional benchmarks** for structuring, not sourced facts — market sizes and growth rates move, so refresh before quoting to a client and label anything you extrapolate `[ILLUSTRATIVE]`. **Figures are dated** (mostly ~FY25–FY26 or CY2025, and late 2026 for the last six sectors, as stated next to each number; FY = April–March) and go stale within a year, so re-check the latest release before any client use. Every size is only as good as its metric: read the **Size & growth** bullet (what is measured, as of when, over which window) before quoting it, and run the checks in [Sizing traps across sectors](#sizing-traps-across-sectors).
 
 **How to read the newer bullets.** *Size & growth* defines the metric, value, as-of date and growth window. *Five forces* rates threat of **E**ntry / **S**upplier power / **B**uyer power / threat of **Sub**stitutes as L, M or H. Rivalry is high in almost every Indian sector, so it is left out: the other four forces are where sectors differ. *Cost vs revenue drivers* separates the lines that move margin from the lines that move the top line. *Key terms* lists the vocabulary to use in the room.
 
@@ -36,6 +36,12 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 - [Pharmaceuticals](#pharmaceuticals)
 - [Quick commerce](#quick-commerce)
 - [Semiconductors & electronics](#semiconductors--electronics)
+- [Asset & wealth management](#asset--wealth-management)
+- [Chemicals](#chemicals)
+- [Data centres](#data-centres)
+- [Online gaming](#online-gaming)
+- [Real estate & construction](#real-estate--construction)
+- [Renewables & storage](#renewables--storage)
 - [Sizing traps across sectors](#sizing-traps-across-sectors)
 
 ## Overview map
@@ -53,7 +59,7 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 | IT / ITES | ~$315B tech-industry revenue, ~$246B exports (FY26E) | #1 offshoring hub | Export-led services majors | — | M / M / H / M-H |
 | Metals & mining | large | top producer (Al, Zn) | Concentrated | Ministry of Mines | — |
 | Oil & gas | ~89% crude import dependence; ~258 MMTPA refining (FY26) | 3rd-largest oil consumer; 4th-largest refiner | PSU-heavy + Reliance | MoPNG, PNGRB | L / H / M-H / M-H |
-| Power | ~411GW capacity | 3rd-largest producer/consumer | Gen + stressed discoms | CERC, Electricity Act 2003 | — |
+| Power | ~569 GW capacity (Nov 2026) | 3rd-largest producer/consumer | Gen + stressed discoms | CERC, Electricity Act 2003 | — |
 | Telecom | ~₹4.2 lakh cr (~$48B) gross revenue run-rate (Q4 FY26 × 4) | 2nd-largest subscriber base | Jio–Airtel duopoly + weak #3 + BSNL | TRAI, DoT | L / M / H / L-M |
 | Healthcare (hospitals) | ~$122B hospital market (2025 est.) | — | Fragmented; corporate chains consolidating | NMC, CDSCO, NABH (accreditation), state health depts | L / M-H / M / L |
 | Retail | ~$1.06T (2024); ~$1.1T (2025) | rank unverified | ~75–88% unorganised; organised chains + quick-commerce rising | DPIIT (FDI: 100% single-brand, 51% multi-brand) | M / L-M / H / H |
@@ -70,6 +76,12 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 | Pharmaceuticals | domestic ₹2.46 lakh cr (~$28B) + exports $31.1B (FY26) | 3rd-largest producer by volume | Fragmented branded generics | CDSCO/DCGI, NPPA (prices); US FDA for exports | L-M / M-H / M / M |
 | Quick commerce | ~$13–14B GMV (FY26) | rank unverified | 3-player oligopoly; leader ~44–50% | DPIIT (FDI), FSSAI, municipal zoning | L-M / M / H / M-H |
 | Semiconductors & electronics | ~$52–60B chip consumption (2024–25), mostly imported | negligible producer | 12 approved projects; 1 silicon fab | MeitY (India Semiconductor Mission) | L / H / M-H / L-M |
+| Asset & wealth management | ₹88.89 lakh cr mutual fund assets (Nov 2026) | — | Bank-backed fund houses lead; distributors hold the client | SEBI | M / M / M-H / H |
+| Chemicals | ~$220B (2023); $155–260B by scope | ~3.5% of global value chain | Few bulk majors, many speciality firms | DCPC, pollution boards, BIS | M / H / M / L-M |
+| Data centres | ~1.8 GW operating (Jun 2026) | 3rd in Asia-Pacific by operating capacity | Mumbai ~50%; global and Indian operators | MeitY, state policies | M / H / H / M |
+| Online gaming | ~$1.0–1.5B without money games (2025) | — | Money games banned from 1 May 2026 | Online Gaming Authority of India | H / H / H / H |
+| Real estate & construction | Construction GVA ₹26.55 lakh cr (FY26) | — | Local and fragmented; listed developers gaining | State RERA, SEBI (REITs) | M / M-H / M / M |
+| Renewables & storage | 309.7 GW incl. large hydro (Nov 2026); ~21 GWh batteries (Dec 2026) | 3rd-largest renewable capacity | Auction-led; large owners consolidating | MNRE, CERC, state commissions (SECI runs tenders) | M-H / M-H / H / M |
 
 ---
 
@@ -117,7 +129,7 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 
 ## Financial services (ex-banking)
 - **Snapshot.** Deep and digitizing; the stock market is projected to approach ~$5T (top-5 globally). Segments: capital markets (broking, IB, AMC), insurance (life/non-life), and NBFCs.
-- **Benchmarks.** MF AUM ~$478B with only ~5–6% penetration (long runway); insurance AUM heading toward ~$1T. FDI in insurance companies is now allowed up to 100% (raised from 74% by a December 2025 amendment); see [Insurance](#insurance).
+- **Benchmarks.** Mutual fund assets ₹88.89 lakh crore (Nov 2026) with low household penetration; see [Asset & wealth management](#asset--wealth-management); insurance AUM heading toward ~$1T. FDI in insurance companies is now allowed up to 100% (raised from 74% by a December 2025 amendment); see [Insurance](#insurance).
 - **Leaders.** Bajaj Finance (NBFC), HDFC/ICICI Pru & LIC (insurance), and AMC majors.
 - **Regulators.** RBI (NBFCs), SEBI (markets), IRDAI (insurance).
 - **KPIs.** AUM growth, NIM, credit cost/GNPA (lending), combined ratio (insurance), expense ratio, cross-sell.
@@ -175,7 +187,7 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 - **Case tension.** Import-price and geopolitics exposure (crude sourcing diversified toward Russia/Guyana); refining-margin cyclicality; and the capital pivot into the energy transition (green hydrogen, biofuels).
 
 ## Power
-- **Snapshot.** ~411GW installed capacity vs. ~205GW peak demand; India is the 3rd-largest producer/consumer. Mix ~57% thermal, ~30% renewables, plus hydro/nuclear. National target ~500GW non-fossil.
+- **Snapshot.** 569.35 GW of installed capacity (Nov 2026); India is the 3rd-largest producer/consumer. Mix 44% thermal, 54% renewables including large hydro, 2% nuclear. Thermal still made ~71% of electricity in FY26. National target 500 GW non-fossil by 2030; see [Renewables & storage](#renewables--storage).
 - **Leaders.** NTPC (largest generator), Adani Power, Tata Power, JSW Energy; renewables led by Adani Green, ReNew, Tata Power.
 - **Chain.** Generation → transmission → distribution (discoms, the stressed link) → retail. Governed by the Electricity Act, 2003; regulated by CERC/SERCs; PPAs set economics.
 - **KPIs.** PLF (plant load factor), tariff (₹/kWh), AT&C losses, discom receivable days, renewable capacity adds.
@@ -403,6 +415,132 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 - **Key terms.** Fab, foundry, fabless, IDM, OSAT/ATMP, node (nm), mature vs leading-edge node, WSPM, yield, tape-out, EDA, compound semiconductor (SiC, GaN), DLI scheme, ISM.
 - **Case tension.** Design-strong, fab-weak: policy and capital go to back-end OSAT first (faster, less capital-intensive) while the first fab ramps on mature nodes for auto, industrial and power uses, not the leading edge. Trap: treating the ~$52–60B "market" as domestic production when almost all of it is imported. For global semiconductor economics, see `references/technology-media-telecommunications.md`.
 
+## Asset & wealth management
+- **Snapshot.** Mutual funds held ₹88.89 lakh crore at end-November 2026, up 10.0% in a year. Household savings are moving from deposits and gold into funds, mostly through small monthly plans (SIPs). Wealthier clients also use portfolio managers (PMS) and alternative funds (AIFs).
+- **Size & growth.** Four measures that must not be added together. (a) Mutual fund assets: ₹88.89 lakh crore (Nov 2026; equity 40.95, debt 18.65, passive 15.95, hybrid 12.17). (b) SIP inflow: ₹31,965 crore in Nov 2026 from 9.99 crore paying accounts; SIP assets are 21.9% of the total. (c) Portfolio-manager assets: ₹44.5 lakh crore (Sep 2026), about 72% of it provident-fund money, so not a measure of wealthy clients. (d) AIF commitments: ₹18.7 lakh crore (Sep 2026, +24%), of which only ₹7.5 lakh crore had been invested.
+- **Growth needs splitting.** In Nov 2026 fund assets rose 6.6% in one month while investors took out a net ₹4,179 crore. The rise was market prices, not new money. Always separate flows from market movement.
+
+```calc
+Fund assets, one-year growth: 88.89 ÷ 80.80 − 1 = 10.0%
+Fund assets, three-year yearly growth (Nov 2023 to Nov 2026): (88.89 ÷ 49.05)^(1 ÷ 3) − 1 = 21.9%
+Average monthly SIP per account, ₹: 31,965cr ÷ 9.99cr = 3,200
+```
+
+- **Leaders.** Funds: SBI, ICICI Prudential, HDFC, Nippon India, Kotak. Wealth: private banks, 360 ONE, Nuvama, Anand Rathi. Distribution: banks, independent distributors and online platforms.
+- **Value chain.** Product design → fund management → distribution and advice (where most of the client relationship sits) → registrar, custody and reporting.
+- **KPIs.** Assets by type, net flows, SIP inflow and stoppage ratio, yield on assets (basis points), cost to income, assets per relationship manager, share of direct plans.
+- **Five forces.** Entry M (licence and capital are modest, but track record and distribution take years). Suppliers M (distributors own the client, star managers can leave). Buyers M-H (direct plans and easy comparison). Substitutes H (deposits, property, gold, insurance, direct shares).
+- **Cost vs revenue drivers.** Cost: distributor commission, people, technology, compliance. Revenue: assets × fee rate. Equity earns far more than debt or passive, so **mix matters as much as size**.
+- **Key terms.** AUM, SIP, folio, total and base expense ratio, regular vs direct plan, trail commission, PMS, AIF (Category I, II, III), commitment vs drawdown, basis point.
+- **Regulator.** SEBI. From 1 April 2026 the base expense ratio is shown apart from brokerage and taxes, and brokerage charged to funds is capped at 6 basis points for shares and 2 for derivatives.
+- **Case tension.** Assets grow but fees fall, through regulation, passive funds and direct plans. Winners add low-cost reach in smaller towns or sell advice that clients will pay for. Trap: folios (28.96 crore) are not people, because one investor holds several.
+
+## Chemicals
+- **Snapshot.** A broad sector that feeds farming, medicines, textiles, cars and construction. India is strong in dyes, crop chemicals and custom manufacture, and short of petrochemicals and basic feedstocks. It is a net importer.
+- **Size & growth.** Estimates run from ~$155B to ~$260B because scope differs. The government think-tank puts the market at ~$220B (2023), ~3.5% of the global chemical value chain, with a trade deficit of ~$31B. Narrower counts give $155–165B. A wider one gives ~$258B for 2025. Its targets are 5–6% of the value chain and no deficit by 2030, and a $1 trillion sector by 2040. The last needs growth above 9% a year in dollars for about 15 years.
+
+```calc
+Growth needed to reach $1 trillion by 2040 from 2023: (1,000 ÷ 220)^(1 ÷ 17) − 1 = 9.3%
+Same target from the wider 2025 count: (1,000 ÷ 258)^(1 ÷ 15) − 1 = 9.5%
+```
+
+- **Segments.** Bulk and petrochemicals (scale, feedstock cost, global price cycle) · speciality (performance sold to a customer's recipe) · crop chemicals (monsoon, patents expiring) · inorganics such as soda ash and chlor-alkali (power cost) · contract manufacture for global innovators.
+- **Leaders.** Reliance (petrochemicals), Pidilite (adhesives), SRF and Gujarat Fluorochemicals (fluorine), UPL and PI Industries (crop), Tata Chemicals (soda ash), Aarti and Deepak Nitrite (intermediates).
+- **Value chain.** Crude, gas, salt and minerals → basic chemicals → intermediates → speciality products → formulation → industrial customers. Margin rises along the chain and volume falls.
+- **KPIs.** Spread (selling price less feedstock per tonne), plant use, EBITDA per tonne or per kg, share of income from the top ten customers, working-capital days, R&D share of sales, import dependence by input.
+- **Five forces.** Entry M (bulk needs scale; speciality needs approvals that take one to three years). Suppliers H (imported feedstock, one country often dominant). Buyers M (H in bulk, L-M once a speciality product is approved). Substitutes L-M.
+- **Cost vs revenue drivers.** Cost: feedstock, power and steam, effluent treatment, freight. Revenue: volume, spread, product mix, contracts won when buyers add a second country.
+- **Key terms.** Feedstock, cracker, spread, intermediate, custom synthesis (CDMO), "China plus one", anti-dumping duty, zero liquid discharge, multipurpose plant.
+- **Regulator.** Department of Chemicals and Petrochemicals, pollution control boards, BIS quality orders (many withdrawn since late 2025, which eases imports, so check each product), the Central Insecticides Board for crop chemicals, REACH for sales to Europe.
+- **Case tension.** Global overcapacity pushes prices down while new Indian plants open. The question is usually whether a gain in share is lasting (approved supplier, better process) or only a gap in the price cycle. Trap: judging a speciality maker on tonnes, or a bulk maker on its margin in a peak year.
+
+## Data centres
+- **Snapshot.** ~1.8 GW in operation in the top seven cities (June 2026), third in Asia-Pacific by operating capacity. Demand comes from global cloud firms, banks, video and now AI. Announcements are far ahead of building.
+- **Size & growth.** Metric: megawatts of operating capacity, including sites cloud firms build for themselves. 1,789 MW in June 2026, after 178 MW added in six months. Planned to 2030: 3,860 MW, of which only 509 MW was under construction. Another property adviser counts ~1.75 GW and 130 MW added, so name the count you use. Mumbai has about half (890 MW), then Chennai, Delhi NCR, Bengaluru, Hyderabad and Pune. Empty space in shared (colocation) sites: 14.9%.
+
+```calc
+Share of the pipeline actually being built: 509 ÷ 3,860 = 13%
+Mumbai share of operating capacity: 890 ÷ 1,789 = 50%
+Capacity in 2030 if all of it is built, MW: 1,789 + 3,860 = 5,649
+```
+
+- **Economics of one megawatt [ILLUSTRATIVE].** Rent of ~₹7,700 per kW a month (a broker's 2026 average), 85% let, running cost (excluding customers' power, billed at cost) 40% of rent, and ₹50 crore to build. Published building costs run from about ₹35 to ₹75 crore per MW before land.
+
+```calc
+Rent a year when full: 7,700 × 1,000 × 12 = 9.24cr
+Rent at 85% let: 9.24cr × 85% = 7.85cr
+Operating profit: 7.85cr × (1 − 40%) = 4.71cr
+Yearly return on building cost, before land, tax and interest: 4.71cr ÷ 50cr = 9.4%
+```
+
+- **Leaders.** Shared sites: NTT, STT GDC, CtrlS, Nxtra (Airtel), Sify, AdaniConneX, Yotta, Equinix. Own sites: Amazon, Microsoft, Google.
+- **Value chain.** Land, power and fibre → building and cooling → shared space or whole halls → cloud and managed services → end users. Profit follows whoever controls power and the large customer.
+- **KPIs.** Operating, contracted and planned MW, share let, rent per kW a month, PUE (total power ÷ computing power), cost per MW, share from the largest customer, months to get power.
+- **Five forces.** Entry M (money is available; power, land and approvals are slow). Suppliers H (utilities, chips, electrical equipment with long waits). Buyers H (a few cloud firms take whole halls). Substitutes M (own sites, or other countries).
+- **Cost vs revenue drivers.** Cost: building, then power at 40–50% of total running cost when customers' power is counted. In shared sites most of that is billed on, so the example above leaves it out. Revenue: MW let, rent, connections, add-on services.
+- **Key terms.** Colocation, hyperscale, IT load, PUE, rack density, Tier III and IV, cable landing station, pre-let, open access power, availability zone.
+- **Regulator and policy.** MeitY, state data-centre policies, electricity regulators. The 2026-27 Budget gives foreign cloud firms a tax holiday to 2047 on global services run from data centres in India, with conditions.
+- **Case tension.** Build ahead of demand or wait for a signed tenant? AI needs more power and different cooling, so a hall built for ordinary servers can be out of date before it fills. Trap: adding up announced gigawatts as if they were capacity.
+
+## Online gaming
+- **Snapshot.** The law changed the sector completely. Games played for money are banned, whether they depend on skill or chance. What remains is free games with adverts and in-app purchases, subscriptions and e-sports.
+- **The law (checked December 2026).** The Promotion and Regulation of Online Gaming Act, 2025 was passed in August 2025. The Act and its Rules came into force on **1 May 2026**. They ban offering, advertising and processing payments for online money games, which covers cash rummy, poker and paid fantasy sports. Offering or handling payments: up to three years in prison, a fine up to ₹1 crore, or both. Advertising: up to two years, up to ₹50 lakh, or both. E-sports must be recognised under the National Sports Governance Act, 2025 and then register (check whether that process is open yet). Social games register only if the government notifies them. A challenge to the Act is before the Supreme Court, with no ruling or stay found. In a separate 2026 case the court upheld the power of states to ban betting for money, including on games of skill. **Check the status before advising anyone.**
+- **Size & growth.** The old figure is no longer a market. Government papers put the sector at ₹232 billion (2024), with 77% from “transaction” games, the group that held most of the money games now banned. Estimates without money games are ~$1.0–1.5B (2025). The higher one projects $3.2B by 2030, the lower one ~$1.8B.
+
+```calc
+Income outside transaction games in 2024, ₹ billion: 232 × (1 − 77%) = 53
+Growth implied by $1.5B in 2025 to $3.2B in 2030: (3.2 ÷ 1.5)^(1 ÷ 5) − 1 = 16.4%
+```
+
+- **Players.** Nazara (listed), Krafton India, global mobile publishers and Indian studios. Former money-game firms (Dream11, MPL, Games24x7) have had to close or change those products.
+- **Value chain.** Studio → publisher → app store (takes a fee) → payments → player. E-sports adds teams, organisers, sponsors and broadcasters.
+- **KPIs.** Daily and monthly users, return rate on days 1, 7 and 30, share of users who pay, income per paying user, advert income per daily user, cost per install, lifetime value ÷ acquisition cost.
+- **Five forces.** Entry H (easy to launch, hard to be noticed). Suppliers H (app stores, advertising networks). Buyers H (free switching). Substitutes H (video, social media, cricket).
+- **Cost vs revenue drivers.** Cost: user acquisition, development, store fees, servers. Revenue: users × share paying × spend, plus adverts and sponsorship.
+- **Key terms.** Online money game, online social game, e-sport, in-app purchase, ARPDAU, retention curve, whale, live operations, Online Gaming Authority of India.
+- **Regulator.** Online Gaming Authority of India, under MeitY.
+- **Case tension.** Many players, little spending. The usual case is what a firm does after losing most of its income: change product, go abroad where it is legal, or sell. Trap: using a market size from before the ban, or offering a "skill game" defence. The Act covers skill as well.
+
+## Real estate & construction
+- **Snapshot.** Construction is ~8% of the economy's value added. Homes have moved upmarket: more than half of big-city sales are now above ₹1 crore. Offices are led by global firms' own centres in India (GCCs).
+- **Size & growth.** Keep the measures apart. (a) Construction value added: ₹26.55 lakh crore in FY26 at current prices, +7.4% in real terms. (b) Homes sold in eight cities: 258,238 in January–September 2026, flat on the year, against 279,899 launched. (c) Unsold homes: 531,480 (September 2026), up 5%. (d) Office space leased in eight cities: 48.0M sq ft in the first half of 2026, down 2% from a record, with 43% taken by GCCs. Empty office space: 14.6% of a stock of 1,055M sq ft.
+
+```calc
+Construction share of value added, FY26: 26.55 ÷ 314.87 = 8.4%
+Launches minus sales (net addition to unsold homes), January to September 2026: 279,899 − 258,238 = 21,661
+Office space empty, M sq ft: 1,055 × 14.6% = 154
+```
+
+- **Leaders.** Homes and offices: DLF, Lodha, Godrej Properties, Prestige, Brigade, Oberoi, Sobha. Contractors: L&T, Shapoorji Pallonji, Afcons, Tata Projects. Listed property trusts: Embassy, Mindspace, Brookfield India, Nexus, Knowledge Realty, Bagmane (listed May 2026).
+- **Value chain.** Land → approvals → design and finance → construction → sales or letting → management. Developers earn on land and timing, contractors on a thin margin and speed of payment.
+- **KPIs.** Homes: pre-sales value, collections, quarters to sell (6.0 in June 2026), net debt. Offices: rent, share let, net operating income, yield. Contractors: order book ÷ sales, margin, working-capital days.
+- **Five forces.** Entry M (land, approvals and trust; many small local firms). Suppliers M-H (landowners, cement, labour shortages). Buyers M (H when stock is high). Substitutes M (renting, resale homes, working from home).
+- **Cost vs revenue drivers.** Cost: land, materials, labour, interest during delays. Revenue: price × area × pace of sale. **Pace matters most,** because buyers' instalments pay for the building.
+- **Key terms.** RERA, carpet vs built-up area, FSI, pre-sales vs recognised revenue, joint development, occupancy certificate, cap rate, REIT, EPC, hybrid annuity, retention money.
+- **Regulator and tax.** State RERA authorities (projects registered, 70% of buyers' money kept in a separate account), SEBI for property trusts, city planning bodies. GST on homes under construction is 5%, or 1% for affordable homes, with no credit for tax on inputs. Completed homes carry none.
+- **Case tension.** Prices are rising on luxury homes while numbers sold are flat, launches exceed sales, and the central bank's policy rate has risen twice to 6.00% (December 2026). Is that strength or a late stage of the cycle? Trap: reading an average price rise as demand when only the mix has changed.
+
+## Renewables & storage
+- **Snapshot.** Clean sources passed half of India's generating **capacity** in 2025, but supply only about 29% of its **electricity**. Building panels is no longer the hard part. Moving power out of sunny states and storing it for the evening is.
+- **Size & growth.** End-November 2026: 309.70 GW of renewables including large hydro, +22% in a year. Solar 180.54 GW (+36%), wind 59.77 GW (+10.7%). With nuclear, non-fossil capacity is 318.48 GW, 55.9% of 569.35 GW. A record 51.69 GW was added in eleven months. In FY26 renewables including large hydro made ~26% of electricity, and wind and solar alone ~15%. Target: 500 GW non-fossil by 2030.
+
+```calc
+Non-fossil share of capacity: 318.48 ÷ 569.35 = 55.9%
+Needed a year to reach 500 GW by December 2030, from November 2026: (500 − 318.48) ÷ 49 × 12 = 44.5
+Yearly pace in 2026: 51.69 ÷ 11 × 12 = 56.4
+```
+
+- **Storage.** Batteries in service reached ~21 GWh in December 2026, from 0.8 GWh a year before. About 88% of the 2026 additions sell at market prices with no long contract. 197 GWh was tendered in 2026. Average winning bids per MW a month: ₹2.18 lakh for two hours with subsidy, ₹3.09 lakh for four hours with subsidy, ₹3.87 lakh without. Bids rose during 2026 after falling for three years. Pumped hydro suits storage of six hours or more.
+- **Bottleneck.** ~470 GWh of renewable output was switched off on the interstate grid in January–March 2026, about two-thirds of it for lack of lines. Rajasthan is worst affected.
+- **Leaders.** Owners: Adani Green, ReNew, NTPC Green, Tata Power, JSW Energy, ACME. Panels: Waaree, Adani, Premier, Vikram. Wind turbines: Suzlon, Inox Wind.
+- **Value chain.** Panels, turbines and batteries → development (land, grid access, contract) → building → owning and operating → sale to state utilities, companies or the exchange. India can make ~231 GW of panels a year but only ~49 GW of the cells inside them (approved lists, late 2026).
+- **KPIs.** Capacity factor, tariff (₹/kWh), project return, debt cover, share switched off, days to be paid, GW with a signed contract, cost of delivered evening power.
+- **Five forces.** Entry M-H (auctions are open to anyone with capital, but land, grid access and a signed buyer are scarce). Suppliers M-H (imported cells and batteries). Buyers H (few state utilities, slow payers). Substitutes M (coal and hydro for evening supply).
+- **Cost vs revenue drivers.** Cost: equipment, **interest rate**, land, grid connection. Revenue: output × tariff − power switched off, plus the evening price difference for batteries.
+- **Key terms.** PPA, PSA, capacity vs generation, capacity utilisation factor, curtailment, round-the-clock and firm supply, open access, viability gap funding, ALMM, round-trip efficiency.
+- **Regulator.** MNRE (policy), CERC and state commissions (tariffs), CEA and Grid India (planning and operation). SECI is not a regulator: it runs tenders. It has reportedly been the only central agency issuing new renewable bids since April 2026, after a backlog of unsigned sale agreements. States run their own.
+- **Case tension.** Auctions reward the lowest bid, yet value lies in power at the right hour and a line to carry it. The usual question is whether a low bid can survive delays, switch-offs and dearer debt. Trap: comparing solar GW with coal GW. A coal plant can run far more hours a year.
+
 ## Sizing traps across sectors
 
 Most wrong sector numbers come from four slips. Run these checks before any figure reaches a slide or an answer. Practise them with Part D and E5 in `references/case-cracking-drills.md`.
@@ -417,6 +555,8 @@ Every sector has several legitimate "sizes". They measure different things, so s
 | Insurance | Gross premium ₹11.93 lakh cr (FY25) | Claims paid ₹8.36 lakh cr (FY25) | AUM ₹74.4 lakh cr (Mar-2025) | Annual inflow vs annual outflow vs accumulated stock |
 | Food & beverage | GVA ~₹2.24 lakh cr (~$27B, FY24) | Gross processed-food market ~$355B (2024) | Packaged FMCG ~$110B | Value added vs output value vs a branded-goods subset |
 | Pharmaceuticals | Domestic market ~$28B (FY26) | Exports ~$31B (FY26) | Total industry ~$60B | Domestic sales vs exports vs their sum |
+| Renewables | 54% of capacity (Nov 2026) | ~26% of electricity made (FY26) | ~15% from wind and solar alone (FY26) | What could run vs what did; with or without large hydro |
+| Data centres | 1.8 GW operating (Jun 2026) | 3.9 GW planned to 2030 | 0.5 GW under construction | Running vs announced vs being built |
 
 Rule: when two figures for the "same" market differ by more than ~1.5×, assume a definition gap, not a data error, and find the definition before choosing one.
 
@@ -449,7 +589,7 @@ Third claim: (36 ÷ 18)^(1 ÷ 6) − 1 = 12.2%
 - The same trap appears in toll crossings vs unique vehicles, metro entries vs unique riders, port TEUs including transhipment, app downloads vs users, and SIM connections vs subscribers (tele-density above 100%).
 
 ### 4. Unit slips: ₹ vs $, lakh vs crore
-- Ladder: 1 lakh = 10⁵; 1 crore = 100 lakh = 10⁷ (10 million); 1 lakh crore = 10¹² (₹1 trillion); ₹1 billion = 100 crore. At ~₹88/$ (FY26), ₹1 lakh crore ≈ $11.4B, ₹1,000 crore ≈ $114M and ₹1 billion ≈ $11.4M.
+- Ladder: 1 lakh = 10⁵; 1 crore = 100 lakh = 10⁷ (10 million); 1 lakh crore = 10¹² (₹1 trillion); ₹1 billion = 100 crore. At ~₹88/$ (FY26 average), ₹1 lakh crore ≈ $11.4B, ₹1,000 crore ≈ $114M and ₹1 billion ≈ $11.4M. At ~₹93/$ (December 2026), ₹1 lakh crore ≈ $10.8B.
 - ₹ read as $: a chart of listed hospital chains labelled "$1,079B" means ₹1,079B ≈ $12B. A "trillion-dollar" Indian mid-cap is always a unit slip.
 - Mixed currencies in one row: "$4.8B, ₹1.0B, $0.11B" puts ~$11M next to billions. Convert everything to one currency before ranking.
 - Crore vs million: 2.9 crore = 29 million, not 290 million.

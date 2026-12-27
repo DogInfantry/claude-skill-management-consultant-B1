@@ -39,7 +39,7 @@ If you have domain expertise, these files need 2025–26 data refreshes:
 | File | What needs updating |
 |------|-------------------|
 | `skill/references/financial-services.md` | NIM ranges, ROE benchmarks, Basel IV implementation, fintech multiples |
-| `skill/references/genai-enterprise-strategy.md` | ROI benchmarks (MGI 2025 data), EU AI Act compliance, agentic AI patterns |
+| `skill/references/genai-enterprise-strategy.md` | Laws by country, survey figures and the example prices in `ai-product-and-agent-economics.md`, checked December 2026 |
 | `skill/references/esg-sustainability.md` | EU CSRD (live 2024), SEC climate disclosure rules, CBAM 2026 |
 | `skill/references/pe-context.md` | Entry multiples reset (8–10x vs 2021's 12–14x), current deal structures |
 | `skill/references/corporate-restructuring-financial-distress.md` | Post-rate-cycle distress patterns, 2024–25 restructuring wave data |

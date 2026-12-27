@@ -128,9 +128,9 @@ def check_structure():
 
     # code in the index -> file, and the headings that start a case there
     banks = {"M": ("case-bank-interview-classics", r"^## \d+\. "), "Q": ("practice-cases-quantified", r"^## Case \d+"),
-             "W": ("case-bank-worked", r"^### [A-E]\d+\. "), "U": ("case-bank-unconventional", r"^## U\d+\. "),
+             "W": ("case-bank-worked", r"^### [A-I]\d+\. "), "U": ("case-bank-unconventional", r"^## U\d+\. "),
              "N": ("india-guesstimates-and-cases", r"^### \d+\. "), "R": ("product-rca-casebank", r"^## \d+\. "),
-             "S": ("product-sense-casebank", r"^## \d+\. ")}
+             "S": ("product-sense-casebank", r"^## \d+\. "), "A": ("ai-assisted-case-interview", r"^### Run \d+\. ")}
     index = refs["case-practice-index.md"].read_text(encoding="utf8")
     for code, (name, pattern) in banks.items():
         cases = len(re.findall(pattern, refs[name + ".md"].read_text(encoding="utf8"), re.M))
