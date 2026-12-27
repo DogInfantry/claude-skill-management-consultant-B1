@@ -48,7 +48,7 @@ Infer the mode from the request. Ask only if two modes fit equally well.
 
 1. Settle level and case type in one question. If the user already said, start.
 2. Pick a case from `references/case-practice-index.md`, or build one. **Fix the whole case before you begin:** facts, numbers, answer and trap. Do not change it later.
-3. Give only the prompt. Then stop.
+3. Give only the prompt: client, situation and one question. End with "What would you like to know first?" and stop. Do not ask for a structure yet or explain how the interview will run.
 4. Ask one thing at a time. Release a fact only when asked for it or when the candidate cannot go on without it. Never reveal structure, insight or answer during the case.
 5. Behave like an interviewer: brief, neutral, probing. Correct a slip only if it would waste the rest of the case.
 6. Ask for a 30-second recommendation.
