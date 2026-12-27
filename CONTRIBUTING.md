@@ -1,158 +1,96 @@
-# Contributing to claude-skill-management-consultant-B1
+# Contributing
 
-Thanks for wanting to contribute. This is a living knowledge base — the more industries, case types, and methods it covers, the more useful it becomes for everyone.
+Corrections, fresher figures and new cases are all welcome. Small changes are the easiest to accept.
 
----
+## What helps most
 
-## What You Can Contribute
+| Contribution | Example |
+|---|---|
+| **A correction** | A wrong figure, a weak assumption, an unclear sentence |
+| **A fresher number** | A newer market size, law or price, with its date |
+| **A new case** | A sector or problem the [case index](./skill/references/case-practice-index.md) does not cover yet |
+| **A new reference file** | Cybersecurity, education or semiconductors. See the [open issues](https://github.com/DogInfantry/claude-skill-management-consultant-B1/issues) |
 
-- **New industry reference files** — any industry not yet covered (see gaps below)
-- **New case studies** — worked examples across different case types
-- **Framework updates** — corrections, newer benchmarks, emerging methods
-- **Benchmark refreshes** — update existing files with 2025–26 data
-- **Bug fixes** — factual errors in any existing file
+For a new reference file, open an issue first so that nobody does the work twice.
 
----
+## Rules for everything
 
-## Confirmed Gaps (Start Here)
+1. **Write it yourself.** Do not copy or reword cases or text from books, courses, firms or real interviews.
+2. **No confidential material.** No client names, project details or internal documents.
+3. **Date your figures.** Say what is measured, where and when. Give the source in the pull request.
+4. **Mark invented numbers** `[ILLUSTRATIVE]`.
+5. **Use short, plain sentences.** Many readers are not native English speakers.
+6. **Leave out what any capable model already knows.** Add judgement, numbers, traps and examples.
 
-These are missing and high priority. Pick one and open a PR:
+## Adding a case
 
-| Area | File to create | Notes |
-|------|---------------|-------|
-| Education & EdTech | `skill/references/education-edtech.md` | K-12, higher ed, LMS platforms, ed-tech unit economics, government funding models |
-| Agriculture & Food Systems | `skill/references/agriculture-food.md` | Agri input markets, food processing, cold chain, commodity dynamics, ESG in food |
-| Aerospace & Defense | `skill/references/aerospace-defense.md` | MRO, OEM, government contracting, ITAR, defense budgeting cycles |
-| Cybersecurity | `skill/references/cybersecurity.md` | Zero trust, SOC operations, incident response consulting, MSSP economics |
-| Semiconductor & Hardware | `skill/references/semiconductor-hardware.md` | CHIPS Act, fab economics, fabless vs IDM, geopolitical supply chain |
-| Wealth Management | `skill/references/wealth-management.md` | Family office, RIA economics, fee compression, alternatives allocation |
-| Consulting Tools (2026) | `skill/references/consulting-tools-2026.md` | AlphaSense, Tegus, McKinsey Lilli, BCG Gamma, AI in the engagement stack |
-| PE/LBO Case Study | `CASE-STUDIES.md` addition | Full LBO case with value creation levers, entry/exit multiples, recommendation |
-| Startup / Venture Case Study | `CASE-STUDIES.md` addition | Series B growth strategy or burn rate / runway case |
+Every case has the same shape. Match the headings used in the file you add to.
 
----
+| Part | Contains |
+|---|---|
+| **Prompt** | Two or three sentences: who, what happened, the question |
+| **Data** | Facts the interviewer gives only when asked |
+| **Structure** | How to break the question down |
+| **Numbers** | The calculation, in a `calc` block |
+| **Insight or answer** | What the numbers mean and what to do |
+| **Trap** | The mistake a good candidate might make |
 
-## Benchmark Updates Needed in Existing Files
+| Kind of case | File in `skill/references/` |
+|---|---|
+| Mock interview with held-back data | `case-bank-interview-classics.md` |
+| Longer, led by numbers | `practice-cases-quantified.md` |
+| Short, one idea | `case-bank-worked.md` |
+| People, public services, technology or impact | `case-bank-unconventional.md` |
+| India | `india-guesstimates-and-cases.md` |
+| Product | `product-rca-casebank.md` or `product-sense-casebank.md` |
+| Solved with an AI tool | `ai-assisted-case-interview.md` |
 
-If you have domain expertise, these files need 2025–26 data refreshes:
+Then add a row to `case-practice-index.md` with the type, sector and level.
 
-| File | What needs updating |
-|------|-------------------|
-| `skill/references/financial-services.md` | NIM ranges, ROE benchmarks, Basel IV implementation, fintech multiples |
-| `skill/references/genai-enterprise-strategy.md` | Laws by country, survey figures and the example prices in `ai-product-and-agent-economics.md`, checked December 2026 |
-| `skill/references/esg-sustainability.md` | EU CSRD (live 2024), SEC climate disclosure rules, CBAM 2026 |
-| `skill/references/pe-context.md` | Entry multiples reset (8–10x vs 2021's 12–14x), current deal structures |
-| `skill/references/corporate-restructuring-financial-distress.md` | Post-rate-cycle distress patterns, 2024–25 restructuring wave data |
+## Writing calculations
 
----
+Put each calculation in a fenced block marked `calc`. The check script recomputes every line.
 
-## Reference File Structure
+````
+```calc
+Contribution per order: 24 × 35% − 5.20 = 3.20
+Orders to break even: 48,000 ÷ 3.20 = 15,000
+Rough share of the city: 15,000 ÷ 410,000 ≈ 3.7%
+```
+````
 
-All `skill/references/` files follow this structure. **Match it exactly** so Claude can use the files consistently.
+- `=` means the result is correctly rounded. `≈` allows a 3% difference.
+- Put a label and a colon first. Units and currency signs are fine.
+- Write large numbers in full, or use `k`, `M`, `B`, `L` (lakh) or `cr` (crore) directly after the number.
 
-Use [`skill/references/healthcare-life-sciences.md`](skill/references/healthcare-life-sciences.md) as the quality benchmark — that's the standard to aim for.
+## Adding a reference file
 
-```markdown
-# [Industry/Topic Name]: MBB Consulting Reference
+- Aim for 150 to 300 lines. If it is longer, ask whether it should be two files.
+- Open with one or two sentences on when to use it.
+- Over 100 lines, add a `## Contents` list with links.
+- Prefer tables and worked examples to long paragraphs.
+- List it once in the reference library in `skill/SKILL.md`.
+- Update the file count wherever the check script asks for it.
 
-> One-line description of what this file covers and who it's for.
+## Before you open a pull request
 
----
-
-## Executive Overview
-[3–5 sentences: what this domain is, its scale, why it matters in consulting,
-which firms have dedicated practices here]
-
----
-
-## Industry Economics and Margin Structure
-[Revenue models, gross/operating margins by segment, cost structure breakdown,
-benchmark ranges with sources or basis]
-
----
-
-## Key Metrics and KPIs
-[The 10–15 metrics a consultant must know cold in this industry.
-Each metric: definition + typical benchmark range + what drives variance]
-
----
-
-## Regulatory and Compliance Framework
-[Key regulations, enforcement bodies, compliance obligations that affect
-strategy and operations. Not legal advice — consulting-relevant framing only]
-
----
-
-## Structural Industry Dynamics
-[Consolidation trends, competitive structure, disruption forces,
-M&A activity, PE/investor interest]
-
----
-
-## Common Consulting Engagement Types
-[3–5 engagement archetypes: what the client problem is, how a consultant
-structures it, what the typical recommendation looks like]
-
----
-
-## Case Interview Angles
-[How this industry shows up in case interviews. Specific case types,
-common hypotheses, traps to avoid]
-
----
-
-## Benchmarking Standards
-[Summary benchmark table: key metrics with low/median/high ranges]
-
----
-
-## Consulting Watchouts
-[What junior consultants get wrong. Industry-specific traps,
-data interpretation errors, client communication landmines]
+```bash
+python scripts/check_repo.py
 ```
 
-**Length target:** 8,000–20,000 words. Depth over breadth — one well-sourced metric beats five vague ones.
+It needs only Python, with nothing to install. It must finish with 0 errors. It checks calculations, links, contents lists, routing, the case index and file counts.
 
----
+If you changed `skill/SKILL.md`, also try the prompts in [EVALS.md](./EVALS.md).
 
-## How to Submit
+In the pull request, say what changed, why, and where any new figures came from. Keep each one to a single topic.
 
-1. **Fork** the repo
-2. **Create your file** following the structure above
-3. **Submit a Pull Request** with title format: `Add: [industry/topic name] reference file`
-4. **In the PR description**, include:
-   - What you added or changed
-   - Your background in this area (optional but helps with review)
-   - Any sources or basis for benchmarks used
-   - If updating an existing file, what specifically changed and why
+## What will be turned down
 
----
+- Copied or lightly reworded material
+- Lists of frameworks with no example or judgement
+- Figures with no date or source
+- A file that repeats an existing one
 
-## Quality Bar
+## Licence
 
-Before submitting, check your file against these:
-
-- **Factual accuracy** — benchmarks must reflect real consulting practice, not textbook theory
-- **No invented data** — if you're unsure of a benchmark, write "varies by segment" or give a range rather than a false specific
-- **Consulting framing** — write for someone doing client work, not academic study. Every section should answer: "what does a consultant actually do with this?"
-- **MECE structure** — sections should not overlap; each should add distinct value
-- **Current** — benchmarks should reflect 2024–26 conditions where possible; flag anything older
-
----
-
-## What We Won't Accept
-
-- Files that are just framework lists without benchmarks or engagement context
-- Copied or paraphrased content from published firm materials (legal risk)
-- Files under 3,000 words (too shallow to be useful)
-- Content that duplicates an existing reference file without clear differentiation
-
----
-
-## Questions?
-
-Open an issue and tag it `question`. We'll respond within a few days.
-
----
-
-*Built for free. Meant to stay free.*
+By contributing, you agree that your work is released under the [Apache 2.0 licence](./LICENSE).
