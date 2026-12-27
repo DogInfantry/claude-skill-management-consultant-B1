@@ -1,5 +1,6 @@
 {
   "name": "management-consultant",
+  "description": "A management consulting and case-interview skill for AI assistants.",
   "owner": {
     "name": "DogInfantry",
     "url": "https://github.com/DogInfantry"
@@ -8,7 +9,20 @@
     {
       "name": "management-consultant",
       "source": "./",
-      "description": "MBB-level management consulting skill for Claude Code. Strategic frameworks (MECE, Porter's Five Forces, McKinsey 7S, BCG Matrix), hypothesis-driven problem solving, case interview structures, consulting deliverable templates, and real-world case studies across industries."
+      "description": "Management consultant and case-interview coach. Solves business problems, runs and scores mock interviews, drills skills, critiques work, and writes memos and decks. 139 reference files with checked practice calculations.",
+      "keywords": [
+        "management-consulting",
+        "case-interview",
+        "mock-interview",
+        "business-strategy",
+        "market-sizing",
+        "guesstimate",
+        "pricing",
+        "due-diligence",
+        "product-interview",
+        "frameworks",
+        "consulting"
+      ]
     }
   ],
   "renames": {

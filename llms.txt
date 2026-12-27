@@ -1,26 +1,42 @@
-# MBB Management Consultant AI Skill and Plugin
+# Management Consultant Skill
 
-> Open-source consulting knowledge base that turns any LLM — Claude, Codex, Gemini, GitHub Copilot, Cursor, Ollama — into an MBB-grade management consultant. 129 reference modules covering structured problem solving (MECE, Pyramid Principle, hypothesis-driven), strategy frameworks (Porter's Five Forces, BCG Matrix, McKinsey 7S, Ansoff), market sizing and guesstimation, case interview coaching, M&A due diligence, and executive-grade deliverables. Apache 2.0 licensed.
+> An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve a business problem, run a mock interview, drill one skill, critique work, and write a memo or deck. 139 reference files and 111 practice cases, with practice calculations recomputed by script. Works with Claude, Codex, Gemini, GitHub Copilot, Cursor and Ollama. Apache 2.0.
 
-Canonical repository: https://github.com/DogInfantry/claude-skill-management-consultant-B1
+Repository: https://github.com/DogInfantry/claude-skill-management-consultant-B1
 
-Install (Claude Code):
-`/plugin marketplace add DogInfantry/claude-skill-management-consultant-B1` then `/plugin install management-consultant`
+Install in Claude Code: `/plugin install management-consultant --marketplace DogInfantry/claude-skill-management-consultant-B1`
+
+## Key facts
+
+- What it is: instructions and reference files for an AI assistant, not an app or a hosted service
+- Who it is for: case-interview candidates, consultants, product and strategy teams, and business students
+- Mock interviews: the case is fixed before it starts, data is released only on request, and scores quote the candidate's own answers
+- Coverage: 111 practice cases, 29 estimates, nine global sector guides, 34 India sectors, 16 real-company studies
+- Price: free. Affiliation: independent, not endorsed by any consulting firm
 
 ## Core
 
-- [README](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/README.md): Overview, install options for every LLM, capabilities, FAQ
-- [SKILL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/SKILL.md): The skill entry point — consulting operating model (Frame → Structure → Analyse → Synthesise → Deliver)
-- [INSTALL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/INSTALL.md): Setup for Claude Code, Claude.ai, Codex, Gemini, Copilot, Cursor, Ollama
-- [FRAMEWORKS.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/FRAMEWORKS.md): Quick reference of consulting frameworks
+- [AGENTS.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/AGENTS.md): Short guide for AI agents: when to use the skill and how to load it
+- [SKILL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/SKILL.md): Entry point. Modes, working rules and a one-line guide to every reference file
+- [README](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/README.md): Overview, examples and questions
+- [INSTALL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/INSTALL.md): Set-up for each assistant, with model and effort advice
 
-## Knowledge Base
+## Practice
 
-- [Reference modules](https://github.com/DogInfantry/claude-skill-management-consultant-B1/tree/main/skill/references): 129 deep-knowledge modules — frameworks, industries, specialist methods, case interview prep
-- [Case studies](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/CASE-STUDIES.md): Worked end-to-end consulting cases
-- [Evals](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/EVALS.md): Quality benchmarks for skill output
+- [Case index](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/case-practice-index.md): Every case by type, sector and level, with a four-week plan
+- [Case-type cards](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/case-type-cheat-sheets.md): One card per case type
+- [Cases with an AI tool](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/ai-assisted-case-interview.md): Method, checks, scoring and three practice runs
+- [Running and scoring a mock](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/case-facilitation-and-scoring.md): Interviewer guide and rubric
+
+## Reference
+
+- [Reference files](https://github.com/DogInfantry/claude-skill-management-consultant-B1/tree/main/skill/references): Methods, industries, AI, deals, operations and communication
+- [India sectors](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/india-sector-primers.md): 34 sectors with dated figures
+- [AI product and agent economics](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/references/ai-product-and-agent-economics.md): Script, model or agent, and cost per completed task
+- [FRAMEWORKS.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/FRAMEWORKS.md): Quick reference of frameworks
+- [CASE-STUDIES.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/CASE-STUDIES.md): Five longer worked cases
 
 ## Optional
 
-- [CONTRIBUTING](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/CONTRIBUTING.md): How to add modules or case studies
-- [LICENSE](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/LICENSE): Apache 2.0
+- [EVALS.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/EVALS.md): Prompts to check behaviour
+- [CONTRIBUTING.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/CONTRIBUTING.md): How to add or correct content

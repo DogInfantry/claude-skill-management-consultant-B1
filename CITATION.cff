@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this skill or its consulting knowledge base, please cite it as below."
-title: "MBB Management Consultant AI Skill and Plugin for LLMs"
+message: "If you use this skill or its reference library, please cite it as below."
+title: "Management Consultant Skill for AI Assistants"
 type: software
 authors:
   - name: "DogInfantry"
@@ -9,12 +9,14 @@ url: "https://github.com/DogInfantry/claude-skill-management-consultant-B1"
 license: Apache-2.0
 keywords:
   - management-consulting
+  - case-interview
+  - mock-interview
+  - agent-skills
   - claude-skill
   - claude-plugin
-  - case-interview
   - strategy-frameworks
   - market-sizing
   - llm
-abstract: "Open-source consulting knowledge base (129 reference modules) that turns any LLM into an MBB-grade management consultant: structured problem solving, strategy frameworks, market sizing, case interview coaching, and executive-grade deliverables."
-date-released: "2026-07-15"
-version: "1.1.0"
+abstract: "An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve, interview, drill, critique and deliver. Includes 139 reference files, 111 practice cases and a script that recomputes the practice calculations."
+date-released: "2026-12-27"
+version: "3.0.0"

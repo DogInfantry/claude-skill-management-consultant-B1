@@ -1,7 +1,7 @@
 {
   "name": "management-consultant",
-  "description": "MBB-level management consulting skill for Claude Code. Strategic frameworks (MECE, Porter's Five Forces, McKinsey 7S, BCG Matrix), hypothesis-driven problem solving, case interview structures, consulting deliverable templates, and real-world case studies across industries.",
-  "version": "2.4.0",
+  "description": "Management consultant and case-interview coach. Solves business problems, runs and scores mock interviews, drills skills, critiques work, and writes memos and decks. 139 reference files with checked practice calculations.",
+  "version": "3.0.0",
   "author": {
     "name": "DogInfantry",
     "url": "https://github.com/DogInfantry"
@@ -9,5 +9,18 @@
   "homepage": "https://github.com/DogInfantry/claude-skill-management-consultant-B1",
   "repository": "https://github.com/DogInfantry/claude-skill-management-consultant-B1",
   "license": "Apache-2.0",
-  "skills": "./"
+  "skills": "./",
+  "keywords": [
+    "management-consulting",
+    "case-interview",
+    "mock-interview",
+    "business-strategy",
+    "market-sizing",
+    "guesstimate",
+    "pricing",
+    "due-diligence",
+    "product-interview",
+    "frameworks",
+    "consulting"
+  ]
 }

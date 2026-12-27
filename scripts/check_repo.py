@@ -138,7 +138,7 @@ def check_structure():
         if cases != listed:
             errors.append(f"case-practice-index.md: {listed} rows for {name}.md, which has {cases} cases")
 
-    for name in ("README.md", "INSTALL.md", "Modelfile"):
+    for name in ("README.md", "INSTALL.md", "Modelfile", "CITATION.cff", "llms.txt", ".claude-plugin/plugin.json"):
         for n in re.findall(r"\b(\d+)[ -](?:deep-knowledge )?reference (?:files|modules)", (ROOT / name).read_text(encoding="utf8"), re.I):
             if int(n) != len(refs):
                 errors.append(f"{name}: says {n} reference files, there are {len(refs)}")
