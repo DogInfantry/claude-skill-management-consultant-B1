@@ -15,9 +15,9 @@ For a new reference file, open an issue first so that nobody does the work twice
 
 ## Rules for everything
 
-1. **Write it yourself.** Do not copy or reword cases or text from books, courses, firms or real interviews.
+1. **Send your own work.** Do not copy or closely paraphrase other people's text or cases.
 2. **No confidential material.** No client names, project details or internal documents.
-3. **Date your figures.** Say what is measured, where and when. Give the source in the pull request.
+3. **Give real figures a date and a basis.** Say what is measured, where and when. Give the source in the pull request.
 4. **Mark invented numbers** `[ILLUSTRATIVE]`.
 5. **Use short, plain sentences.** Many readers are not native English speakers.
 6. **Leave out what any capable model already knows.** Add judgement, numbers, traps and examples.
@@ -65,7 +65,7 @@ Rough share of the city: 15,000 ÷ 410,000 ≈ 3.7%
 
 ## Adding a reference file
 
-- Aim for 150 to 300 lines. If it is longer, ask whether it should be two files.
+- There is no length target. Make it as long as it is useful, and no longer.
 - Open with one or two sentences on when to use it.
 - Over 100 lines, add a `## Contents` list with links.
 - Prefer tables and worked examples to long paragraphs.
