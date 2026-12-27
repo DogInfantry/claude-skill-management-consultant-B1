@@ -67,7 +67,7 @@ ollama create management-consultant -f Modelfile
 ollama run management-consultant
 ```
 
-This is a light version. It carries the working method, not the full set of 139 reference files.
+This is a light version. It carries the working method, not the full set of 142 reference files.
 
 ## API
 

@@ -233,12 +233,15 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | `references/healthcare-life-sciences.md` | Hospitals, pharma, payers, devices |
 | `references/financial-services.md` | Banks, insurers, asset managers, fintech |
 | `references/energy-resources-utilities.md` | Oil and gas, power, mining |
-| `references/technology-media-telecommunications.md` | Software, media, telecom, chips |
+| `references/technology-media-telecommunications.md` | Software, media, telecom |
+| `references/semiconductor-hardware.md` | Chip design and factories, chip supply, own-chip decisions, devices |
+| `references/cybersecurity.md` | Security spending, managed security, incidents, rules, cyber in deals |
 | `references/consumer-retail-cpg.md` | Retail and consumer goods |
 | `references/industrial-manufacturing.md` | Factories and supply chains |
 | `references/real-estate-infrastructure.md` | Property and infrastructure |
 | `references/hospitality-travel-leisure.md` | Hotels, airlines, leisure |
 | `references/public-sector-government-defense.md` | Government, defence, development |
+| `references/education-edtech.md` | Schools, universities, training, education software |
 
 ### India
 | File | Use for |
