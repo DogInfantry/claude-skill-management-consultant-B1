@@ -9,7 +9,6 @@ The ability to extract insight from people — through interviews, workshops, an
 4. [Workshop Facilitation](#workshop-facilitation)
 5. [Design Thinking & Co-creation](#design-thinking--co-creation)
 6. [Synthesis — Turning Conversations Into Insight](#synthesis--turning-conversations-into-insight)
-7. [Voice of the Customer (VoC) Research](#table-of-contents)
 
 ---
 
