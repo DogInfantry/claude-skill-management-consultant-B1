@@ -13,9 +13,10 @@ The Management Consultant Skill turns an AI assistant into a consulting partner 
 **Claude Code**
 
 ```
-/plugin marketplace add DogInfantry/claude-skill-management-consultant-B1
-/plugin install management-consultant
+/plugin install management-consultant --marketplace DogInfantry/claude-skill-management-consultant-B1
 ```
+
+On an older version, run `/plugin marketplace add DogInfantry/claude-skill-management-consultant-B1` and then `/plugin install management-consultant`.
 
 **Claude on the web, desktop or phone:** open [Plugins](https://claude.ai/customize/plugins), choose **Add > Add marketplace**, enter `DogInfantry/claude-skill-management-consultant-B1`, then add the plugin.
 

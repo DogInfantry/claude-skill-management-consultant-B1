@@ -4,7 +4,7 @@
 
 Repository: https://github.com/DogInfantry/claude-skill-management-consultant-B1
 
-Install in Claude Code: `/plugin marketplace add DogInfantry/claude-skill-management-consultant-B1` then `/plugin install management-consultant`
+Install in Claude Code: `/plugin install management-consultant --marketplace DogInfantry/claude-skill-management-consultant-B1`
 
 ## Key facts
 

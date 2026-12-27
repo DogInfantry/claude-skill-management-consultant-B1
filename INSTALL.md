@@ -13,6 +13,12 @@ Pick the row that matches what you use. Steps were checked in December 2026.
 ## Claude Code
 
 ```
+/plugin install management-consultant --marketplace DogInfantry/claude-skill-management-consultant-B1
+```
+
+This needs Claude Code 2.1.275 or later. On an older version, run these two lines instead:
+
+```
 /plugin marketplace add DogInfantry/claude-skill-management-consultant-B1
 /plugin install management-consultant
 ```
@@ -50,7 +56,7 @@ Clone the repository and open the folder. Each tool reads its own file, which po
 | Codex, Cursor, Windsurf, Amp and others | `AGENTS.md` |
 | Gemini CLI | `GEMINI.md` |
 | GitHub Copilot | `.github/copilot-instructions.md` |
-| Claude Code, inside this folder | `CLAUDE.md` |
+| Claude Code, inside this folder | `.claude/CLAUDE.md` |
 
 **Any other chat tool:** attach `skill/SKILL.md` and the one or two files from `skill/references/` that match your question. The skill cannot open files by itself there.
 
