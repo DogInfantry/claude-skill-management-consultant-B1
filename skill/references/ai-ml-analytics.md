@@ -116,7 +116,7 @@ A common failure mode: companies jump to use cases (Layer 3) without fixing the 
 ### Build vs. Buy vs. Partner Decision
 - **Build**: Core differentiator, proprietary data advantage, have the talent
 - **Buy**: Commodity capability, speed matters, vendor market is mature (e.g., fraud detection APIs, NLP infrastructure)
-- **Partner / API**: Access cutting-edge capabilities (GPT-4, Claude, Gemini) without building from scratch; good for experimentation
+- **Partner / API**: Use hosted frontier models without building from scratch; good for experimentation
 - **Hybrid**: Use open-source (Hugging Face, scikit-learn) + fine-tune on proprietary data
 
 ### Centralized vs. Federated AI Organization

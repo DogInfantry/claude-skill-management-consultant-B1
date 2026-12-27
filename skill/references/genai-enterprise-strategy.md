@@ -1,141 +1,155 @@
-# GenAI Enterprise Strategy: The Principal's Reference
+# AI Strategy for Companies
+
+How to choose where AI is worth using, get it past the pilot, pay for it sensibly and stay inside the law. For designing one AI product and its cost per task, use `ai-product-and-agent-economics.md`. For running people and AI together, use `ai-orchestration.md`.
+
+Worked figures are `[ILLUSTRATIVE]` and machine-checked. Facts about models, laws and surveys were checked in December 2026 and change quickly. Look them up again before using them with a client.
 
 ## Contents
-- [Executive Framing](#executive-framing)
-- [The Three-Maturity-Model and Where Most Enterprises Get Stuck](#the-three-maturity-model-and-where-most-enterprises-get-stuck)
-- [Use Case Prioritization: The Value-Feasibility Matrix Applied to GenAI](#use-case-prioritization-the-value-feasibility-matrix-applied-to-genai)
-- [The RAG Architecture and Avoiding Over-Engineering](#the-rag-architecture-and-avoiding-over-engineering)
-- [Foundation Models and the Vendor Selection Reality](#foundation-models-and-the-vendor-selection-reality)
-- [LLMOps Platforms and Orchestration: Avoiding Bespoke Engineering](#llmops-platforms-and-orchestration-avoiding-bespoke-engineering)
-- [Governance and Risk Architecture: The Regulatory Landscape](#governance-and-risk-architecture-the-regulatory-landscape)
-- [Build vs. Buy vs. Partner: The Sourcing Decision](#build-vs-buy-vs-partner-the-sourcing-decision)
-- [ROI Modeling and Cost Structures](#roi-modeling-and-cost-structures)
-- [Implementation Roadmap and Organizational Structure](#implementation-roadmap-and-organizational-structure)
-- [Conclusion and the Principal's Final Checklist](#conclusion-and-the-principals-final-checklist)
-- [Fine-Tuning and Domain Adaptation](#fine-tuning-and-domain-adaptation)
-- [Agentic AI Systems: The Emerging Frontier](#agentic-ai-systems-the-emerging-frontier)
-- [Enterprise GenAI Use Case Benchmarks by Business Function](#enterprise-genai-use-case-benchmarks-by-business-function)
-- [Common Consulting Engagements in Enterprise GenAI](#common-consulting-engagements-in-enterprise-genai)
+- [The short version](#the-short-version)
+- [Where companies are](#where-companies-are)
+- [What the evidence says](#what-the-evidence-says)
+- [Choosing use cases](#choosing-use-cases)
+- [From pilot to daily use](#from-pilot-to-daily-use)
+- [Retrieval, fine-tuning and long context](#retrieval-fine-tuning-and-long-context)
+- [Choosing models and vendors](#choosing-models-and-vendors)
+- [Build, buy or partner](#build-buy-or-partner)
+- [The business case](#the-business-case)
+- [Governance](#governance)
+- [The law, December 2026](#the-law-december-2026)
+- [Agents: what changes](#agents-what-changes)
+- [Organisation and people](#organisation-and-people)
+- [A first-year plan](#a-first-year-plan)
+- [Questions for a board](#questions-for-a-board)
+- [Typical projects](#typical-projects)
 
-## Executive Framing
+## The short version
 
-The generative AI moment in enterprise technology represents the largest inflection point in computing since cloud's mainstream adoption circa 2015. Unlike previous technology transitions, GenAI adoption is not constrained by infrastructure readiness—every Fortune 500 company can access GPT-4o, Claude 3.5 Sonnet, or Gemini 1.5 Pro on day one through APIs. The actual constraint is organizational and strategic: most enterprises lack the internal frameworks to systematically identify high-ROI use cases, navigate the build-versus-buy decision in a rapidly evolving vendor landscape, manage the regulatory surface (EU AI Act, Executive Order 14110, GDPR Article 22), and structure their implementation roadmaps to escape "pilot purgatory"—the endemic pattern where successful proofs-of-concept fail to scale beyond initial teams.
+1. Access to good models is no longer an advantage. Everyone can buy them.
+2. Value comes from redesigning a piece of work, not from adding a tool to the old one.
+3. Pick three to five uses, finish them and stop the rest.
+4. Count only work truly completed, net of checking and running cost.
+5. Decide who answers for the result before launch.
 
-This reference synthesizes what separates high-performing enterprise GenAI implementations from stalled initiatives. The insight is structural: enterprises that win are those that abandon the technology-first mindset and instead anchor strategy to three parallel workstreams—ruthlessly prioritized use cases, clear governance and risk architecture, and pragmatic sourcing decisions about which capabilities to build, buy, or license. The organizations we see struggling share a common disease: they lack a systematic methodology for translating prototype success into production scale, budgeting frameworks tied to measurable business outcomes, and organizational structures that prevent GenAI initiatives from becoming siloed research projects reporting to CTO rather than business units.
+## Where companies are
 
-## The Three-Maturity-Model and Where Most Enterprises Get Stuck
+| Stage | Looks like | Main risk | Move on when |
+|---|---|---|---|
+| **Trying** | Many experiments, general assistants for staff | Enthusiasm mistaken for value | A few uses have an owner, a baseline and a target |
+| **Scaling** | A few uses in daily work | Every pilot stuck on the same data, security and legal questions | Shared answers exist and results show in the accounts |
+| **Redesigning** | Whole processes, roles and prices rebuilt | Change outruns people and controls | It is simply how the work is done |
 
-Enterprise GenAI adoption follows a predictable maturity curve with three distinct phases, each presenting different challenges and requiring fundamentally different organizational responses.
+Most large companies are between the first two. In a large global survey in mid-2026:
+- 40% of companies with over $1 billion in sales said they were scaling agents, up from 27% a year before.
+- 80% of respondents said AI had made them more productive.
+- Only about 37% saw any effect on operating profit, no better than the year before.
+- About 6% credited AI with at least 5% of operating profit.
 
-The **Experimenting phase** spans roughly months 0–6 for most enterprises. Here, organizations acquire foundation models (typically through API access—no enterprise is meaningfully running Llama 3 on private infrastructure at scale), establish playgrounds and internal hackathons, and generate 20–50 proofs-of-concept across the organization. This phase is cheap and fast. Total spending is $50K–$200K per month across API costs, contractor-led workshops, and tool licenses. The CTO or Chief Data Officer typically leads. Success feels imminent because the demos work. Customer service chatbots reduce support ticket volume by 30% in pilots. Contract review systems extract key terms in seconds. Revenue acceleration teams prototype personalized pricing.
+These are people's own estimates, not audited results. The gap between "more productive" and "more profitable" is the centre of most AI strategy work.
 
-The **Scaling phase**—months 6–18—is where enterprises actually fail, and they fail because they mistake scale for complexity. The organization now has 10–15 use cases it wants to move to production. Suddenly, technical debt becomes visible: the prototype that runs on a GPT-4 API call needs fault tolerance, cost controls, latency guardrails, and integration with legacy systems. The organization needs governance for who can approve a GenAI implementation touching customer data. Finance demands ROI clarity—the revenue acceleration prototype showed 12% price optimization but affected only 18% of SKUs; what happens at full scale across the portfolio? Legal raises questions: if the model outputs a hallucination that a customer acts on, who is liable? Procurement has five competing vendors (Anthropic, OpenAI, Google, together with infrastructure plays from AWS Bedrock, Azure OpenAI Service, and open-source options like Replicate). The cost structure changes dramatically—API spend grows from $150K/month to $2M/month as you move from pilots to production volume. This phase requires enterprise discipline, governance frameworks, and a ruthless focus on selecting the 3–5 use cases that deliver 80% of the value rather than attempting to productionize all 15 pilots.
+## What the evidence says
 
-The **Transforming phase**—18+ months—describes organizations that have successfully moved beyond scalable applications into foundational process and business model change. At this stage, GenAI isn't a new application layer; it's embedded into core workflows. A financial services firm's underwriting process is rebuilt with GenAI-powered document review, risk scoring, and decision support as the center of the process. A manufacturing company has retrained its quality assurance function around AI-assisted defect detection and root cause analysis. A legal services firm has fundamentally restructured how it prices and scopes discovery work because GenAI has shifted the cost structure. These organizations typically reach 10–20% revenue impact, though this number varies enormously by industry. Tech and financial services move fastest; healthcare and regulated manufacturing move slower due to compliance complexity. Very few enterprises are genuinely in this phase as of April 2026—most are stuck between Experimenting and Scaling.
+Controlled studies are more useful than vendor claims. They agree that gains are real, uneven and hard to feel.
 
-The stuck point, universally, is what consultants call "pilot purgatory." An enterprise runs 12 successful proofs-of-concept. Each one shows clear value: 25% cost reduction, 40% time savings, 15% revenue uplift. But moving any single one to production requires: data infrastructure work (the pilot used clean data; production data is messy), governance approval (does the model meet our risk framework?), vendor negotiation (pilot used ChatGPT Plus; production needs enterprise SLAs), and organizational change management (the team using the pilot manually validated every output; in production, we need systematic validation workflows). The organization has 12 parallel tracks all hitting these same blockers. Finance approval takes months. IT infrastructure is overloaded. The GenAI team is bottlenecked on governance reviews. Slowly, energy dissipates. By month 12–14, the organization has spent $2–3M on pilots and scaled exactly zero to production. The executive sponsor moves on to another priority. The conversation shifts to "GenAI was overhyped."
+| Setting | Finding | Lesson |
+|---|---|---|
+| Customer support, about 5,200 agents (published 2025) | 15% more problems solved per hour. Large gains for new staff, little for the best | AI spreads the habits of good performers |
+| Software, three company trials, about 4,900 developers | About 26% more tasks finished a week, with a wide margin of error | Real, but do not plan on the exact figure |
+| Software, 16 experts on their own code (2025) | 19% **slower**, while believing they were faster | Feeling faster is not evidence |
+| Follow-up to that trial (early 2026) | Unclear, partly because many developers would not work without AI | Results date quickly, so measure your own |
 
-The enterprises that escape this trap share three characteristics: First, they cap the number of simultaneous scaling initiatives at 3–5. Second, they establish a standing governance committee with legal, IT, compliance, and a business owner that meets weekly and can issue approvals on a 48-hour cycle rather than a quarterly cadence. Third, they make the build-versus-buy decision for infrastructure upfront rather than drifting. These three decisions cost virtually nothing but prevent 90% of stalled initiatives.
+**Use this way:** treat an outside number as a reason to test, never as the benefit in the business case.
 
-## Use Case Prioritization: The Value-Feasibility Matrix Applied to GenAI
+## Choosing use cases
 
-The dominant mistake in use case selection is prioritizing based on technological elegance rather than business impact. Organizations become enamored with sophisticated LLMOps architecture or cutting-edge retrieval-augmented generation (RAG) implementations and build for the wrong problem.
+Score each idea for **value** and **feasibility**.
 
-The correct framework is a simple value-feasibility matrix adapted for GenAI specifics. On the horizontal axis: **Feasibility**, which in GenAI context means data availability, existing infrastructure integration points, and organizational readiness rather than technical complexity. On the vertical axis: **Value**, quantified as annual impact in dollars—not percentage improvements, but absolute P&L consequence. The matrix has four quadrants.
+**Value** is yearly money: hours that can really be released, extra sales at contribution margin, losses avoided. Not a percentage of something small.
 
-**High Value, High Feasibility** are your tier-one bets. These are the revenue-facing or cost-facing use cases with clear data feeds and existing business processes to hook into. For a B2B SaaS company, this might be: automated sales email personalization based on firmographic and behavioral data (addresses a top-three customer pain point, has clean data from the CRM, integrates into the existing email stack, and pilots showed 12–18% lift in response rates and $3–5M annual impact). For a financial services firm, this might be: automating routine customer service inquiries that currently consume 40% of contact center capacity (clear cost structure, immediate data availability, straightforward integration into the existing ticketing system, and documented 35–40% deflection rates from pilot). These tier-one bets get resourced first and move to production fastest. Typical timeline: 4–6 months from greenlight to revenue impact.
+**Feasibility** has five tests:
+1. Is the information available and reasonably clean?
+2. Can someone tell quickly whether the output is right?
+3. What does a mistake cost, and can it be undone?
+4. Does it fit into the tools people already use?
+5. Does the team want it, and is there an owner?
 
-**High Value, Low Feasibility** requires a different approach. These are often multi-year transformation efforts masquerading as GenAI projects. A pharmaceutical company might identify transforming drug discovery through AI-assisted compound screening as high value (multi-billion-dollar upside if it accelerates one major drug to market) but low feasibility (requires harmonizing data across R&D systems that don't currently talk to each other, involves novel model architectures with limited vendor solutions, and needs regulatory validation). The error is trying to solve this as a short-term GenAI project. Instead, treat it as a strategic program with multiple phases: phase one might be building data infrastructure (12–18 months, not a GenAI project but prerequisite), phase two might be identifying a narrow proof-of-concept within a single therapeutic area (6–9 months, this is your GenAI work), and phase three might be scaling across the portfolio (12–24 months dependent on regulatory and business outcomes). Setting these timelines correctly prevents the typical pattern where a high-value initiative gets mislabeled as "GenAI" and then fails because stakeholders expect production deployment in 4 months.
+| | Easy | Hard |
+|---|---|---|
+| **High value** | Do now | Break into steps. Fix the data first and give it an honest timetable |
+| **Low value** | Let teams use standard tools. No project team | Do not fund |
 
-**Low Value, High Feasibility** are the trap. These feel good because they move fast and generate visible momentum. A quick win might be: using Claude or ChatGPT to auto-generate meeting summaries from transcripts. Build is fast (2–4 weeks), implementation is trivial, and everyone sees the benefit immediately. The problem: the annual value is $200K–$500K at a company spending $100M annually. This sounds acceptable until you realize that the same team, applied to one high-value, high-feasibility use case, generates $3–5M in year-one impact. The correct policy is: implement low-value, high-feasibility projects only if they use 0 human capital (i.e., they're fully automated or handled by external contractors) or if they serve as the staging area for higher-value work later. Never let a low-value, high-feasibility project absorb senior talent that should be unblocked for tier-one work.
+**Good early candidates:** high volume, lots of text, costly experts doing routine reading, output that is easy to check, mistakes that are easy to reverse. Sorting requests, first drafts, search across policies, document comparison, test writing.
 
-**Low Value, Low Feasibility** should not be funded outside of pure R&D budgets (2–3% of GenAI spending). Examples: building a proprietary foundation model (infeasible for most enterprises; only makes sense for tech giants or specialized domains like defense), or implementing novel prompt-engineering techniques for niche applications. These belong in a separate "innovation lab" with explicit budget and realistic timelines measured in years, not a project portfolio competing for the same execution resources as tier-one bets.
+**Poor early candidates:** rare decisions, no record of what "right" looked like, serious harm if wrong, or a process that should simply be removed.
 
-The tactical execution: in your initial use case collection phase (Experimenting), capture 30–50 candidate use cases across the organization. Run a two-day workshop with business unit leaders where each use case is scored on a 5-point scale for both value and feasibility. Feasibility in GenAI context incorporates: (1) data availability and cleanliness (is the required data already in a structured system or will it require manual collection?), (2) integration requirements (does the output need to integrate with existing systems or is it standalone?), (3) organizational readiness (does the relevant function already want this, or are you selling?), and (4) regulatory risk (does the decision touch regulated elements like credit, employment, or medical diagnosis?). In the workshop, aim to identify 8–12 tier-one candidates. These become your production roadmap. Everything else either gets rejected (saves organizational energy) or moves to a separate innovation bucket.
+**Common slip:** choosing the use that makes the best demonstration.
 
-One number to monitor: the ratio of tier-one, high-value use cases to total use cases should be 10–25%. If you identify 50 use cases and find 0–3 that are genuinely high-value and high-feasibility, your organization either has weak use case generation (common in Experimenting phase; this is okay and will improve) or has selected a relatively immature domain for GenAI application (less common but real—e.g., heavy manufacturing has fewer ready use cases than financial services or tech).
+## From pilot to daily use
 
-## The RAG Architecture and Avoiding Over-Engineering
+Pilots stall for ordinary reasons, and they are predictable.
 
-Retrieval-Augmented Generation has become the most misunderstood architectural pattern in enterprise GenAI. The conceptual promise is elegant: instead of relying on a foundation model's training data, augment the model's context with relevant information retrieved from your company's data stores. This solves the hallucination problem (the model makes things up when it doesn't know something) and allows you to ground answers in current, proprietary information.
+| In the pilot | In real use | Prepare by |
+|---|---|---|
+| Clean, chosen examples | Messy ones | Testing on last month's real cases |
+| Keen volunteers | Everyone | Training, and a reason to change |
+| Everything checked by hand | Nobody has time | Deciding what is checked, and by whom |
+| Cost ignored | Cost grows with use | A cost per completed task and a spending limit |
+| Security waived | Security blocks it | Settling access and data rules once, for all uses |
+| No owner | No budget | Naming a business owner before the pilot starts |
 
-The execution reality is messier. A proper RAG pipeline requires: a vector database (Pinecone, Weaviate, or native solutions like pgvector in Postgres), an embedding model (typically sentence-transformers, Cohere's embedding API, or OpenAI's text-embedding-3-small), a retrieval system that can identify relevant documents, a ranking system to prioritize which retrieved documents get included in the prompt context, and a foundation model that can consume that augmented context without running out of token budget. Each component introduces failure modes.
+**Set the decision in advance.** Before a pilot, write down the measure, the level that means "go", the date and who decides. Run it beside a group working the old way. If the result falls short, stop or change it. Do not extend it.
 
-The most common failure is **retrieval brittleness**. A legal services firm builds a RAG system to help junior associates draft contract language using the firm's precedent database. The junior associate asks the system: "What are the typical liability caps in our software licensing agreements?" The retrieval step returns the 10 most semantically similar documents from the vector database. If the firm's precedent database contains 15,000 contracts and only 3 of them are actually software licenses (the rest are service agreements, employment contracts, NDAs), the retrieval system might return contracts that happen to be semantically similar but come from entirely different contexts. The resulting context fed to the LLM is contaminated. The junior associate gets contract language from a manufacturing supply agreement used as a reference for a software license, which is worse than useless.
+**Limit the number.** Three to five at once is enough for most companies. Shared blockers, such as access to data, are solved once and reused.
 
-The second failure mode is **token budget overload**. Modern foundation models (GPT-4o: 128K tokens; Claude 3.5 Sonnet: 200K tokens; Gemini 1.5 Pro: 1M tokens) offer large context windows, but at enterprise scale with high volume and tight latency requirements, you often want to work within tighter budgets for cost and latency reasons. If your RAG retrieval returns 30 relevant documents for a single query, and each document is 2–3K tokens, you've consumed 60–90K tokens of your context window before the foundation model sees the actual question. Token cost for GPT-4o Turbo is roughly $3 per 1M input tokens; $12 per 1M output tokens. A retrieval system that pulls in 60K tokens per query becomes expensive very quickly at scale. A customer service application running 10,000 queries per day with 60K average context tokens costs $2,160 per day in input tokens alone (~$650K/year) before you account for output tokens. This is often 3–5x more expensive than a simpler approach.
+## Retrieval, fine-tuning and long context
 
-The third failure is **over-engineering for hallucination prevention**. RAG's primary promise is eliminating hallucinations by grounding answers in retrieved facts. But proper grounding requires more than just appending documents to the prompt. You need: (1) a retrieval confidence threshold (only use retrieved documents if confidence exceeds X), (2) a mechanism to track which facts in the output are sourced from retrieved documents versus model knowledge, and (3) a fallback when retrieval fails (does the system return "I don't know" or does it fall back to the model's knowledge?). These requirements transform RAG from a simple retrieval + concatenation pattern into a full retrieval system with ranking, confidence scoring, and fallback logic. Most enterprises that claim to be implementing RAG are actually just implementing retrieval + naive concatenation, which solves part of the hallucination problem but creates its own failure modes around retrieval quality.
+Three ways to give a model your own knowledge:
 
-The pragmatic approach: RAG is valuable, but only for specific use cases. Start with these candidates: (1) **internal knowledge systems** where you need to ground answers in company-specific information and there's no meaningful alternative (employee handbook Q&A, internal policy interpretation). (2) **Structured retrieval** where the source documents are highly uniform and retrieval brittleness is low (pulling from a database of product specifications, competitor pricing sheets, or regulatory filings where you have strong schema). (3) **High-stakes decisions** where hallucinations carry real risk and you need strong fact-grounding with audit trails (regulatory compliance queries, medical evidence summaries for clinical decision support). For everything else—general Q&A, code generation, creative writing—standard foundation models without retrieval often outperform RAG systems because they don't introduce retrieval noise.
+| | What it is | Use for | Not for |
+|---|---|---|---|
+| **Long context** | Put the documents in the request | A few documents, one-off work | Thousands of documents, or very frequent use |
+| **Retrieval** | Search first, then answer from what is found | Large or changing collections, answers that need a source | Totals and counts across everything |
+| **Fine-tuning** | Train a model further on your examples | Fixed style, narrow sorting tasks at high volume | Adding facts, or anything that changes |
 
-When you do implement RAG, the execution checklist is: (1) Build a retrieval evaluation harness before you build the retrieval system. Collect 50–100 real queries from your actual users and define what "good retrieval" looks like for each. (2) Prototype with a simple baseline (BM25 keyword search) before investing in vector embeddings. This costs nothing and identifies whether the problem is retrieval quality or something else. (3) Measure retrieval quality separately from end-to-end answer quality. Track precision (of the documents retrieved, what fraction are actually relevant?) and recall (of the truly relevant documents in your corpus, what fraction did you retrieve?). Most RAG systems operate at 40–60% recall and 60–75% precision; these aren't great, which is why you see hallucinations even with RAG. (4) Set a token budget for retrieval context upfront (e.g., "we will not exceed 20K tokens of retrieval context per query") and design the retrieval system to that constraint rather than adding as many documents as the context window allows.
+Leading models now accept around a million tokens at once, roughly 1,000 pages of text. When your documents fit, long context is the simplest first test. It does not remove the need to choose what to include, because extra material costs money and can distract.
 
-## Foundation Models and the Vendor Selection Reality
+**If retrieval gives poor answers, check the search first.** Collect 50 real questions, mark the document that holds each answer, and measure how often it is found. Try plain keyword search as a baseline. Remove outdated files. Only then change the model.
 
-The foundation model market has fragmented rapidly. As of April 2026, the tier-one options for enterprise deployment are: GPT-4o (OpenAI; $15–90 per 1M input tokens depending on batch processing, $60–$360 output; best overall reasoning and instruction-following, preferred for general-purpose applications), Claude 3.5 Sonnet (Anthropic; $3 per 1M input, $15 output; largest context window at 200K tokens, strong on long-document processing and nuance, excellent safety properties), Gemini 1.5 Pro (Google; $7 per 1M input, $28 output; native multimodal (video/audio), very large context window, weak on some reasoning tasks relative to GPT-4o), and Llama 3 (Meta; open-source, free to run on private infrastructure or via inference services like Replicate and Together.ai, typically $0.50–$2 per 1M input tokens; weakest reasoning relative to frontier models but improving rapidly).
+## Choosing models and vendors
 
-The vendor selection framework has three components: **capability fit**, **cost structure**, and **operational requirements**. On capability fit, the decision matrix looks like: GPT-4o for general reasoning and code generation (best-in-class performance on benchmarks), Claude for document processing and content generation (excels on long-context tasks and structured output), Gemini for multimodal inputs (video/audio processing), and Llama for latency-sensitive applications where proprietary model inference cost is prohibitive. Few enterprise use cases need the absolute best model; most are in the "good enough for business value" category (usually 80–90% of frontier model capability) which creates room for lower-cost alternatives.
+**Do not write model names into the strategy.** They change several times a year. Write the method.
 
-Cost structure is where most enterprises miscalculate. The headline API prices above are accurate, but real deployed cost is 2–5x higher once you account for: prompt context (the token counts above are raw, but your actual context includes retrieval augmentation, few-shot examples, system instructions, and conversation history), failure handling (you often need to retry or use a fallback model, increasing effective token consumption), and infrastructure (if you're running inference on a private service like Azure OpenAI Service rather than the public API, you're paying per-unit pricing plus reserved capacity). For a customer service chatbot that the pilot showed costing $0.02 per query using GPT-3.5 Turbo, moving to GPT-4 with augmented context and fallback logic often lands at $0.08–$0.15 per query in production, a 4–7x increase. At 50,000 queries per day, this is $1.2–$2.3M annually—suddenly a cost-saving initiative becomes a net cost increase if your business case was predicated on cheaper inference.
+1. Define the task and collect 50 to 200 real examples. This is enough to drop weak models, but not to separate two that are close.
+2. Test two or three models from different price levels, not five of the best.
+3. Compare on cost per completed task, speed and worst errors.
+4. Check the terms: where data is processed, how long it is kept, whether it is used for training, how long the model will be available.
+5. Keep the test, and run it again when a new model appears.
 
-The operational requirement dimension often gets underweighted. Deploying via public APIs (OpenAI's API, Anthropic's API, Google's API) is operationally the simplest: no infrastructure to manage, automatic scaling, stable SLAs. The tradeoff is you have no control over model updates (OpenAI can degrade GPT-4o performance or sunset the model), you have limited audit/logging (compliance teams often want to see exactly what was sent to the model), and your data leaves your network. For enterprises with strong data governance requirements or multi-year security posture goals, this is untenable. The alternative is deploying open-source models on private infrastructure or using a vendor-managed private inference service (Azure OpenAI Service, AWS Bedrock with on-premises deployment). This costs 2–3x more operationally but gives you control. The decision framework: if your application touches PII, proprietary information, regulated data, or represents core competitive advantage, use private infrastructure or managed private service. Otherwise, use public APIs.
+| Route | For | Against |
+|---|---|---|
+| Vendor's own service | Newest features first | Another supplier to approve |
+| Through your cloud provider | Existing contract, billing and controls | Some features and models arrive later |
+| Open models on your own machines | Control, and use without a network connection | You run it, staff it and keep it current |
 
-One critical transition happening now (April 2026): the frontier model gap is closing. GPT-4o remains superior on pure reasoning tasks, but Claude 3.5 Sonnet, Gemini 1.5 Pro, and increasingly open-source models like Llama 3.1 are within 5–15% performance for most applied tasks. This means that enterprise selection increasingly shifts from "pick the best model" to "pick the model with the best fit to your operational and economic requirements." An enterprise comfortable with closed APIs and higher inference costs picks GPT-4o. An enterprise with strong data governance and longer-tail reasoning requirements picks Claude. An enterprise looking for the most cost-effective solution picks open-source. The "wrong" choice is spending 6 months evaluating all options; the right choice is: pick one of the tier-one models, implement it, measure, and optimize based on real performance rather than benchmarks.
+**Lock-in** comes less from the model than from what surrounds it: prompts, tools, tests and data connections. Own your examples and tests, and changing model takes weeks rather than months.
 
-## LLMOps Platforms and Orchestration: Avoiding Bespoke Engineering
+Current example prices: `ai-product-and-agent-economics.md`.
 
-The infrastructure layer for enterprise GenAI has fragmented into three categories: orchestration platforms (Langchain, LlamaIndex, together forming the "glue" for connecting foundation models to external tools and data), vertical platforms tailored to specific use cases (Retool, Builder.io for UI automation; Zapier, Make for workflow automation; custom solutions from system integrators), and infrastructure services (AWS Bedrock for managed model access, Azure OpenAI Service for compute+models, Replicate for open-source model hosting).
+## Build, buy or partner
 
-The critical error is building bespoke orchestration. An organization with strong engineering talent often decides: "We'll build our own prompt management system, our own LLMOps framework, our own evaluation harness." This approach has surface appeal—deep customization, control, and team capability building. In practice, it results in 6–12 months of engineering work before you can even run your first production application, and the resulting system is often inferior to mature platforms that already handle 90% of your requirements. The time and capital burned building plumbing is time and capital not spent on actual business applications.
+| Choose | When |
+|---|---|
+| **Buy a finished product** | Many companies share the problem, such as support, coding, meeting notes or contract review |
+| **Build on a bought model** | It depends on your data or process, and doing it better wins customers |
+| **Partner** | You lack people for now. Keep the tests, data and design decisions in your own hands |
+| **Train your own model** | Almost never. Only with unique data, very large scale and a reason no bought model can serve |
 
-The pragmatic approach is aggressive platform adoption. For most enterprises, this means: (1) **For orchestration and prompt management**: start with Langchain or LlamaIndex. Both are open-source, free, and have massive community support. Use them to build your prompt templates, add retrieval, add tool-calling, and manage the flow. This handles 80% of enterprise orchestration requirements and costs zero dollars. (2) **For evaluation and monitoring**: use open-source tools like LangSmith (made by Langchain; includes tracing and monitoring) or custom Prometheus metrics feeding into your existing observability stack. This is not a novel requirement; you already have observability infrastructure for your web services. Apply it to GenAI. (3) **For infrastructure**: pick one of the managed platforms (Azure OpenAI Service for enterprises in the Microsoft ecosystem, AWS Bedrock for others) or public APIs if your data governance allows. Deploy inference behind an API gateway that handles rate limiting, logging, and cost tracking. (4) **For application frameworks**: use your existing stack. If you're a Django shop, use Django. If you're a Next.js shop, use Next.js. Don't let the GenAI requirement drive new platform adoption.
+Before signing for a product, ask for a trial on your cases, the price at three times today's use, how to get your data out, and what happens when the underlying model changes.
 
-The goal is: get to your first production application in 8–12 weeks, not 6–12 months. This happens when you use existing platforms and only build bespoke code for truly unique requirements (e.g., proprietary prompt engineering for your specific domain, or custom evaluation metrics for your use case). The platform selection decision should take one sprint (one week), not three months of evaluation.
+## The business case
 
-## Governance and Risk Architecture: The Regulatory Landscape
+**Net saving = tasks truly completed × (cost by a person − cost by AI) − AI cost of tasks passed on − cost of checking and unnoticed mistakes − fixed cost**
 
-Enterprise GenAI governance is simultaneously more complex and more tractable than many imagine. The regulatory landscape has crystallized around four main frameworks: the EU AI Act (effective April 2026; applies to any AI system offered to EU residents; creates high-risk categories requiring conformity assessments and documentation), Executive Order 14110 (US; creates governance requirements for federal procurement and AI transparency, with secondary effects on private enterprise standards), GDPR Article 22 (applies to automated decision-making that produces legal or similarly significant effects; requires human review), and sector-specific rules (financial services SR 11-7 from the Federal Reserve; healthcare FDA oversight; pharmaceutical regulatory requirements).
-
-For most enterprises, the practical governance requirements boil down to five elements: (1) **Transparency and disclosure**: document what models are being used, what data they're trained on (for foundation models, this is typically known from vendor disclosure), and how predictions are used. This is largely a documentation burden rather than a technological requirement. (2) **Data governance**: ensure the data used for RAG, fine-tuning, or evaluation meets your existing data governance standards. If you wouldn't use data for traditional analytics, don't use it for GenAI. (3) **Decision documentation**: any AI system influencing high-stakes decisions (hiring, lending, medical diagnosis) must maintain audit trails showing what the system recommended and what humans decided. This is a logging requirement, not fundamentally different from regulatory logging you already do. (4) **Human oversight**: high-stakes decisions cannot be fully automated; humans must be in the loop. This is not a technology problem but an organizational one—design your workflows to require human review. (5) **Bias and fairness testing**: periodically evaluate whether your model exhibits systematic bias across demographic groups or business segments. For GenAI specifically, this often means testing whether the system produces different outputs for identical queries with only demographic markers changed.
-
-The compliance conversation often gets overblown. Enterprises read about the EU AI Act and assume implementing GenAI requires a team of compliance lawyers and 12 months of governance buildup. In practice, if your organization already has: data governance (most mature enterprises do), documented decision processes (required for Sarbanes-Oxley or equivalent), and audit logging (required for SOX, HIPAA, or other regulations), adding GenAI requires relatively modest incremental work. You're not building compliance infrastructure from scratch; you're extending existing infrastructure to cover a new technology category.
-
-The key is establishing a standing governance review committee with representation from: legal (data privacy and regulatory), compliance (sector-specific rules), information security (data security and model integrity), and at least one business unit leader (to ensure governance is pragmatic rather than prohibitive). This committee meets weekly during active Scaling phase and reviews new use cases for: data governance fit (is the input data appropriately sourced?), decision impact (is this high-stakes?), transparency requirements (can we explain the model's output?), and regulatory fit (does this trigger specific regulatory frameworks?). Typical review time is 48 hours to one week. This governance structure prevents the bureaucratic acceleration problem where enterprises create governance frameworks that are so onerous they effectively prevent any GenAI deployment.
-
-One emerging best practice: separate governance paths for different risk categories. Greenlight low-risk use cases (internal-only, no decision-making, non-regulated data) in 48 hours with minimal review. Require 2-week review for medium-risk (customer-facing, decision-support, regulated data). Require 4–6-week compliance and regulatory review for high-risk (automated decisions, medical/financial/employment contexts). This prevents a single high-risk project from bottlenecking low-risk implementation. Most of your tier-one use cases will be low-to-medium risk and benefit from fast-track governance.
-
-## Build vs. Buy vs. Partner: The Sourcing Decision
-
-The sourcing framework for GenAI capabilities has shifted dramatically since 2024. The legacy pattern was: build proprietary models if you have unique data advantage, buy from specialized vendors for point solutions, partner with system integrators for implementation. The current landscape is: almost all enterprises should buy/license foundation models (not build), buy vertical platforms for common use cases, and partner with system integrators only when you lack internal implementation capacity.
-
-The build case for proprietary models is now extremely narrow. For most enterprises, proprietary models make sense only if you have: (1) massive proprietary data that competitors don't have, (2) a use case where model behavior is core to your business model and competitive advantage, and (3) budget for a $50M+ multi-year effort. This describes maybe 0.1% of enterprises. A financial services firm might argue it has proprietary trading data. A manufacturing company might argue it has proprietary sensor data. In practice, the proprietary data advantage is often overstated. Foundation model capabilities are so broad and powerful that they capture 85–95% of the business value even without your proprietary data. Fine-tuning (updating the model with your proprietary data/domain expertise) captures much of the remaining value at 1% of the cost of training from scratch. Few enterprises should bet on proprietary models.
-
-The buy case is much stronger. For foundation model access, the decision is simple: do not attempt to build. Use OpenAI's API, Anthropic's API, Google's API, or a managed service like Azure OpenAI. The cost to build a competitive foundation model is $100M–$500M and 18–24 months, and your model will be inferior to frontier models within 6 months as the frontier advances. This math has only gotten worse for enterprise builders.
-
-For vertical applications, the buy case is strong for common use cases and weak for highly specialized ones. Customer service automation? Buy from Intercom, Zendesk, or specialists. Contract analysis? Buy from Relativity, LawGeex, or similar. Code generation? Buy from GitHub Copilot or Cursor. Internal knowledge Q&A? This might require custom implementation because your knowledge base and terminology are proprietary. The decision framework: if >20% of enterprises have the same problem, an incumbent vendor or new GenAI-native startup has likely solved it; buy that solution. If your problem is highly specific to your business, build.
-
-The partner case: you need system integrators primarily for integration work (connecting GenAI outputs to existing systems, managing data pipelines) rather than for GenAI expertise per se. The integration work is real and often underestimated—getting a GenAI output to flow into your CRM, your ERP, your downstream processes requires non-trivial engineering. Many enterprises assume this is simple ("just call an API") until they hit production volume and discover they need retry logic, cost controls, fallback mechanisms, and audit logging. System integrators who have done this repeatedly save you 6 months of learning. However, you should not outsource core GenAI capability building (prompt engineering, evaluation, governance design) to integrators. These are strategic and require business judgment.
-
-The pricing envelope for build/buy/partner decisions: buying a vertical solution typically costs $50K–$500K in software licenses and 3–6 months of implementation. Building custom (using foundation models + orchestration frameworks) typically costs $200K–$1M in team time and 4–8 months. Using a system integrator adds $500K–$5M depending on scope. Proprietary model training: $50M–$500M (do not do this).
-
-## ROI Modeling and Cost Structures
-
-The GenAI ROI mistake is almost always on the denominator—underestimating costs in production. Pilots often generate inflated ROI because the cost structure changes dramatically at scale.
-
-A proof-of-concept for a sales productivity tool might show: 3 sales reps, 50 emails per day, 30-second time saving per email, $150 per hour burdened cost. Annual impact: 3 × 50 × 250 working days × 30 seconds ÷ 60 × $150 = $56,250. API cost: 50 emails × 250 days × 3 reps × $0.01 per email = $3,750. ROI (rough): 15x. This looks amazing. But in production: the system runs across 500 sales reps generating 50,000 emails per day. API cost becomes $0.01 × 50,000 × 250 = $125,000 per year. Engineering overhead (building monitoring, handling model variations, managing fallbacks, customer support): 1–2 FTE at $200K. Infrastructure cost: $50K (API gateway, data handling). Total cost of ownership becomes $375K–$400K annually. The benefit: 500 reps × 250 days × 50 emails × 30 seconds ÷ 60 × $150 = $9.375M. Net ROI: 23x. Still strong, but the cost structure has shifted from 7% of benefit to 4% of benefit. The mistake is running the pilot cost model in production and expecting it to hold.
-
-The robust ROI model requires: (1) **Separating pilot and production cost structures upfront**. In pilot, you might use expensive models or hand-crafted prompts. In production, you optimize to cheaper models or batching. Build both cost scenarios from day one. (2) **Explicit headcount for ongoing operations**. Estimate: one senior GenAI engineer per 3–5 models in production for prompt optimization and monitoring, plus one data engineer per retrieval system. Add explicit support costs if the system is customer-facing. (3) **Model cost per transaction**. For every application, calculate the foundation model cost (input + output tokens) divided by transaction volume, even if the cost per transaction is $0.001. This forces you to see scale effects. (4) **Sensitivity analysis**: model three scenarios—base case (your best estimate), upside case (higher adoption or lower cost than expected), and downside case (lower adoption or higher cost). Use the downside case as your investment decision threshold. If the downside ROI is 2x, you have a strong investment. If downside ROI is 1.2x, you're betting on your base case being accurate, which is risky.
-
-The cost baseline for GenAI applications in production (April 2026):
-- **API cost**: $0.001–$0.10 per transaction depending on model and context size. Batch processing (non-real-time) costs 50% of real-time.
-- **Infrastructure and operations**: $2K–$10K per month in fixed costs for small applications, scaling to $50K–$500K per month for high-volume systems.
-- **Human engineering**: one senior engineer per 3–5 models, one data engineer per retrieval system, ongoing. Budget $200K–$300K per person per year all-in.
-- **Maintenance and support**: assume 10–20% of the human engineering cost for ongoing updates, customer support, and incident management.
-
-For a typical enterprise application (100 transactions per day, medium complexity), annual cost of ownership: $50K (model API) + $100K (infrastructure) + $150K (engineering time) = $300K. This needs to generate $600K+ in value annually to clear a 2x ROI threshold. If your application generates $400K in value, the investment doesn't make sense regardless of how compelling the pilot looked.
-
-**Template: net savings from an AI service channel.** Net saving = requests handled × share truly solved × (human cost − AI cost) − AI cost of requests passed on − fixed platform cost. "Handled" means the AI touched it. "Solved" means no person was needed.
+"Handled" means the AI touched it. "Solved" means no person was needed.
 
 ```calc
 Requests handled a month: 60,000 × 50% = 30,000
@@ -145,96 +159,98 @@ Net a month after a $25,000 platform fee: 113,400 − 5,400 − 25,000 = 83,000
 Headline claim: 30,000 × 6 = 180,000
 ```
 
-The real saving is under half the headline, and it becomes cash only when staffing or contracts change. Watch repeat contacts within a week, wrong answers and complaints. Practice: U5 in `references/case-bank-unconventional.md` and case 7 in `references/product-rca-casebank.md`.
+The real saving is under half the headline, before checking and mistakes, which this example leaves out. Estimate both and subtract them. The saving becomes cash only when staffing or contracts change.
 
-## Implementation Roadmap and Organizational Structure
+**Saved minutes are not money.** A tool saves 500 salespeople 30 seconds on each of 50 emails a day. The headline is large.
 
-The winning implementation roadmap for enterprise GenAI has three phases with explicit exit criteria and governance gates.
+```calc
+Hours saved a year: 500 × 50 × 250 × 30 ÷ 3,600 = 52,083
+Headline value at $60 an hour: 52,083 × 60 = 3,124,980
+Minutes saved per person a day: 50 × 30 ÷ 60 = 25
+Value if a quarter of the time becomes selling: 3,124,980 × 25% = 781,245
+```
 
-**Phase 1: Foundation (Weeks 1–8)**. Assemble a small tiger team (1 Principal from business, 1 ML engineer, 1 architect, 1 governance/compliance resource). Objectives: (1) Establish a standing governance committee with weekly meeting cadence. (2) Select 3–5 tier-one use cases from the broader opportunity set (prioritize using the value-feasibility matrix). (3) Establish your platform selections: which foundation model API, which orchestration framework, which infrastructure. (4) Build a simple cost tracking system that measures actual foundation model spend against budget. Success criteria: governance committee is meeting, use case backlog is prioritized, platform selections are made and agreed, no prototyping work has started yet. This phase is all planning; the value is preventing months of wasted effort downstream. Exit: executive sponsor (CTO, CFO, or Chief Revenue Officer depending on use case focus) approves the prioritized backlog and funding for Phase 2.
+Twenty-five minutes a day disappears unless someone decides what it is for. Agree that first: more calls, fewer hires, or no overtime.
 
-**Phase 2: Scaling (Weeks 8–26)**. Expand the team to 6–10 (add 2–3 developers per 2–3 use cases, add a data engineer if you're doing retrieval). Objectives: (1) Implement the 3–5 tier-one use cases to production. (2) Establish operational metrics (inference cost, latency, accuracy if applicable, user adoption). (3) Build internal tools for monitoring and cost control. (4) Run user feedback loops to confirm the business value thesis. Success criteria: 2–3 use cases are in production with real users and measurable impact. Cost per transaction or per user is in the predicted range. Adoption is at least 30% of the target audience. Exit: quantified impact (revenue, cost, time savings) confirms the business case. Expansion funding is approved for Phase 3.
+**Costs people forget:** checking, connecting to old systems, evaluation, training, support, retesting when models change, and the old system running alongside for a while.
 
-**Phase 3: Transformation (Weeks 26+)**. Scale the team to 20–30 (add 10–15 more engineers and expand operations). Objectives: (1) Implement the second and third wave of tier-one use cases. (2) Expand to tier-two use cases if tier-one impact justifies continued investment. (3) Retrain business teams on GenAI-first workflows (e.g., sales teams trained on the new email tool, customer service trained on the new chatbot). (4) Integrate GenAI into standard business processes and systems. Success criteria: 5–10 use cases are production and used daily. Organizational impact is visible in key metrics (revenue per sales rep, cost per support ticket, time to decision, etc.). Continuation is funded by business unit budgets rather than corporate innovation funding.
+**Test the case** at half the success rate and twice the AI cost per task. If it still pays, go ahead. Practice: U5 in `references/case-bank-unconventional.md` and case 7 in `references/product-rca-casebank.md`.
 
-The critical organizational structure decision: do not create a standalone "GenAI organization" reporting to the CTO with separate people and budgets. This is the path to permanent pilot purgatory. Instead, embed GenAI engineers within business units and create a small central platform team (5–10 people) that handles governance, shared infrastructure, and platform standardization. The business unit engineers build the applications; the central team ensures the applications meet governance, security, and cost standards. This structure ensures accountability for business outcomes (which sits with business units, not a separate tech team) and prevents the siloed research-project pattern that kills most corporate AI initiatives.
+## Governance
 
-The team skill mix for each application: you need one domain expert (someone from the business who deeply understands the problem), one ML/GenAI engineer (who can build with foundation models and handle orchestration), and one data engineer if there's retrieval or significant data integration. Do not staff teams based on headcount enthusiasm. Staff based on: does this team have someone who owns the business outcome?
+Good governance makes safe uses fast. Sort by risk, not by technology.
 
-## Conclusion and the Principal's Final Checklist
+| Risk | Examples | Route |
+|---|---|---|
+| **Low** | Internal drafts, public information | Standard rules, no approval |
+| **Medium** | Customer-facing, or personal data, with a person deciding. Small, reversible actions within a set limit | Short review against a checklist, answer within days |
+| **High** | Hiring, credit, health, safety, or acting without a person where the harm is large or cannot be undone | Full review: tests by group, human oversight, records, named executive |
+| **Not allowed** | Banned by law or by company values | Published list |
 
-Enterprises that succeed with GenAI do not do so because they have better AI researchers or shinier technology. They succeed because they have discipline about problem selection, speed to scale, and governance that enables rather than prevents. The winning pattern is simultaneously simple and uncommon:
+**Keep for every use in production:** owner, purpose, data used, model and version, test results, limits, who checks, how to complain and how to switch it off.
 
-**Weeks 0–2**: Acknowledge that GenAI is a business tool, not a technology problem. Form a governance committee. Do not start prototyping.
+A small group from law, security, data and the business should decide weekly. If approval takes a quarter, people will use private accounts instead, which is the larger risk.
 
-**Weeks 2–4**: Systematically identify 30–50 use case candidates. Score for value and feasibility. Select 3–5 tier-one bets. Reject everything else. This is the highest-ROI work the organization will do; do not rush it.
+## The law, December 2026
 
-**Weeks 4–8**: Make the technology choices (model API, orchestration framework, infrastructure). Do this in one sprint. Do not spend three months evaluating options. Pick one of the frontier models. Use Langchain or LlamaIndex. Deploy to existing infrastructure. Move on.
+A guide to the questions, not legal advice. Confirm with counsel in each country.
 
-**Weeks 8–26**: Build to production scale. Establish governance approval for 48-hour turnaround. Track actual cost and actual usage. Confirm business value. Do not attempt to scale all 50 pilots. Do not let a single governance issue block all work. Establish the expectation that perfect is the enemy of shipped.
+| Place | Position when checked |
+|---|---|
+| **European Union** | The AI Act applies in stages. Bans on certain uses: since February 2025, with two more added on 2 December 2026. A duty to support staff AI literacy: since February 2025, made lighter in July 2026. Duties on makers of general-purpose models: since August 2025. Transparency duties, such as telling people they are dealing with AI: since August 2026, and since 2 December 2026 for marking content from systems that were already on sale. A 2026 amendment moved most **high-risk** duties to **2 December 2027**, and to **2 August 2028** for AI built into regulated products |
+| **EU privacy law** | GDPR still applies. People have rights over decisions made only by machine that seriously affect them |
+| **United States** | No general federal AI law. The 2023 federal order on AI was withdrawn in January 2025. A December 2025 order challenges state AI laws, but they stay in force unless a court or Congress acts, so check each state |
+| **US banks** | New guidance on model risk replaced the 2011 version in April 2026. It leaves generative and agentic AI outside its scope, so banks must set their own controls |
+| **India** | No general AI law. Platforms must label AI-made content under rules in force since February 2026. Most duties under the data-protection law apply from May 2027 |
 
-**Month 6 onward**: Measure and expand. Use quantified business value to justify additional resourcing. Embed GenAI engineers within business units. Create accountability for outcomes.
+**What to do with this:** list your AI uses, mark the high-risk ones, and use the extra time in Europe to prepare. Do not treat a later date as permission to skip testing.
 
-The enterprise that executes this pattern moves from announcement to revenue impact in 12–16 weeks. The enterprise that skips the discipline—that jumps straight to prototyping, that attempts to scale all pilots simultaneously, that requires perfect governance before moving any use case to production—moves to revenue impact in 12–18 months, if at all.
+## Agents: what changes
 
-For the Principal preparing a board discussion on GenAI strategy, the message to stakeholders is not about the technology. It is: "We have identified 3–5 high-value opportunities that can generate $X in impact over 18 months with $Y in investment. We have governance and teams in place. The question is not whether to do GenAI; the question is whether we move with discipline and speed, or whether we let organizational friction prevent us from capturing a clear advantage."
+An assistant answers. An agent acts: it uses tools, takes several steps and changes things in other systems. That raises three new questions.
 
----
+1. **What may it do alone?** Set limits by value and by whether the action can be undone.
+2. **Whose access does it use?** Give it its own identity with the least access that works.
+3. **What can it read?** Text from outside may contain instructions meant to mislead it.
 
-## Fine-Tuning and Domain Adaptation
+Start where steps vary, results can be checked and actions can be reversed. Levels of freedom, limits and failure types are in `ai-product-and-agent-economics.md`.
 
-Fine-tuning is the process of updating a pre-trained foundation model's weights on a smaller, domain-specific dataset to improve its performance on a narrow task. It sits between prompt engineering (no model modification, zero cost, but limited customization) and training from scratch (full model modification, enormous cost, maximal customization). For most enterprises, fine-tuning is the correct tool when prompt engineering has been exhausted and proprietary training is not economically justified.
+## Organisation and people
 
-The use cases where fine-tuning adds genuine value are narrow but important. **Domain terminology adaptation**: a legal firm fine-tunes on contract language and case law so the model uses the precise terminology of their practice area without needing extensive few-shot examples in every prompt. **Style and tone alignment**: a company with a specific communication style (e.g., highly technical B2B documentation, or a particular brand voice) fine-tunes to produce outputs that require minimal editing. **Classification and extraction tasks**: fine-tuning significantly outperforms prompting for structured extraction tasks (e.g., extracting contract clauses, classifying customer intents, routing support tickets) because these tasks benefit from training signal on labeled examples that can't fit in a context window.
+- **Business units own results.** A small central team provides access, security, shared tools and tests. A separate AI department with its own project list tends to produce demonstrations.
+- **Each use needs three roles:** someone who knows the work, someone who builds, and someone who answers for the result. One person may hold two.
+- **Teach by job.** An hour on a person's own tasks does more than a general course.
+- **Tell people the truth about jobs.** If roles will change, say which, when and what help there is. Silence is read as bad news.
+- **Protect learning.** If AI takes the junior work, decide how juniors will become experts.
+- **Expect checking to fade.** People stop reading what is usually right. Rotate checkers and add known mistakes to test them.
 
-The cases where fine-tuning does NOT add value are equally important to understand. If you don't have labeled training data (at minimum 500–1,000 high-quality examples; ideally 5,000+), fine-tuning will not improve performance and may degrade it. If your task requires up-to-date knowledge (fine-tuning a model on your documents from 2022 doesn't give it your 2024 documents), use RAG instead of fine-tuning. If you're trying to add factual knowledge ("teach the model our pricing"), fine-tuning is unreliable — models hallucinate even fine-tuned facts. RAG with a structured database is correct for factual retrieval; fine-tuning is correct for style, tone, and classification.
+## A first-year plan
 
-The mechanics of fine-tuning have become significantly more accessible. OpenAI's fine-tuning API allows fine-tuning GPT-4o Mini and GPT-3.5 Turbo on 500–50,000 examples at a cost of approximately $0.008 per 1,000 training tokens — a training run on 10,000 examples typically costs $500–2,000. Google's Vertex AI allows fine-tuning Gemini models. For open-source models (Llama 3, Mistral), full fine-tuning runs on an 8-GPU cluster at cloud cost of $200–$1,000 per training run. Parameter-efficient fine-tuning methods (LoRA, QLoRA) reduce the compute requirements by 5–10x by training only a small adapter layer rather than the full model weights, making fine-tuning feasible on a single A100 GPU.
+| Period | Do | Finish with |
+|---|---|---|
+| **Month 1** | List ideas, set rules for data and tools, choose 3 to 5 uses | Owners, baselines, targets, decision dates |
+| **Months 2 to 4** | Build and test beside the old way | Go, change or stop for each |
+| **Months 5 to 8** | Roll out the ones that pass. Redesign the work around them | Result visible in unit cost, time or sales |
+| **Months 9 to 12** | Reuse what was built. Start the next group | Savings in budgets, rules updated, next year's plan |
 
-The evaluation discipline for fine-tuning is more important than the training itself. Establish a held-out test set (10–20% of your labeled examples, not used during training) before any fine-tuning begins. Track three metrics: base model performance on the test set (your baseline), fine-tuned model performance on the test set (your target), and fine-tuned model performance on out-of-distribution examples (does it generalize, or does it overfit?). Overfitting — where the fine-tuned model performs better on training examples but worse on novel inputs — is the most common fine-tuning failure mode and is prevented by monitoring test set performance during training and using early stopping.
+Stop a use if it misses its target twice, if nobody will own it, or if checking costs more than it saves.
 
----
+## Questions for a board
 
-## Agentic AI Systems: The Emerging Frontier
+1. Which three uses matter most, and what have they earned, net of cost?
+2. Where is that money in the accounts?
+3. What can our systems do without a person, and who approved it?
+4. What is the worst mistake one could make, and how would we know?
+5. What happens if our main vendor doubles its price or withdraws the model?
+6. Which skills are we losing, and which are we building?
 
-The most significant architectural shift in enterprise GenAI since the initial large language model wave is the emergence of agentic systems — AI architectures where a foundation model is given tools, memory, and the ability to take multi-step actions autonomously to accomplish longer-horizon goals. Unlike a standard LLM interaction (user input → model output → done), an agent can: browse the web to retrieve current information, execute code and observe the output, call external APIs, read and write files, and iterate based on intermediate results, all within a single task.
+## Typical projects
 
-The business case for agents is substantial in specific use case categories. **Research and analysis agents** can autonomously conduct the equivalent of a junior analyst's work: gathering data from multiple sources, synthesizing it into a structured analysis, and producing an artifact (report, model, presentation). A financial services firm uses an agent to automatically generate daily competitive intelligence briefs by scraping public information, synthesizing with internal data, and drafting a formatted report — work that previously took two hours of analyst time per day. **Process automation agents** replace multi-system manual workflows: an HR onboarding agent can access the HRIS, provision system access, send welcome communications, schedule onboarding meetings, and update the employee record — all without human intervention. **Code generation agents** (exemplified by GitHub Copilot's Workspace feature, Cursor's Composer mode, and Anthropic's Claude's computer use capability) can take a high-level feature specification and autonomously write code, run tests, iterate on failures, and produce a working pull request.
-
-The failure modes of agentic systems are qualitatively different from standard LLM applications and require specific mitigation strategies. **Action irreversibility**: agents that can write to databases, send emails, or execute trades can take actions that are difficult or impossible to reverse. The design principle is to implement human checkpoints at any irreversible action boundary. An agent can prepare 50 vendor emails for human review and one-click approval; it should not send them autonomously without review. **Compounding errors**: in a multi-step pipeline, errors in early steps propagate and amplify through subsequent steps. An agent that misidentifies the task objective in step 1 will execute 10 subsequent steps in the wrong direction. Mitigation: require agents to restate their understanding of the task before executing, and implement checkpoints at defined milestones. **Prompt injection**: malicious content in the environment the agent interacts with (e.g., a web page with hidden instructions, a document with embedded instructions) can hijack the agent's behavior. This is an active research problem with no perfect solution; mitigation is to scope agent permissions narrowly (only allow the agent to interact with specific, trusted data sources) and to validate agent actions against intended task parameters before execution.
-
-The organizational readiness question for agents is: does your governance framework cover autonomous multi-step actions, or only single-interaction outputs? Most enterprise governance frameworks assume a human reviews the AI output before any consequential action is taken. Agentic systems challenge this assumption. The correct governance response is not to prohibit agents (which would eliminate most of the value) but to define the categories of autonomous action the agent is permitted to take without human review, and to require human approval for actions outside those categories. A document drafting agent needs no human checkpoint to iterate on drafts; it needs a human checkpoint before sending a document externally. Defining and enforcing these permission boundaries is the governance work required for enterprise agent deployment.
-
----
-
-## Enterprise GenAI Use Case Benchmarks by Business Function
-
-The clearest decision-support data for investment prioritization comes from realized impact across enterprise implementations. These benchmarks, drawn from published enterprise case studies and MBB deployment experience as of April 2026, represent the central tendency of realized outcomes — individual implementations will vary based on baseline capability, implementation quality, and adoption rate.
-
-**Customer Service and Contact Center**: Generative AI-powered chatbots and agent assist tools have demonstrated 30–40% reduction in handle time for routine inquiries, 20–35% deflection of Tier 1 contacts from human agents to automated self-service, and 15–25% improvement in first-contact resolution rates. The economic impact for a mid-size enterprise running a 500-seat contact center ($75–100M annual cost) is $15–35M annually at full adoption. Adoption ramp is fast: 60–80% of target contact volume can be handled or assisted by AI within 6–9 months of production deployment.
-
-**Software Engineering and Code Generation**: GitHub Copilot and similar tools have shown 20–40% productivity improvement in code writing tasks across enterprise deployments, with the highest gains for repetitive tasks (boilerplate code, unit tests, documentation) and lowest gains for novel algorithm design. Google's internal AI-assisted coding tools report that 25%+ of new code submissions include AI-generated components. The economic framing: a software engineering organization spending $200M annually on development labor can recapture $40–80M in equivalent output capacity — not as headcount reduction, but as accelerated delivery velocity and reduced context-switching cost.
-
-**Legal and Contract Management**: Document review, contract extraction, and NDA triage tools reduce associate review time by 40–60% for standard document types. A large law firm deploying GenAI-assisted discovery review reports 50–70% cost reduction on document review tasks. Corporate legal teams using AI contract analysis tools report 70–80% reduction in time from contract receipt to first redline. The caveat: accuracy requirements are high (legal errors carry professional liability), so human review cannot be eliminated, only augmented — the value capture is in reducing the time cost of human review, not replacing it.
-
-**Finance and Accounting**: Automated variance analysis, financial narrative generation, and anomaly detection tools reduce month-end close time by 20–30% in organizations that have deployed them. JP Morgan's internally built AI tools automate 80% of routine legal document interpretation for credit underwriting. Forecast automation tools reduce FP&A analyst time on routine modeling by 30–40%.
-
-**Marketing and Content Generation**: Personalization at scale — generating customized content variants for different customer segments — has shown 15–25% improvement in email open rates and 10–20% improvement in click-through rates in A/B tests across B2B and B2C contexts. Content production cost reduction of 40–60% for first-draft generation, with humans focusing on editing and brand judgment rather than blank-page creation.
-
-**Human Resources**: AI-assisted recruiting (resume screening, interview scheduling, candidate communication) reduces time-to-hire by 20–30%. AI-assisted learning and development (personalized training recommendations, on-demand microlearning) shows 15–25% improvement in learning completion rates and skill acquisition speed.
-
----
-
-## Common Consulting Engagements in Enterprise GenAI
-
-MBB firms have built substantial GenAI strategy practices with a set of repeatable engagement types that address different stages of the enterprise adoption journey.
-
-**GenAI Opportunity Assessment and Roadmap** is typically the entry-point engagement. A team of 3–5 consultants spends 6–10 weeks conducting use case discovery (interviews, workshops with business unit leaders), prioritizing use cases using the value-feasibility matrix, assessing the client's technology and data infrastructure readiness, and producing a prioritized roadmap with investment requirements and expected ROI by use case. This engagement is often entry-point for a larger transformation relationship. Fee range: $400K–1.5M depending on scope and firm. This is among the highest-demand engagement types across MBB as of early 2026.
-
-**Governance and Risk Framework Design** is frequently required as a standalone engagement or as a workstream within the broader strategy engagement. The output is a documented governance policy stack: use case classification system (risk tiers), review and approval process (governance committee structure, review cadence, criteria), data governance requirements for AI applications, transparency and disclosure standards, and vendor/model selection criteria. Fee range: $200K–600K. Duration: 6–10 weeks.
-
-**GenAI Implementation Sprint** is a focused engagement where consultants embed with the client's engineering team to implement one or two prioritized use cases from concept to production. The consulting team typically contributes: use case definition and acceptance criteria, architecture design and vendor selection, evaluation framework design, prompt engineering and system design, and go-live support including change management. Fee range: $500K–2M per use case sprint. Duration: 12–20 weeks.
-
-**GenAI Operating Model Design** addresses the organizational dimension — how should the enterprise structure its GenAI function, what capabilities to build internally versus source externally, how to staff and retain AI talent, and how to embed AI into business processes rather than maintaining it as a separate initiative. This engagement is increasingly requested by Chief Digital Officers and CTOs who have successfully piloted GenAI and are now grappling with how to institutionalize it. Fee range: $300K–1M. Duration: 8–12 weeks.
-
-**Board and Executive Education and Strategy Sessions** are shorter, advisory-oriented engagements where MBB partners facilitate structured conversations with boards and executive teams on GenAI strategy, competitive landscape, and investment positioning. These engagements are relationship-driven and often precede larger strategy work. Fee range: $50K–200K for a structured program of sessions over 2–4 months.
+| Project | Question answered | Output |
+|---|---|---|
+| **Opportunity review** | Where is it worth using AI? | Ranked uses with value, cost and owner |
+| **Pilot rescue** | Why has nothing scaled? | Uses to stop, blockers to fix, one use finished |
+| **Governance design** | How do we say yes quickly and safely? | Risk levels, review process, records |
+| **Process redesign** | What would this work look like if we started now? | New process, roles, controls and business case |
+| **Vendor choice** | Which product or model? | Test on own cases, terms, exit plan |
+| **Operating model** | Who does what? | Central and local roles, skills, budget |
