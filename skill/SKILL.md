@@ -72,7 +72,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | `references/case-facilitation-and-scoring.md` | Run, score and coach a mock |
 | `references/case-bank-interview-classics.md` | 12 mock cases with held-back data |
 | `references/practice-cases-quantified.md` | 12 longer number-led cases |
-| `references/case-bank-worked.md` | 24 short cases |
+| `references/case-bank-worked.md` | 48 short cases, including growth, people, public sector and synthesis |
 | `references/case-bank-unconventional.md` | 8 cases on people, public services, technology and impact |
 | `references/case-pattern-library.md` | Recurring patterns, tell-tale signs and failure modes |
 | `references/case-cracking-drills.md` | Math, charts, structures, spotting errors |

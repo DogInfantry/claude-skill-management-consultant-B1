@@ -377,7 +377,7 @@ This skill is built for active practice, not just passive reading.
 | [`case-practice-index.md`](./skill/references/case-practice-index.md) | Start here. Every case by type, sector and level, with a four-week plan |
 | [`case-bank-interview-classics.md`](./skill/references/case-bank-interview-classics.md) | 12 mock-interview cases with data held back for the interviewer |
 | [`practice-cases-quantified.md`](./skill/references/practice-cases-quantified.md) | 12 longer cases where the numbers change the answer |
-| [`case-bank-worked.md`](./skill/references/case-bank-worked.md) | 24 short cases, one idea each |
+| [`case-bank-worked.md`](./skill/references/case-bank-worked.md) | 48 short cases, one idea each, including growth, people, public sector and synthesis |
 | [`case-bank-unconventional.md`](./skill/references/case-bank-unconventional.md) | 8 cases on people, public services, technology and impact |
 | [`guesstimate-drill-bank.md`](./skill/references/guesstimate-drill-bank.md) | 24 estimates by method |
 | [`case-cracking-drills.md`](./skill/references/case-cracking-drills.md) | Quick math, charts, structures, spotting errors |

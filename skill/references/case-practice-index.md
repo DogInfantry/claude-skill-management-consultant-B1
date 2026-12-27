@@ -82,6 +82,10 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Pallets that linger | M 7 | Logistics | Advanced |
 | Translators with AI | W C2 | Business services | Advanced |
 | Service contracts | W C3 | Instruments | Advanced |
+| Pay for the year | W C7 | Software | Foundation |
+| Paint by the part | W C8 | Chemicals | Core |
+| Seats or documents? | W C5 | Software | Advanced |
+| Paying an AI by result | W C6 | AI | Advanced |
 
 ## Growth
 
@@ -90,6 +94,11 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Climbing gyms | Q 4 | Leisure | Core |
 | Sharing tractors | N 4 | Agriculture | Core |
 | Online language lessons | Q 5 | Education | Advanced |
+| The gap | W F1 | Food | Foundation |
+| The plateau | W F3 | Software | Foundation |
+| More from the same customers | W F2 | Distribution | Core |
+| Board games abroad | W F4 | Consumer goods | Core |
+| The waiting list | W F5 | Education | Advanced |
 
 ## Deals and investment
 
@@ -104,6 +113,10 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Two bakeries | M 8 | Food | Advanced |
 | Harbour software | M 9 | Software | Advanced |
 | Selling the test laboratory | W D3 | Chemicals | Advanced |
+| The valve maker's service arm | W D6 | Industrials | Core |
+| The biogas plant | W D5 | Energy | Advanced |
+| Language schools | W D7 | Education | Advanced |
+| Twenty years of parking | W D8 | Infrastructure | Advanced |
 
 ## Operations
 
@@ -133,6 +146,14 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | The court's old computer system | U 4 | Government | Advanced |
 | One kitchen, five charities | U 7 | Non-profit | Advanced |
 | Reading tutors | U 8 | Non-profit | Advanced |
+| Paid to discount | W G2 | Industrials | Foundation |
+| How many supervisors? | W G1 | Logistics | Core |
+| Fewer desks | W G4 | Insurance | Core |
+| Two studios, one payroll | W G3 | Design | Advanced |
+| Missed appointments | W H1 | Health | Foundation |
+| The unclaimed benefit | W H3 | Welfare | Core |
+| Keeping cool | W H4 | Cities | Core |
+| The empty bus | W H2 | Transport | Core |
 
 ## Product
 
@@ -155,6 +176,13 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Family plan | S 6 | Strategy | Advanced |
 
 ## Estimates and skill drills
+
+| Synthesis exercise | Where | Level |
+|---|---|---|
+| The toy library | W I1 | Core |
+| When the evidence disagrees | W I2 | Advanced |
+| The one-minute update | W I3 | Core |
+
 
 | What | Where |
 |---|---|
