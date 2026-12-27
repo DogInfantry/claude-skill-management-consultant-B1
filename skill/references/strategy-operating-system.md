@@ -132,7 +132,7 @@ Where data is thin, say so clearly so the user knows what to verify.
 
 **Quality bar:** any market size is a starting hypothesis with assumptions attached, not a fact — always show the arithmetic.
 
-**Connects to:** `references/guesstimation.md`, `references/guesstimates-and-frameworks-quantified.md`, `references/industry-heuristics.md`, `references/universal-business-analysis.md`
+**Connects to:** `references/guesstimation.md`, `references/guesstimate-drill-bank.md`, `references/industry-heuristics.md`, `references/universal-business-analysis.md`
 
 ### 05 · Competitive Intelligence
 > Profile rivals' positions and economics, then predict their next moves from the logic of their own business model — not generic SWOT filler.

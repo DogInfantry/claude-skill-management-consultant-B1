@@ -363,7 +363,7 @@ This represents a ~15x growth from today — one of the most compelling growth r
 
 ---
 
-## Case 4: The Compounder's Dilemma ⭐ *Real Engagement*
+## Case 4: The Compounder's Dilemma (independent analysis of a listed company)
 
 > **Client:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP, ~₹1.05 L Cr mcap)
 > **Engagement:** APEX-2026-01 | April 2026 | 6 weeks

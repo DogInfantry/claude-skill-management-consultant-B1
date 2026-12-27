@@ -148,7 +148,7 @@ Deal zone exists only if  Buyer's max ≥ Seller's min.  The price lands inside 
 depends on each side's alternatives (competing bidders, the seller's other options).
 ```
 
-**Gate 1 in practice: an airline buying growth abroad.** An airline under-weighted in a fast-growing region screens three local carriers: a luxury incumbent with the best operating fit, an easy-to-buy mid-size carrier, and a low-cost disruptor in the fastest-growing segment. Before scoring fit, check the cap. Foreign holdings in airlines are commonly limited to 25% of voting rights in some large markets and to 49% plus "substantial ownership and effective control by nationals" in many others. At 49% without control, the buyer cannot integrate networks, fleets or overheads, so every cost synergy that needs integrated operations drops out. Revenue synergies have to come through a joint business agreement, which in turn may need antitrust immunity. The real choice is often a minority stake plus a commercial partnership, compared with organic entry, not "which target to acquire".
+**Gate 1 in practice.** Before scoring strategic fit, list each target's ownership limits. A target that scores highest on fit but caps foreign ownership at 49% is a different deal: a minority stake with commercial agreements, valued without control.
 
 **Gate 3 in practice: the concentration screen [ILLUSTRATIVE].** A market has five players with 30%, 25%, 20%, 15% and 10% shares, and the 30% and 20% players merge:
 
@@ -160,33 +160,23 @@ Change          = 2 × 30 × 20                      = 1,200
 
 A post-merger HHI above ~1,800 with an increase above ~100 is a common presumption of harm. At a 1,200-point increase, expect a second-phase review and remedies. Price the remedies (divested routes, slots or plants) into the synergy case before bidding.
 
-**Gates 2, 4 and 5 worked together: a private-equity fund eyeing the smartphone division of a mega-cap technology group [ILLUSTRATIVE].**
+**Gates 2, 4 and 5 together: a fund looks at a group's garden-equipment division, $M [ILLUSTRATIVE].**
 
-```
-Headline: segment revenue $200B × 25% operating margin = $50B   ← this is EBIT, not EBITDA
-Standalone EBITDA = $50B EBIT + $6B D&A − $4B standalone costs − $6B OS/IP licence fees
-                  = $46B
-
-Entry at 8× = $368B EV; 50% debt = $184B (4.0× EBITDA, fine as a ratio); equity $184B
-5-year plan: EBITDA +$4B → $50B; net debt paid down by $100B → $84B
-Exit at 8× = $400B → equity $316B → MOIC 1.72× → IRR ≈ 11.4%   vs a ~20% hurdle
-Price that earns 20% at a constant multiple: ≤ ~3.3× EBITDA ≈ $152B
-
-Scale: debt of $184B is more than 3× the largest leveraged buyouts ever done (~$50–60B of total EV).
-       Equity of $184B against a single-deal limit of ~15% of a ~$25B flagship fund
-       (≈ $3.75B per fund) needs ~49 fund-maximum cheques.
-Seller: the parent trades at ~20× EBITDA → it holds the division at ~$920B, before counting
-        the services profit that depends on the division's installed base.
-Walk-away inequality: buyer's max ≈ $152B  <<  seller's min ≈ $920B+  → no deal zone
+```calc
+Standalone EBITDA: 40 + 9 − 5 − 3 = 41   # operating profit + depreciation − new head-office cost − brand licence
+Price at 8.5 times: 41 × 8.5 = 348.5
+Debt at 4.5 times: 41 × 4.5 = 184.5
+Equity: 348.5 − 184.5 = 164
+Exit in year 5, EBITDA 48, debt 120: 48 × 8.5 − 120 = 288
+Yearly return: (288 ÷ 164)^(1 ÷ 5) − 1 = 11.9%
+Equity that earns 20% a year: 288 ÷ 1.2^5 = 115.7
+Highest price at 20%: 115.7 + 184.5 = 300.2
+Seller's lowest price, 9 times what it loses: (40 + 9 − 5 + 4) × 9 = 432   # includes 4 of cost left behind
 ```
 
-**Error fixed:** "A 25% operating margin on $200B gives $50B of EBITDA" -> $50B is **EBIT**. Standalone EBITDA adds back D&A, then deducts standalone costs and the licence fees the division must now pay its former parent: **$46B**. (Operating margin is struck after D&A, and a carve-out loses the parent's shared services and IP for free.)
+The fund can pay about $300M and the seller needs about $430M. No negotiation closes that gap. Either the perimeter changes, the seller keeps a stake, or the deal stops here.
 
-**Error fixed:** "A 2% margin improvement on $200B adds $4B" -> true only for **2 percentage points** (25% → 27%). A 2% relative improvement (25% → 25.5%) adds **$1B**. (State which one you mean; a factor-of-four gap hides in the word "percent".)
-
-**Aha.** Feasibility gates are binary, and they come before value. The carve-out fails four ways at once. The debt and equity exceed anything the market has ever financed. The return misses the hurdle even at a ratio the lenders would accept. The division depends on the parent's operating system and IP. And the parent's services business depends on the division, so the seller's minimum price includes profit that no buyer can replace. When the dependency runs both ways, no price clears the inequality.
-
-**Trap.** Declaring a deal "highly attractive" on the strategic narrative, then discovering the cap, the financing ceiling or the remedy package after the synergy model is built. Run the five gates first, in one page, and let a failed gate redirect the question to structure: stake, alliance (see `references/ecosystem-alliance-strategy.md`), JV or spin-off. For the regulatory detail on an India nexus (CCI merger control, FEMA sectoral caps and pricing rules), see the next section.
+**Common slip.** Using the division's reported operating profit as if it were standalone EBITDA. Add depreciation, then subtract the services and licences the parent used to provide free. Also say "points" when you mean points: a margin moving from 25% to 27% is not a 2% improvement.
 
 ---
 

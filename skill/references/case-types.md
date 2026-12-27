@@ -65,7 +65,7 @@ Profit = Revenue − Cost
 - **Normalise before you diagnose.** Strip the one-off bucket first. [ILLUSTRATIVE] Margin falls from 12% to 7% on revenue of Rs 1,000 crore, and the year includes a Rs 30 crore inventory write-off. Normalised profit = 70 + 30 = Rs 100 crore, a 10% margin. The one-off explains 3pp of the 5pp drop; only **2pp** is operating decline, and that is the part the tree has to explain.
 - **Transfer pricing moves profit between group entities; it does not create it.** It changes one segment's reported margin but not the consolidated total, so confirm which P&L the question is about before you chase it.
 - The 4A lens and where it sits in each case type are in `references/case-type-cheat-sheets.md` ("The 4A customer-access lens"). Card 1 there is the one-page profitability version of this playbook.
-- **Error fixed:** filing "standard costs" under one-off costs → standard costing is a budgeting and inventory-valuation method, and variances from standard are operating costs that belong in the fixed or variable buckets (only genuinely non-recurring items go in the one-off bucket).
+- **Common slip:** putting "standard costs" with one-off costs. Standard costing is a way of budgeting. Variances from it are operating costs.
 - **Trap:** reading a reported margin drop as operating decline without checking the one-off bucket. Recommending cost cuts against a write-off is the classic wasted recommendation.
 
 ### Cost Checklist: Value-Chain Lens and P&L-Line Lens
@@ -90,8 +90,8 @@ When the fixed/variable split is not MECE (utilities and maintenance straddle it
 - **Marketing:** promotion spend. It usually sits inside SG&A; break it out only if SG&A is then defined to exclude it.
 - **Interest, tax and other:** below the operating line. They are financing and tax questions, not operating ones.
 
-- **Error fixed:** treating purchases as the cost of sales ("cost = Rs 100 crore") → COGS = 20 + 100 − 30 = Rs 90 crore (the extra Rs 10 crore went into inventory; calling it cost overstates the margin problem and hides the cash tied up in stock).
-- **Error fixed:** listing marketing as its own line *and* inside SG&A → count it once (the double count inflates overheads and sends the diagnosis to the wrong branch).
+- **Common slip:** using purchases as the cost of sales. Goods still in the warehouse are cash tied up, not cost.
+- **Common slip:** counting marketing twice, once on its own and once inside SG&A.
 - **Trap:** counting the cost of finance twice, once under Planning and again under Interest. Also, an inventory-valuation change (FIFO to weighted average) moves reported COGS but not cash cost; LIFO is not permitted under IFRS or Ind AS.
 
 ### Key Questions
@@ -252,13 +252,13 @@ The deal creates value only if:
 The left-hand side is the **walk-away price**, a ceiling, not a bid. [ILLUSTRATIVE, Rs crore] Standalone value 1,000. Run-rate synergies of 60 a year, capitalised at 10%, are worth 600 at run rate, but they arrive after a two-year ramp, so PV = 600 / 1.1² ≈ **496**. Integration cost 100.
 - Walk-away price ≈ 1,000 + 496 − 100 ≈ **1,400** (1,396).
 - A bid of 1,200 keeps about **196** of value for the acquirer. A bid of 1,400 hands every synergy rupee to the seller.
-- **Error fixed:** adding run-rate synergies undiscounted (1,000 + 600 − 100 = 1,500) → discount for time-to-capture: 1,000 + 496 − 100 ≈ 1,400 (counting synergies as if captured on day 1 overstates the ceiling by about 100).
+- **Common slip:** valuing savings as if they started on day one. Discount for the years it takes to capture them.
 - **Trap:** recommending the deal without price guidance. Always close with the walk-away price and a target bid below it.
 
 ### Exit Strategy: A Branch for Financial Buyers Only
 A strategic buyer holds the asset and values synergies. A financial buyer values the return, so the exit is a full branch of the tree: route (stake sale to a strategic, secondary sale to another fund, listing), timing, and exit value = exit EBITDA × exit multiple. Don't assume the multiple expands.
 - [ILLUSTRATIVE] In at Rs 1,000 crore, out at Rs 2,000 crore after 5 years: money multiple 2.0×, IRR = 2^(1/5) − 1 ≈ **14.9%**. Against a 20% hurdle the deal fails. Clearing it needs 1.2⁵ ≈ 2.49×, i.e. an exit near Rs 2,490 crore.
-- **Error fixed:** "2× over 5 years is 20% a year" (100% ÷ 5) → the compound IRR is 14.9% (a simple average ignores compounding and overstates the return).
+- **Common slip:** dividing a total return by the number of years. Doubling money in five years is 14.9% a year, not 20%.
 
 ### Key Questions
 - What's the strategic rationale beyond "it's a good company"?

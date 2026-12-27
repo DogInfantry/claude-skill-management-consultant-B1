@@ -184,7 +184,7 @@ IT integration budgets are typically large. A typical IT integration budget for 
 - **Day 100:** segment the plant network from corporate IT *before* connecting them; single sign-on; plan the ERP/MES cutover.
 - **Year 1:** cut over in a planned shutdown with a parallel run; exit the TSA; retire duplicate applications; keep the site's OT engineers.
 
-Downtime dominates the value at stake [ILLUSTRATIVE]: a ₹600 crore plant with a 30% contribution margin running 8,000 hours a year loses ₹2.25 lakh of contribution per hour, so a botched 72-hour cutover costs ₹1.62 crore, more than two years of a ₹72 lakh a year IT-headcount saving. Worked drill: `references/case-bank-unconventional.md` (U4).
+Downtime dominates the value at stake [ILLUSTRATIVE]: a ₹600 crore plant with a 30% contribution margin running 8,000 hours a year loses ₹2.25 lakh of contribution per hour, so a botched 72-hour cutover costs ₹1.62 crore, more than two years of a ₹72 lakh a year IT-headcount saving.
 
 ---
 

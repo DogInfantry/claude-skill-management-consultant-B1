@@ -1,10 +1,10 @@
 # Apollo Hospitals Enterprise Ltd — Board Strategy Case
 ### "The Compounder's Dilemma: Capital, Digital, and the Cost of Optionality"
 
-**Engagement Code:** APEX-2026-01  
-**Client:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP)  
+**Reference:** APEX-2026-01  
+**Subject:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP)  
 **Sponsor:** Board of Directors | Chairman's Office  
-**Scope:** 6-week engagement | April 2026  
+**Scope:** Independent analysis of a listed company, built from published results, management guidance and analyst consensus | April 2026  
 **Methodology:** Hypothesis-driven MBB methodology (SCQA → Issue Tree → Recommendation)
 
 ---
@@ -19,7 +19,7 @@ Apollo trades at 58–71x P/E on the back of 5 consecutive quarters of PAT growt
 
 ## The APEX Framework™
 
-An original analytical construct developed for this engagement:
+An original analytical construct developed for this analysis:
 
 ```
              GROWTH CAPEX

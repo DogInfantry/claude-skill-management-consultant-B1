@@ -530,47 +530,24 @@ It is most valuable for **carve-outs** (a division or regional unit with no stan
 
 Score each bid on **value to the seller × certainty of closing × fit**, where fit means technology compatibility (lower transfer cost), people continuity, and how much TSA the bidder needs. Never rank bids on headline cash.
 
-### Worked Example: An IT-Services Major Divesting a Regulation-Hit Regional Unit
+### Worked Example: Selling a Water-Treatment Unit [ILLUSTRATIVE]
 
-**Setup.** A global IT-services firm headquartered in India wants to sell an overseas regional unit: offices in three countries, ~20,000 employees, and delivery infrastructure that transfers easily. New local rules make outsourcing contracts hard to win and restrict foreign staff in onshore leadership roles, so new bookings have dried up. The unit is still profitable, generates cash, and carries little debt. Several bidders are offering for different majority stakes. The unit shares IT, finance and HR with the parent and relies on a small group of key account managers and technical leads.
+A chemicals group has two offers for its water-treatment unit. Separation will cost $14M. Overheads worth $24M in value will stay with the group whichever offer it accepts.
 
-**Structure.** (1) Why sell, and is the problem the market or the owner? (2) The perimeter and standalone financials. (3) Sale options and bid comparison. (4) Separation and execution: critical systems, TSA, people transfer, and stakeholder communication.
+- **Offer A:** $210M for all of it. 95% likely to complete.
+- **Offer B:** $130M for 60%. The group keeps 40%. 80% likely to complete.
 
-**Quantified spine [ILLUSTRATIVE]:**
-
-```
-Standalone base
-  Revenue ≈ 20,000 staff × $35K           = $700M
-  Reported EBITDA (15%)                   = $105M
-  Shared services: allocated $20M; standalone replacement +25% = $25M  → −$5M
-  Standalone EBITDA                       = $100M
-  Equity value today at 8× (net debt ≈ 0) = $800M
-  Value if a local owner removes the constraint (bookings restart) = $1,000M
-
-Value to seller ($M)                       Bid A: 100% to a     Bid B: 51% to a local-led
-                                           global strategic     buyer; seller keeps 49%
-  Cash for stake sold                            800                520  (implies ≈$1,020M for 100%)
-  Retained stake: 49% × $1,000M × (1 − 20% minority discount)     0     392
-  TSA / services margin  (A: $3.3M × 1.5 yrs; B: $2.7M × 3 yrs)   +5     +8
-  One-off separation cost borne by seller       −25                −20
-  Stranded parent overhead ($8M/yr × 1.5 yrs; halved under B)     −12     −6
-  Value to seller                                768                894
-
-Certainty weighting (fallback if the deal fails: hold value ≈ $700M)
-  A: 95% × 768 + 5% × 700  = 764.6
-  B: 80% × 894 + 20% × 700 = 855.2
-
-Break-even for B: 520 + 0.392 × X + 8 − 20 − 6 = 768  →  X ≈ $679M
-  B still wins even if the unit is worth ~15% LESS than today's $800M under the new owner.
+```calc
+Offer A, net value: 210 − 14 − 24 = 172
+Offer B, value of the 40% kept, at a 15% minority discount: 210 × 40% × 85% = 71.4
+Offer B, net value: 130 + 71.4 − 14 − 24 = 163.4
+Offer A, allowing for certainty: 172 × 95% = 163.4
+Offer B, allowing for certainty: 163.4 × 80% = 130.72
 ```
 
-**Error fixed:** "Bid A pays $800M and Bid B only $520M, so take Bid A" -> compare **value to the seller**: $768M for A vs $894M for B, or $765M vs $855M after weighting for certainty. (The headline ignores the retained stake, the TSA income, separation cost and stranded costs.)
+**Answer.** Prefer A. B is worth considering only if the group expects the unit's value to rise by more than the discount and wants to stay involved. Use B to push A's price.
 
-**Execution checklist.** Treat finance and billing systems as Day-1 critical, not "non-critical internal accounting", because the unit must invoice and close its books from Day 1. Map the transfer of ~20,000 employees under local labour law early, since automatic-transfer and consultation rules set the timeline. Sign retention agreements with the key account managers **before** announcement, and line up client consents and contract novations for the top accounts. Communicate the sale to clients, employees and regulators in the same week.
-
-**Aha.** Here the regulation binds the *owner*, not the business, so the buyer the rule does not bind values the unit most. A majority sale that keeps 49% lets the seller share in that higher value. The structure is worth more than the last dollar of headline price.
-
-**Trap.** Pricing a full exit off today's depressed earnings. Ignoring the entanglement (shared IT, HR and finance, plus key account managers) that drives TSA scope, separation cost and buyer risk. Assuming a 49% stake escapes the rule without checking what the rule actually keys on.
+**Common slip.** Comparing headline prices. Compare what the seller ends up with: cash, retained stake, costs of separating, costs left behind and the chance of closing.
 
 ### Typical Sell-Side DD Work Plan (6–10 weeks, before the process launches)
 

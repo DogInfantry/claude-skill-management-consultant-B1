@@ -118,7 +118,17 @@ The cost baseline for GenAI applications in production (April 2026):
 
 For a typical enterprise application (100 transactions per day, medium complexity), annual cost of ownership: $50K (model API) + $100K (infrastructure) + $150K (engineering time) = $300K. This needs to generate $600K+ in value annually to clear a 2x ROI threshold. If your application generates $400K in value, the investment doesn't make sense regardless of how compelling the pilot looked.
 
-**Template: customer-service chatbot net savings.** Monthly net saving = queries × handled share × [containment × (human cost − bot cost) − (1 − containment) × bot cost] − fixed platform cost. "Handled" means the bot touched the query; "contained" means the customer did not reach a human within 7 days. With 1M queries a month, 40% handled, 75% containment, ₹50 per human-served query, ₹5 per bot interaction and ₹30 lakh a month of fixed cost [ILLUSTRATIVE], the gross pitch of ₹2 crore a month becomes a net ₹1.0 crore, and break-even needs only about 9% of queries handled. Model the adoption ramp (10% → 25% → 40% handled over the first year): year-1 net is about ₹7.6 crore before the build cost, and it becomes cash only when agent seats are actually released. Guardrail metrics: repeat-contact rate within 7 days, audited wrong-answer rate on regulated intents, complaints per 10,000 chats, bot vs human CSAT, and zero authentication failures. North-star: cost per *resolved* query at equal or better CSAT. Worked drill: `references/case-bank-unconventional.md` (U6).
+**Template: net savings from an AI service channel.** Net saving = requests handled × share truly solved × (human cost − AI cost) − AI cost of requests passed on − fixed platform cost. "Handled" means the AI touched it. "Solved" means no person was needed.
+
+```calc
+Requests handled a month: 60,000 × 50% = 30,000
+Saved on those solved, at $6 human and $0.60 AI: 30,000 × 70% × (6 − 0.6) = 113,400
+AI cost of those passed on: 30,000 × 30% × 0.6 = 5,400
+Net a month after a $25,000 platform fee: 113,400 − 5,400 − 25,000 = 83,000
+Headline claim: 30,000 × 6 = 180,000
+```
+
+The real saving is under half the headline, and it becomes cash only when staffing or contracts change. Watch repeat contacts within a week, wrong answers and complaints. Practice: U5 in `references/case-bank-unconventional.md` and case 7 in `references/product-rca-casebank.md`.
 
 ## Implementation Roadmap and Organizational Structure
 

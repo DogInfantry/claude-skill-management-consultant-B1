@@ -369,71 +369,23 @@ Once "Partner" or "Buy" wins, the next question is how tightly to bind. Structur
 - **IP on exit**: who owns jointly developed IP, plus a licence-back so neither side loses the right to serve existing customers.
 - **Non-compete and non-solicit** within the JV scope, with a sunset date.
 
-### Worked Example: CRM SaaS Firm Seeking to Double Regional Growth Through a Procurement SaaS Partner
+### Worked Example: Payroll Software and an Accountants' Network [ILLUSTRATIVE]
 
-**Setup.** A CRM SaaS provider operating in 50+ countries is strong in North America. In Europe and Asia it grows 8% a year and wants 16%. A procurement SaaS firm with established customers and relationships in both regions is the proposed partner: $200M revenue, a stable 5% EBITDA margin for three years, limited growth capacity. Management cites "up to $30M of synergy in cross-sales and cost savings" and is leaning towards a 50-50 JV. Europe is heavily regulated (data protection); Asia is dominated by local players.
+A payroll software company wants $12M of new yearly revenue within three years. A network of 3,000 accounting practices, each with about 40 small-business clients, offers to recommend it. Should they form a joint venture?
 
-**Step 1: size the growth gap. It is a rate, not a one-off [ILLUSTRATIVE: regional revenue R = $500M].**
-
-```
-Organic growth at 8%                   = $40M new revenue in year 1
-Target growth at 16%                   = $80M new revenue in year 1
-Gap to be filled by the alliance       = R × 8% = $40M in year 1
-
-Alliance-sourced revenue needed per year = R × (1.16^t − 1.08^t)
-  Year 1  $40M     Year 2  $90M     Year 3  $151M
+```calc
+Clients within reach: 3,000 × 40 = 120,000
+Year 1 revenue if 2.5% sign up at $480: 120,000 × 2.5% × 480 = 1,440,000
+Year 3 revenue if 9% have signed up: 120,000 × 9% × 480 = 5,184,000
+Sign-up rate needed for $12M: 12,000,000 ÷ (120,000 × 480) = 20.8%
+Year 3 contribution after a 20% referral fee: 5,184,000 × (62% − 20%) = 2,177,280
 ```
 
-A run-rate synergy lifts the revenue level once. Doubling the growth rate needs a stream of alliance revenue that keeps rising. By year 3 the alliance has to deliver ~$151M a year, about three-quarters of the partner's entire $200M revenue. The $30M figure closes only year 1's gap, and only if R ≤ $375M ($30M ÷ 8%) and every dollar of it is revenue.
+**Answer.** Sign a referral agreement, not a joint venture. The value lies in access to clients, and a contract gives that access with little capital and an easy exit. It should deliver less than half the target, so the company still needs its own sales plan. Review after year 1 and consider a stake only if practices recommend it actively.
 
-**Step 2: test it against the partner's customer base [ILLUSTRATIVE].**
+**Insight.** Convert a partnership promise into the number of customers it requires. Most ambitious promises fail there.
 
-```
-Partner base: 2,000 enterprise customers × $100K average contract = $200M
-Client CRM average contract: $150K a year
-
-Cross-sell claimed: $24M revenue (+ $6M cost savings = the "$30M")
-  $24M ÷ $150K       = 160 new CRM customers  = 8% attach to the partner base
-Year-3 need: $151M ÷ $150K ≈ 1,004 customers  ≈ 50% attach to the partner base
-```
-
-An 8% attach rate is plausible for a well-run co-sell. A 50% attach rate is not. The alliance is one growth lever. It cannot deliver the 16% target alone, so the plan also needs direct regional investment (local data residency for Europe, localisation and local partners for Asia).
-
-**Step 3: convert "synergy" into profit [ILLUSTRATIVE].**
-
-```
-Cross-sell $24M × 55% flow-through                      = $13.2M
-  (80% subscription gross margin − 20% revenue share to partner − 5% onboarding)
-Cost savings $6M: needs shared operations → only under acquisition (partly under a JV)
-Profit synergy: commercial alliance $13.2M; acquisition $19.2M
-```
-
-**Step 4: price each structure [ILLUSTRATIVE].**
-
-```
-Partner EBITDA = $200M × 5% = $10M.  Standalone EV ≈ 2× revenue = $400M (40× EBITDA)
-
-Commercial alliance: ~$2M enablement; partner earns 20% × $24M = $4.8M a year
-  = +48% on its $10M EBITDA → strong incentive to push the client's product
-50-50 JV: $25M cheque each → 2.5 years of the partner's entire EBITDA;
-  deadlock risk on every roadmap decision
-20% minority stake: 20% × $400M = $80M for a board seat and a ROFR
-Acquisition at a 30% premium: price $520M (52× EBITDA); premium $120M
-  Synergy value at 100% capture from day one: $19.2M × (1 − 25%) ÷ 12% = $120M
-  → zero margin of safety; at a typical 50–60% capture the deal destroys value
-```
-
-**Recommendation.** Start with an exclusive co-sell and reseller alliance: a 20% revenue share, joint account plans for the partner's top accounts, attach-rate KPIs and a 12-month pilot in one region. Attach a ROFR and a call option on a minority stake, exercisable if the attach rate passes an agreed threshold or if a rival bids for the partner. Form a JV only if the two firms decide to build a genuinely new integrated CRM-procurement product. If they do, use 51-49 with reserved matters and a shotgun clause, not 50-50.
-
-**Error fixed:** "Up to $30M of synergy in cross-sales and cost savings" -> $24M × 55% + $6M = **$19.2M** of profit, and the $6M exists only if operations are integrated. (Cross-sell revenue is top line; cost savings are already profit. The two cannot be added at face value.)
-
-**Error fixed:** "The synergy is large, so a 50-50 JV is the best structure" -> the value here is **access to the partner's customers**, which a commercial alliance captures at a fraction of the capital and with full reversibility. (Synergy size says nothing about the control needed. A 50-50 JV adds deadlock risk and IP disputes for no extra access.)
-
-**Error fixed:** "A 5% EBITDA margin shows prudent earnings management and under-investment; $200M of revenue is a stable base to fund growth" -> at ~3% growth [ILLUSTRATIVE] the partner scores 3 + 5 = **8** on the Rule of 40 (benchmark 40), which signals sub-scale economics or a heavy services mix. Under-investment would show up as *high* margin with low growth, not low margin. And funding capacity is the $10M of EBITDA, not the $200M of revenue.
-
-**Aha.** The partner is worth its **distribution access** in the target regions, not its earnings. Once you see that, the cheapest structure that secures access (a co-sell alliance with an option to go further) beats the JV, and the growth-gap arithmetic shows the alliance is necessary but far from sufficient.
-
-**Trap.** Jumping to a structure because the synergy "looks big", without (1) sizing the growth gap as a rising stream, (2) converting revenue synergy to profit, and (3) comparing all four structures on control, capital, speed and reversibility. Also watch for sell-side carve-out concerns (shared IT, finance and HR with a parent) creeping into an alliance case. No business is changing hands, so the relevant risks are partner commitment, channel conflict, data-protection compliance and IP ownership.
+**Trap.** Choosing the structure by how big the opportunity sounds. Choose by how much control is needed to capture it.
 
 ### Platform Business Models
 
