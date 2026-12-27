@@ -1,12 +1,12 @@
 # Worked Case Studies — MBB Management Consultant Skill
 
-> Five fully worked cases — spanning classic MBB-style structuring, a real strategic engagement, and private-equity deal mechanics, exactly how a senior consultant or deal professional would approach them. Each case includes the problem prompt, structuring approach, analysis path, and final recommendation. Use these to learn, practice, or as templates for your own problem-solving.
+> Five fully worked cases — spanning classic MBB-style structuring, an independent analysis of a listed company, and private-equity deal mechanics, exactly how a senior consultant or deal professional would approach them. Each case includes the problem prompt, structuring approach, analysis path, and final recommendation. Use these to learn, practice, or as templates for your own problem-solving.
 
 ---
 
 ## How to Use These Cases
 
-**For case interview practice**: Read the prompt, pause, structure your own approach on paper, then compare to the worked solution. Use the scoring rubric in `INSTALL.md`.
+**For case interview practice**: Read the prompt, pause, structure your own approach on paper, then compare to the worked solution. Use the scoring rubric in [`case-facilitation-and-scoring.md`](./skill/references/case-facilitation-and-scoring.md).
 
 **For learning consulting thinking**: Read each case in full to internalize the reasoning pattern — hypothesis first, structured analysis, synthesis-led recommendation.
 
@@ -365,8 +365,8 @@ This represents a ~15x growth from today — one of the most compelling growth r
 
 ## Case 4: The Compounder's Dilemma (independent analysis of a listed company)
 
-> **Client:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP, ~₹1.05 L Cr mcap)
-> **Engagement:** APEX-2026-01 | April 2026 | 6 weeks
+> **Subject:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP, ~₹1.05 L Cr mcap)
+> **Reference:** APEX-2026-01 | April 2026 | Independent analysis from public information
 > **Methodology:** MBB hypothesis-driven (SCQA → Issue Tree → Recommendation)
 > **Summary page and model:** [case-studies/apollo-hospitals-FY27/](case-studies/apollo-hospitals-FY27/)
 
