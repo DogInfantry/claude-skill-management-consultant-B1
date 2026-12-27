@@ -1,5 +1,16 @@
 # Sales Force Effectiveness & Commercial Excellence
 
+## Contents
+- [The Commercial Excellence Imperative](#the-commercial-excellence-imperative)
+- [Sales Force Architecture and Coverage Model Design](#sales-force-architecture-and-coverage-model-design)
+- [Sales Force Sizing: The Workload Method](#sales-force-sizing-the-workload-method)
+- [Quota Setting: Science and Organizational Reality](#quota-setting-science-and-organizational-reality)
+- [Sales Compensation Design](#sales-compensation-design)
+- [Pipeline Management and Forecast Accuracy](#pipeline-management-and-forecast-accuracy)
+- [Win/Loss Analysis: The Underutilized Intelligence Asset](#winloss-analysis-the-underutilized-intelligence-asset)
+- [Common Consulting Engagements in Commercial Excellence](#common-consulting-engagements-in-commercial-excellence)
+- [The Commercial Excellence Mindset](#the-commercial-excellence-mindset)
+
 ## The Commercial Excellence Imperative
 
 Revenue growth is the primary objective of every commercial organization, yet most companies systematically underperform their revenue potential not because of product gaps or market conditions, but because of structural deficiencies in how they have organized, incented, and equipped their sales forces. Research from Gartner consistently finds that approximately 60% of salespeople perform below their potential — not because they lack talent, but because the system around them (territory design, quota allocation, compensation structure, pipeline management discipline) constrains their performance.

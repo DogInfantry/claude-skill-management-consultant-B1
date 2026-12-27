@@ -4,6 +4,13 @@ The average senior executive receives 150+ emails a day. Your email will be skim
 
 ---
 
+## Contents
+- [The Consulting Email: Core Principles](#the-consulting-email-core-principles)
+- [The Formats That Work](#the-formats-that-work)
+- [Writing for Senior Audiences](#writing-for-senior-audiences)
+- [Common Email Failures](#common-email-failures)
+- [Meeting Follow-Up Notes](#meeting-follow-up-notes)
+
 ## The Consulting Email: Core Principles
 
 **Subject line = the message, not the topic**

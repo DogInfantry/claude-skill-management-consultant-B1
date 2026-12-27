@@ -1,5 +1,21 @@
 # Financial Services Consulting Reference
 
+## Contents
+- [1. Banking Sector Economics](#1-banking-sector-economics)
+- [2. Insurance Sector Economics](#2-insurance-sector-economics)
+- [3. Asset Management Sector](#3-asset-management-sector)
+- [4. Fintech & Payments Economics](#4-fintech--payments-economics)
+- [5. Regulatory Framework & Compliance](#5-regulatory-framework--compliance)
+- [6. Competitive Dynamics](#6-competitive-dynamics)
+- [7. Common Consulting Engagements](#7-common-consulting-engagements)
+- [8. Benchmarking Standards by Sector](#8-benchmarking-standards-by-sector)
+- [Key Takeaways for Consulting Practice](#key-takeaways-for-consulting-practice)
+- [Investment Banking: Deal Economics and Advisory](#investment-banking-deal-economics-and-advisory)
+- [Private Credit and Direct Lending](#private-credit-and-direct-lending)
+- [UHNW, Family Office, and Private Wealth](#uhnw-family-office-and-private-wealth)
+- [RegTech: The Compliance Technology Opportunity](#regtech-the-compliance-technology-opportunity)
+- [India: Regulatory and Market Structure](#india-regulatory-and-market-structure)
+
 ## 1. Banking Sector Economics
 
 ### Core Performance Metrics

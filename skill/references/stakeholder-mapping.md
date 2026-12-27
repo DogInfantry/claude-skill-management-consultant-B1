@@ -1,5 +1,15 @@
 # Stakeholder Mapping: The Analytical Foundation for Change
 
+## Contents
+- [Why This Matters](#why-this-matters)
+- [The Power/Interest Grid](#the-powerinterest-grid)
+- [Position Mapping: Where Everyone Actually Stands](#position-mapping-where-everyone-actually-stands)
+- [Influence Mapping: The Informal Power Structure](#influence-mapping-the-informal-power-structure)
+- [Understanding Stakeholder Interests](#understanding-stakeholder-interests)
+- [Building the Coalition: Sequenced Engagement](#building-the-coalition-sequenced-engagement)
+- [Stakeholder Communication Planning](#stakeholder-communication-planning)
+- [When Your Map Is Wrong](#when-your-map-is-wrong)
+
 ## Why This Matters
 
 You've seen it before: a technically perfect recommendation that dies in implementation because someone had the power to block it and didn't care enough to support it. Or worse — someone you thought was neutral torpedoed the deal at the final board meeting.

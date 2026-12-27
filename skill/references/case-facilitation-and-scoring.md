@@ -6,6 +6,15 @@ Use it when: acting as an interviewer/coach, scoring a candidate (or yourself), 
 
 ---
 
+## Contents
+- [Formats: know which case you're running](#formats-know-which-case-youre-running)
+- [How to run a case, end to end](#how-to-run-a-case-end-to-end)
+- [The scoring rubric (five dimensions, 1–4 each)](#the-scoring-rubric-five-dimensions-14-each)
+- [Common mistakes catalogue (what to watch for and coach)](#common-mistakes-catalogue-what-to-watch-for-and-coach)
+- [The deliberate-practice loop](#the-deliberate-practice-loop)
+- [Case log template (track every rep)](#case-log-template-track-every-rep)
+- [Case debrief card](#case-debrief-card)
+
 ## Formats: know which case you're running
 
 | Format | Who drives | You (interviewer) do | Best for testing |

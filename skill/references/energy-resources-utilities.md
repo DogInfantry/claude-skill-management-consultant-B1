@@ -4,6 +4,14 @@ The energy, resources, and utilities sector spans the value chain from resource 
 
 ---
 
+## Contents
+- [Industry Economics](#industry-economics)
+- [Key Metrics & Financial Analysis](#key-metrics--financial-analysis)
+- [Regulatory & Market Structure](#regulatory--market-structure)
+- [Energy Transition & Renewables Economics](#energy-transition--renewables-economics)
+- [Common Consulting Engagements](#common-consulting-engagements)
+- [Benchmarking & Performance Standards](#benchmarking--performance-standards)
+
 ## Industry Economics
 
 **The economics of energy are fundamentally different from other sectors.** Most participants operate in long-value-chain businesses with high capital intensity, long project payback periods, and exposure to commodity price cycles.

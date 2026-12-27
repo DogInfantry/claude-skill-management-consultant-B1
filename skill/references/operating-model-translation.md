@@ -6,6 +6,14 @@ The operating reality: "operating model" is one of the most overused and under-d
 
 ---
 
+## Contents
+- [The Six-Component Operating Model](#the-six-component-operating-model)
+- [The Operating Model Diagnostic](#the-operating-model-diagnostic)
+- [The Operating Model Design Sequence](#the-operating-model-design-sequence)
+- [The Operating Model Translation: Making It Actionable](#the-operating-model-translation-making-it-actionable)
+- [The Operating Model Communication: Three Audiences](#the-operating-model-communication-three-audiences)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Six-Component Operating Model
 
 Every organization's operating model has six components. All six must be designed and aligned for the operating model to function as intended. Misalignment in any one component degrades performance in all.

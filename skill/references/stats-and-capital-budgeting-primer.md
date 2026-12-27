@@ -8,6 +8,10 @@ Every formula has a worked mini-example with the math shown. For broader modelli
 
 ---
 
+## Contents
+- [Part A — Business statistics](#part-a--business-statistics)
+- [Part B — Capital budgeting](#part-b--capital-budgeting)
+
 ## Part A — Business statistics
 
 ### A1. Descriptive vs. inferential

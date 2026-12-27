@@ -1,4 +1,7 @@
 # Organizational Design & Strategic Workforce Planning
+## Contents
+- [Partner-Level Consulting Reference](#partner-level-consulting-reference)
+
 ## Partner-Level Consulting Reference
 
 ### 1. Organizational Design Frameworks

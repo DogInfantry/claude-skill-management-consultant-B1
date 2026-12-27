@@ -4,6 +4,16 @@ This file covers the foundational vocabulary and quantitative toolkit for M&A wo
 
 ---
 
+## Contents
+- [Types of Deals](#types-of-deals)
+- [The Six-Stage M&A Process](#the-six-stage-ma-process)
+- [Strategic Communication Through the Integration Lifecycle](#strategic-communication-through-the-integration-lifecycle)
+- [Types of M&A Strategies](#types-of-ma-strategies)
+- [Synergies Framework: Matching Synergy Focus to Deal Type](#synergies-framework-matching-synergy-focus-to-deal-type)
+- [Quantitative Toolkit: The Three Core Deal Models](#quantitative-toolkit-the-three-core-deal-models)
+- [Deal Feasibility Gates: Can This Deal Actually Happen?](#deal-feasibility-gates-can-this-deal-actually-happen)
+- [Cross-Border M&A in India: CCI Merger Control and FEMA](#cross-border-ma-in-india-cci-merger-control-and-fema)
+
 ## Types of Deals
 
 M&A is not one transaction type — the legal and economic structure chosen shapes what liabilities transfer, how fast the deal can close, and what alternative it's actually competing against.

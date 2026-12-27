@@ -5,16 +5,15 @@
 
 ---
 
-## Table of Contents
-
-1. [Why Micro-Skills Matter](#why-micro-skills-matter)
-2. [Structured Communication Micro-Skills](#structured-communication)
-3. [Email and Written Communication](#email-communication)
-4. [Meeting and Interaction Micro-Skills](#meeting-skills)
-5. [Time and Cognitive Management](#time-management)
-6. [Visual and Analytical Micro-Skills](#visual-skills)
-7. [Interpersonal Micro-Skills](#interpersonal-skills)
-8. [Building Sustainable Habits](#building-habits)
+## Contents
+- [Why Micro-Skills Matter](#why-micro-skills-matter)
+- [Structured Communication Micro-Skills](#structured-communication-micro-skills)
+- [Email and Written Communication Micro-Skills](#email-and-written-communication-micro-skills)
+- [Meeting and Interaction Micro-Skills](#meeting-and-interaction-micro-skills)
+- [Time and Cognitive Management](#time-and-cognitive-management)
+- [Visual and Analytical Micro-Skills](#visual-and-analytical-micro-skills)
+- [Interpersonal Micro-Skills](#interpersonal-micro-skills)
+- [Building Sustainable Habits](#building-sustainable-habits)
 
 ---
 

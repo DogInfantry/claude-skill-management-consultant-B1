@@ -6,6 +6,11 @@ The operating reality: enterprise technology vendor selection is one of the most
 
 ---
 
+## Contents
+- [The Selection Process Architecture](#the-selection-process-architecture)
+- [The Build vs. Buy Decision](#the-build-vs-buy-decision)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Selection Process Architecture
 
 A well-structured vendor selection process has five phases. Each phase has a defined objective, deliverable, and decision gate.

@@ -4,6 +4,15 @@ The consulting recommendation is usually the easy part. Getting an organization 
 
 ---
 
+## Contents
+- [Why Change Programs Fail](#why-change-programs-fail)
+- [The Two Models You Need: ADKAR and Kotter](#the-two-models-you-need-adkar-and-kotter)
+- [ADKAR: Diagnosing Individual Resistance](#adkar-diagnosing-individual-resistance)
+- [Kotter's 8 Steps: The Organizational Sequence](#kotters-8-steps-the-organizational-sequence)
+- [The Resistance Typology](#the-resistance-typology)
+- [Change Communication Principles](#change-communication-principles)
+- [Measuring Change Readiness](#measuring-change-readiness)
+
 ## Why Change Programs Fail
 
 Before frameworks, understand the failure modes. Most transformation failures trace to one of five root causes:

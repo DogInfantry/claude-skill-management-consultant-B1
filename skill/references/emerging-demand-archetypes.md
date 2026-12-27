@@ -1,5 +1,14 @@
 # Emerging Demand Archetypes — Pattern-First Project Mapping
 
+## Contents
+- [What This File Does](#what-this-file-does)
+- [Archetype 1: GenAI Operating-Model & Governance Builds](#archetype-1-genai-operating-model--governance-builds)
+- [Archetype 2: Sustainable Ops, Green Megaprojects & Supply Chains](#archetype-2-sustainable-ops-green-megaprojects--supply-chains)
+- [Archetype 3: AI-Augmented Project & Portfolio Management](#archetype-3-ai-augmented-project--portfolio-management)
+- [Archetype 4: Resilience & Risk Programs](#archetype-4-resilience--risk-programs)
+- [Archetype 5: Sector-Specific GenAI Transformations](#archetype-5-sector-specific-genai-transformations)
+- [How to Use These Archetypes in Practice](#how-to-use-these-archetypes-in-practice)
+
 ## What This File Does
 
 Most consulting briefs are underspecified at arrival. A client says "we need to think about AI" or "help us on supply chain" — and the undiscerning consultant treats it as a blank slate. The elite move is to pattern-match immediately: which of the five dominant demand archetypes does this map to? Each archetype has a known project shape, a standard cast of workstreams, common risks, and proven levers. Using this file, you should be able to walk into any brief and generate a credible Day 1 hypothesis about what the engagement will actually look like — before you've done a single interview.

@@ -4,6 +4,16 @@ Each playbook reflects how an experienced consultant actually approaches these p
 
 ---
 
+## Contents
+- [1. Cost Transformation](#1-cost-transformation)
+- [2. Growth Strategy](#2-growth-strategy)
+- [3. Market Entry](#3-market-entry)
+- [4. Organizational Design](#4-organizational-design)
+- [5. M&A and Due Diligence](#5-ma-and-due-diligence)
+- [6. Pricing](#6-pricing)
+- [7. Digital Transformation](#7-digital-transformation)
+- [8. Turnaround](#8-turnaround)
+
 ## 1. Cost Transformation
 
 **The real question:** Where is the money going and what's actually cuttable without breaking the business?

@@ -4,6 +4,24 @@ A consultant's cheat sheet for getting useful context in any industry. The patte
 
 ---
 
+## Contents
+- [1. FINANCIAL SERVICES](#1-financial-services)
+- [2. HEALTHCARE](#2-healthcare)
+- [3. TECHNOLOGY / SaaS (B2B Focus)](#3-technology--saas-b2b-focus)
+- [4. CONSUMER GOODS & RETAIL](#4-consumer-goods--retail)
+- [5. INDUSTRIAL / MANUFACTURING](#5-industrial--manufacturing)
+- [6. PRIVATE EQUITY PORTFOLIO COMPANIES](#6-private-equity-portfolio-companies)
+- [7. GOVERNMENT & PUBLIC SECTOR](#7-government--public-sector)
+- [THE FIRST WEEK IN A NEW INDUSTRY: Rapid Orientation Sequence](#the-first-week-in-a-new-industry-rapid-orientation-sequence)
+- [8. ENERGY & UTILITIES (Oil & Gas, Power, Renewables)](#8-energy--utilities-oil--gas-power-renewables)
+- [9. MEDIA, ENTERTAINMENT & SPORTS](#9-media-entertainment--sports)
+- [10. EDUCATION (Higher Ed, K-12, EdTech)](#10-education-higher-ed-k-12-edtech)
+- [11. REAL ESTATE & CONSTRUCTION](#11-real-estate--construction)
+- [12. LOGISTICS, SUPPLY CHAIN & TRANSPORTATION](#12-logistics-supply-chain--transportation)
+- [13. PROFESSIONAL SERVICES (Law, Accounting, Consulting, Architecture/Engineering)](#13-professional-services-law-accounting-consulting-architectureengineering)
+- [14. TELECOMMUNICATIONS](#14-telecommunications)
+- [THE FIRST WEEK IN A NEW INDUSTRY: Rapid Orientation Sequence (Updated)](#the-first-week-in-a-new-industry-rapid-orientation-sequence-updated)
+
 ## 1. FINANCIAL SERVICES
 
 ### Economics

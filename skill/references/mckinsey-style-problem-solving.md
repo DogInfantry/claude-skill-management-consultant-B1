@@ -6,6 +6,12 @@ This file works in close partnership with `references/frameworks.md` (which fram
 
 ---
 
+## Contents
+- [The Core Operating Principle: Hypothesis-First, Not Boil-the-Ocean](#the-core-operating-principle-hypothesis-first-not-boil-the-ocean)
+- [The Seven Steps — With Checklists and Artifacts](#the-seven-steps--with-checklists-and-artifacts)
+- [The Team Room and Emerging Storyline Discipline](#the-team-room-and-emerging-storyline-discipline)
+- [The McKinsey Problem-Solving Mindset — Key Principles](#the-mckinsey-problem-solving-mindset--key-principles)
+
 ## The Core Operating Principle: Hypothesis-First, Not Boil-the-Ocean
 
 The difference between a structured problem solver and a good analyst is one word: hypothesis.

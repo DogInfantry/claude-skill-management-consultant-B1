@@ -6,6 +6,18 @@ This file pairs with `references/org-design-workforce.md` (structure), `referenc
 
 ---
 
+## Contents
+- [Why RACI Fails for Decision-Making](#why-raci-fails-for-decision-making)
+- [The Three Frameworks: When to Use Each](#the-three-frameworks-when-to-use-each)
+- [Selecting the Right Framework](#selecting-the-right-framework)
+- [Building a Decision Inventory](#building-a-decision-inventory)
+- [Designing the Decision Rights Matrix](#designing-the-decision-rights-matrix)
+- [Diagnostic: Reading Broken Decision Patterns](#diagnostic-reading-broken-decision-patterns)
+- [Implementation: Making the Design Stick](#implementation-making-the-design-stick)
+- [Decision Rights in Post-Merger Integration](#decision-rights-in-post-merger-integration)
+- [Common Failure Modes](#common-failure-modes)
+- [Quick-Reference Design Checklist](#quick-reference-design-checklist)
+
 ## Why RACI Fails for Decision-Making
 
 RACI (Responsible, Accountable, Consulted, Informed) is a task assignment tool. It was designed for project management, not for recurring organizational decisions. When applied to decisions, it generates two systemic failure modes:

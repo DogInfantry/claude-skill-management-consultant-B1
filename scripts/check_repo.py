@@ -1,5 +1,9 @@
 """Repo checks. Standard library only. Run: python scripts/check_repo.py
 
+Structure: links and anchors resolve, every reference file is routed exactly once in
+SKILL.md, long files have a contents list, the case index matches the case files,
+and file counts in the root documents are current.
+
 Math: every line in a ```calc block is recomputed.
   label: 1,200 × 45% × $30 = $16,200 per week   # note
   "="  the stated result must be the correct rounding of the calculation
@@ -75,7 +79,74 @@ def check_math(path, text=None):
     return errors, count
 
 
+def slug(heading):
+    text = re.sub(r"[`*]", "", heading).strip().lower()
+    return re.sub(r"\s", "-", re.sub(r"[^\w\s-]", "", text))
+
+
+def prose(text):
+    """Text without fenced blocks, so code samples are not read as headings or links."""
+    return re.sub(r"^```.*?^```", "", text, flags=re.M | re.S)
+
+
+def anchors(text):
+    seen, out = {}, set()
+    for h in re.findall(r"^#{1,6} (.+)$", prose(text), re.M):
+        s = slug(h)
+        out.add(f"{s}-{seen[s]}" if s in seen else s)
+        seen[s] = seen.get(s, 0) + 1
+    return out
+
+
+def check_structure():
+    errors = []
+    refs = {p.name: p for p in (SKILL / "references").glob("*.md")}
+    studies = {p.name for p in (SKILL / "case-studies").glob("*.md")}
+    skill = (SKILL / "SKILL.md").read_text(encoding="utf8")
+    routed = re.findall(r"^\| `references/([\w-]+\.md)`", skill, re.M)
+    errors += [f"SKILL.md: {n} listed {routed.count(n)} times, expected once" for n in refs if routed.count(n) != 1]
+    if skill.count("\n") > 500:
+        errors.append("SKILL.md: over 500 lines")
+
+    for path in [*SKILL.rglob("*.md"), *ROOT.glob("*.md")]:
+        raw = path.read_text(encoding="utf8")
+        text = prose(raw)
+        for name in set(re.findall(r"`(?:references/|case-studies/)?([a-z0-9][\w-]*\.md)`", text)):
+            if SKILL in path.parents and name not in refs and name not in studies:
+                errors.append(f"{path.name}: `{name}` does not exist")
+        for target in set(re.findall(r"\]\(([^)\s]+)\)", text)):
+            if re.match(r"[a-z]+:", target):
+                continue
+            file, _, anchor = target.partition("#")
+            other = (path.parent / file) if file else path
+            if not other.exists():
+                errors.append(f"{path.name}: link to {target} is broken")
+            elif anchor and other.suffix == ".md" and anchor not in anchors(other.read_text(encoding="utf8")):
+                errors.append(f"{path.name}: no heading for {target}")
+        if path.name in refs and raw.count("\n") > 100 and not re.search(r"^## (Table of )?Contents", raw, re.M | re.I):
+            errors.append(f"{path.name}: over 100 lines without a contents list")
+
+    # code in the index -> file, and the headings that start a case there
+    banks = {"M": ("case-bank-interview-classics", r"^## \d+\. "), "Q": ("practice-cases-quantified", r"^## Case \d+"),
+             "W": ("case-bank-worked", r"^### [A-E]\d+\. "), "U": ("case-bank-unconventional", r"^## U\d+\. "),
+             "N": ("india-guesstimates-and-cases", r"^### \d+\. "), "R": ("product-rca-casebank", r"^## \d+\. "),
+             "S": ("product-sense-casebank", r"^## \d+\. ")}
+    index = refs["case-practice-index.md"].read_text(encoding="utf8")
+    for code, (name, pattern) in banks.items():
+        cases = len(re.findall(pattern, refs[name + ".md"].read_text(encoding="utf8"), re.M))
+        listed = len(set(re.findall(rf"^\|[^|]+\| {code} (\w+) \|", index, re.M)))
+        if cases != listed:
+            errors.append(f"case-practice-index.md: {listed} rows for {name}.md, which has {cases} cases")
+
+    for name in ("README.md", "INSTALL.md", "Modelfile"):
+        for n in re.findall(r"\b(\d+)[ -](?:deep-knowledge )?reference (?:files|modules)", (ROOT / name).read_text(encoding="utf8"), re.I):
+            if int(n) != len(refs):
+                errors.append(f"{name}: says {n} reference files, there are {len(refs)}")
+    return errors
+
+
 def self_test():
+    assert slug("Part A: Demand builds") == "part-a-demand-builds"
     assert abs(evaluate("1,200 × 45% × $30")[0] - 16200) < 1e-6
     assert abs(evaluate("(5L + 2cr) ÷ 10")[0] - 2050000) < 1e-6
     assert abs(evaluate("(70 ÷ 48)^(1 ÷ 4) − 1")[0] - 0.09891) < 1e-4
@@ -87,7 +158,7 @@ def self_test():
 
 def main():
     self_test()
-    errors, total = [], 0
+    errors, total = check_structure(), 0
     for path in sorted(SKILL.rglob("*.md")):
         found, count = check_math(path)
         errors += found

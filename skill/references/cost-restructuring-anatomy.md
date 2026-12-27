@@ -6,6 +6,15 @@ The operating reality: cost reduction programs routinely underdeliver. The studi
 
 ---
 
+## Contents
+- [The Cost Anatomy: Seven Cost Categories](#the-cost-anatomy-seven-cost-categories)
+- [The Cost Diagnostic: From P&L to Cost Driver](#the-cost-diagnostic-from-pl-to-cost-driver)
+- [Savings Identification: The Bottom-Up Build](#savings-identification-the-bottom-up-build)
+- [The Sequencing Logic: Phasing for Maximum Credibility and Minimum Disruption](#the-sequencing-logic-phasing-for-maximum-credibility-and-minimum-disruption)
+- [The One-Time Cost Estimate](#the-one-time-cost-estimate)
+- [Tracking and Governance: Closing the Realization Gap](#tracking-and-governance-closing-the-realization-gap)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Cost Anatomy: Seven Cost Categories
 
 Before identifying savings opportunities, understand the cost structure completely. Most cost analyses stop at the functional or departmental level; the value-creating diagnostic goes deeper to the cost driver level.

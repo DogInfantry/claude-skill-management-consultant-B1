@@ -6,6 +6,13 @@ The operating reality: the quality of a recommendation is necessary but not suff
 
 ---
 
+## Contents
+- [The Two Maps: Formal and Actual Power](#the-two-maps-formal-and-actual-power)
+- [The Political Mapping Methodology](#the-political-mapping-methodology)
+- [Navigating Political Complexity: Five Strategies](#navigating-political-complexity-five-strategies)
+- [The Political Risk Assessment](#the-political-risk-assessment)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Two Maps: Formal and Actual Power
 
 Every organization has two power maps that are often significantly different.

@@ -6,6 +6,17 @@ Synergy modeling is where most M&A analysis fails in practice. Announced synergi
 
 ---
 
+## Contents
+- [The Two Categories of Synergies](#the-two-categories-of-synergies)
+- [The Synergy Build: Bottom-Up Construction](#the-synergy-build-bottom-up-construction)
+- [One-Time Costs: The Number Executives Always Underestimate](#one-time-costs-the-number-executives-always-underestimate)
+- [Revenue Synergy: The Detailed Mechanics](#revenue-synergy-the-detailed-mechanics)
+- [Synergy Validation: What Clients and Investors Will Test](#synergy-validation-what-clients-and-investors-will-test)
+- [The Synergy Bridge: Connecting Model to P&L](#the-synergy-bridge-connecting-model-to-pl)
+- [Synergy Flow-Through: From Gross Revenue Synergy to Value Against the Premium](#synergy-flow-through-from-gross-revenue-synergy-to-value-against-the-premium)
+- [Synergy Tracking Post-Close: Closing the Loop](#synergy-tracking-post-close-closing-the-loop)
+- [Common Failure Modes in Synergy Modeling](#common-failure-modes-in-synergy-modeling)
+
 ## The Two Categories of Synergies
 
 Every synergy discussion begins with this distinction, and every experienced deal reviewer will test whether you understand it:

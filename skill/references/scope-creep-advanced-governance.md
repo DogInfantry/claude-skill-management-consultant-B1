@@ -6,6 +6,16 @@ The operational reality: scope creep is the primary economics killer on consulti
 
 ---
 
+## Contents
+- [Why Scope Conversations Are Avoided](#why-scope-conversations-are-avoided)
+- [The Three Scope Creep Patterns](#the-three-scope-creep-patterns)
+- [The Scope Log: Infrastructure for Governance](#the-scope-log-infrastructure-for-governance)
+- [Triggering the Scope Conversation: The Protocols](#triggering-the-scope-conversation-the-protocols)
+- [The Fee Conversation: Structure and Language](#the-fee-conversation-structure-and-language)
+- [Client Expectation Reset: The Harder Conversation](#client-expectation-reset-the-harder-conversation)
+- [Protecting the Team: The Hours Tracking Discipline](#protecting-the-team-the-hours-tracking-discipline)
+- [Common Failure Modes](#common-failure-modes)
+
 ## Why Scope Conversations Are Avoided
 
 Consultants avoid scope conversations for three structural reasons, all of which are rational from the individual's perspective and collectively destructive:

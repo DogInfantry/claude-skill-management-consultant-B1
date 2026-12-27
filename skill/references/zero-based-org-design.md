@@ -6,6 +6,13 @@ Zero-based org design (ZBOD) is used in three principal contexts: greenfield ent
 
 ---
 
+## Contents
+- [The Fundamental Premise: Structure Follows Strategy — But Most Structures Don't](#the-fundamental-premise-structure-follows-strategy--but-most-structures-dont)
+- [When to Use Zero-Based Design vs. Incremental Redesign](#when-to-use-zero-based-design-vs-incremental-redesign)
+- [The Zero-Based Design Process: Six Stages](#the-zero-based-design-process-six-stages)
+- [Preserving What Works: The Cultural Heritage Inventory](#preserving-what-works-the-cultural-heritage-inventory)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Fundamental Premise: Structure Follows Strategy — But Most Structures Don't
 
 The Chandler principle — that organizational structure should follow strategy — is universally accepted and universally violated in practice. The reason: organizations accumulate structural complexity over time as the result of individual decisions made for individual reasons (an acquisition, a leader's preference, a historical regulatory requirement, a political accommodation) that were never reviewed as a system. The cumulative result is an organization shaped by its history rather than its strategy.

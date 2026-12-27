@@ -6,6 +6,14 @@ It's not always the right tool — sometimes analogy is faster and good enough. 
 
 ---
 
+## Contents
+- [What First-Principles Thinking Actually Is](#what-first-principles-thinking-actually-is)
+- [The Three-Part Protocol](#the-three-part-protocol)
+- [Applied Examples](#applied-examples)
+- [The Five "Why?" Protocol](#the-five-why-protocol)
+- [Challenging Conventional Wisdom](#challenging-conventional-wisdom)
+- [When to Use It (And When Not To)](#when-to-use-it-and-when-not-to)
+
 ## What First-Principles Thinking Actually Is
 
 **The Socratic definition:** Break a claim or assumption down to its most foundational truths, then reason up from there. Stop when you reach something that is true by definition or by direct evidence — not by convention, precedent, or assumption.

@@ -1,5 +1,15 @@
 # Structured Verbal Communication
 
+## Contents
+- [The Core Pattern: Answer First](#the-core-pattern-answer-first)
+- [The Rule of Three](#the-rule-of-three)
+- [The BLUF Principle](#the-bluf-principle)
+- [Structuring an Impromptu Answer](#structuring-an-impromptu-answer)
+- [Calibrating Confidence in Speech](#calibrating-confidence-in-speech)
+- [Handling Interruptions and Challenges](#handling-interruptions-and-challenges)
+- [The Executive Conversation](#the-executive-conversation)
+- [Common Verbal Communication Failures](#common-verbal-communication-failures)
+
 ## The Core Pattern: Answer First
 
 In every spoken response—whether you're answering a partner's question, a client asking for your view, or a CEO pushing back on your recommendation—lead with the answer. Then structure your reasoning. This is the pyramid principle applied to speech.

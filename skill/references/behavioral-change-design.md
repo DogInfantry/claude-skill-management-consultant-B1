@@ -6,6 +6,15 @@ Behavioral change design is increasingly used by BCG's Center for Behavioral Sci
 
 ---
 
+## Contents
+- [Why Conventional Change Management Falls Short](#why-conventional-change-management-falls-short)
+- [The COM-B Model: Diagnosing Why Behavior Isn't Happening](#the-com-b-model-diagnosing-why-behavior-isnt-happening)
+- [The EAST Framework: Intervention Design Principles](#the-east-framework-intervention-design-principles)
+- [Habit Architecture: Designing for Automaticity](#habit-architecture-designing-for-automaticity)
+- [Measuring Behavioral Change: Beyond Survey Scores](#measuring-behavioral-change-beyond-survey-scores)
+- [Integration with ADKAR: Using Both Frameworks Together](#integration-with-adkar-using-both-frameworks-together)
+- [Common Failure Modes in Behavioral Change Design](#common-failure-modes-in-behavioral-change-design)
+
 ## Why Conventional Change Management Falls Short
 
 The dominant change management frameworks (ADKAR, Kotter, Lewin) were designed to manage planned, top-down organizational transitions. They assume that if people understand the change (Awareness), want the change (Desire), know how to change (Knowledge), can change (Ability), and are reinforced (Reinforcement), the change will stick.

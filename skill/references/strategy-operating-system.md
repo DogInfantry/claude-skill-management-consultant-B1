@@ -4,6 +4,19 @@ A reusable engagement backbone: twenty modular strategy plays plus one master mo
 
 This module is an operating layer on top of the rest of the library. Every play ends with a **Connects to** line pointing at the deeper reference files that expand the framework, the math, or the delivery craft. Treat this file as the spine and those files as the muscle.
 
+## Contents
+- [How to run these plays](#how-to-run-these-plays)
+- [The engagement backbone](#the-engagement-backbone)
+- [DIAGNOSE · Problem-Framing Plays (01–03)](#diagnose--problem-framing-plays-0103)
+- [MAP · Market & Competitive Intelligence Plays (04–07)](#map--market--competitive-intelligence-plays-0407)
+- [CHOOSE · Strategic Choice Plays (08–11)](#choose--strategic-choice-plays-0811)
+- [EXECUTE · Execution Plays (12–14)](#execute--execution-plays-1214)
+- [GOVERN · Risk & Value Governance Plays (15–17)](#govern--risk--value-governance-plays-1517)
+- [COMMUNICATE · Executive Communication Plays (18–20)](#communicate--executive-communication-plays-1820)
+- [OPERATE · The Reusable Consulting Operating System (21)](#operate--the-reusable-consulting-operating-system-21)
+- [Five principles that travel](#five-principles-that-travel)
+- [Appendix — paste-ready prompts](#appendix--paste-ready-prompts)
+
 ## How to run these plays
 
 1. **A play is a deliberate move, not a script.** You are the consultant; these are the moves you make. Do not narrate "here is a prompt" — just run the procedure and produce the output.

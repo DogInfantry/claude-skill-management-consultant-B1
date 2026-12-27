@@ -6,6 +6,15 @@ The key insight: **most consultants who think they need to leave actually need o
 
 ---
 
+## Contents
+- [Reading the Situation First](#reading-the-situation-first)
+- [Situation A: Surviving the Immediate Crisis](#situation-a-surviving-the-immediate-crisis)
+- [Situation B: Diagnosing the Chronic Pattern](#situation-b-diagnosing-the-chronic-pattern)
+- [Situation C: The Leaving Decision](#situation-c-the-leaving-decision)
+- [The Scope Conversation: How to Actually Do It](#the-scope-conversation-how-to-actually-do-it)
+- [What Not to Do in These Conversations](#what-not-to-do-in-these-conversations)
+- [The Firm Culture Variable (Context, Not Excuse)](#the-firm-culture-variable-context-not-excuse)
+
 ## Reading the Situation First
 
 Before you respond to anything about burnout or sustainability, determine which of these is actually happening:

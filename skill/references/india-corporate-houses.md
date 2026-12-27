@@ -10,6 +10,12 @@ Market values, revenues and headcounts move. Treat them as approximate, label an
 
 ---
 
+## Contents
+- [The house map (who plays where)](#the-house-map-who-plays-where)
+- [House profiles](#house-profiles)
+- [Cross-cutting patterns (reason with these)](#cross-cutting-patterns-reason-with-these)
+- [Using this in an interview or engagement](#using-this-in-an-interview-or-engagement)
+
 ## The house map (who plays where)
 
 A fast mental model: houses by their center of gravity. Most are diversified; the marks show where each is a top-3 domestic force.

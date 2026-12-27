@@ -6,6 +6,13 @@ The operating reality: fee negotiation is one of the least-trained skills in con
 
 ---
 
+## Contents
+- [The Four Fee Structuring Decisions](#the-four-fee-structuring-decisions)
+- [The Fee Anchoring Conversation: Five Techniques](#the-fee-anchoring-conversation-five-techniques)
+- [Protecting Rate on Renewals and Extensions](#protecting-rate-on-renewals-and-extensions)
+- [The Partner's Role: When to Leave the Room](#the-partners-role-when-to-leave-the-room)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Four Fee Structuring Decisions
 
 Before any fee conversation with a client, four structuring decisions must be made. Getting these wrong in either direction (too aggressive or too conservative) sets up a harder negotiation than necessary.

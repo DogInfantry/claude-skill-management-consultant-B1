@@ -1,5 +1,16 @@
 # Consumer, Retail & CPG: Industry Economics & Consulting Framework
 
+## Contents
+- [I. Industry Economics & Margin Structure](#i-industry-economics--margin-structure)
+- [II. Key Performance Metrics & Benchmarks](#ii-key-performance-metrics--benchmarks)
+- [III. Value Chain Dynamics & Structural Forces](#iii-value-chain-dynamics--structural-forces)
+- [IV. Competitive Dynamics & Strategic Threats](#iv-competitive-dynamics--strategic-threats)
+- [V. Common Consulting Engagements & Value Creation](#v-common-consulting-engagements--value-creation)
+- [VI. Retail Format Benchmarks](#vi-retail-format-benchmarks)
+- [VII. CPG Benchmarks by Company Size](#vii-cpg-benchmarks-by-company-size)
+- [VIII. D2C Model Economics](#viii-d2c-model-economics)
+- [IX. Key Takeaways for Strategic Consulting](#ix-key-takeaways-for-strategic-consulting)
+
 ## I. Industry Economics & Margin Structure
 
 ### Traditional Retail Model

@@ -4,6 +4,14 @@ The quality of the work isn't enough. Engagements fail because of poor scoping, 
 
 ---
 
+## Contents
+- [Scoping: The Most Important 48 Hours](#scoping-the-most-important-48-hours)
+- [Workplan Design](#workplan-design)
+- [Managing the Team](#managing-the-team)
+- [Client Relationship Management During Engagements](#client-relationship-management-during-engagements)
+- [Scope Creep: Prevention and Management](#scope-creep-prevention-and-management)
+- [Engagement Closure](#engagement-closure)
+
 ## Scoping: The Most Important 48 Hours
 
 Bad scoping is the most common source of engagement failure. Too narrow and you deliver technically but miss the real question. Too broad and you're chasing everything and delivering nothing. Wrong framing and the work is irrelevant.

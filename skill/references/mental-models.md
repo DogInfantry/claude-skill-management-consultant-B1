@@ -6,6 +6,16 @@ This file makes implicit pattern recognition explicit. You develop this instinct
 
 ---
 
+## Contents
+- [Why Mental Models Matter](#why-mental-models-matter)
+- [Business Problem Patterns: The "I've Seen This Before" List](#business-problem-patterns-the-ive-seen-this-before-list)
+- [Cognitive Traps Consultants Fall Into](#cognitive-traps-consultants-fall-into)
+- [Second-Order Thinking: And Then What Happens?](#second-order-thinking-and-then-what-happens)
+- [The 80/20 in Practice: Finding What Actually Matters](#the-8020-in-practice-finding-what-actually-matters)
+- [Inversion: Think Backwards to Move Forward](#inversion-think-backwards-to-move-forward)
+- [Signal vs. Noise: Knowing What Actually Matters](#signal-vs-noise-knowing-what-actually-matters)
+- [The Core Discipline](#the-core-discipline)
+
 ## Why Mental Models Matter
 
 Every business problem you'll see is usually a variant of one you've seen before. The pattern might be disguised by industry jargon, different metrics, or a unique story. But the underlying structure is often predictable.

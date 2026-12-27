@@ -6,6 +6,38 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 
 **How to read the newer bullets.** *Size & growth* defines the metric, value, as-of date and growth window. *Five forces* rates threat of **E**ntry / **S**upplier power / **B**uyer power / threat of **Sub**stitutes as L, M or H. Rivalry is high in almost every Indian sector, so it is left out: the other four forces are where sectors differ. *Cost vs revenue drivers* separates the lines that move margin from the lines that move the top line. *Key terms* lists the vocabulary to use in the room.
 
+## Contents
+- [Overview map](#overview-map)
+- [Automobile](#automobile)
+- [Aviation](#aviation)
+- [Cement](#cement)
+- [E-commerce](#e-commerce)
+- [Financial services (ex-banking)](#financial-services-ex-banking)
+- [Banking](#banking)
+- [FMCG](#fmcg)
+- [Iron & steel](#iron--steel)
+- [IT / ITES](#it--ites)
+- [Metals & mining](#metals--mining)
+- [Oil & gas](#oil--gas)
+- [Power](#power)
+- [Telecommunication](#telecommunication)
+- [Healthcare (hospitals)](#healthcare-hospitals)
+- [Retail](#retail)
+- [Hospitality](#hospitality)
+- [Logistics](#logistics)
+- [Defence manufacturing](#defence-manufacturing)
+- [Ed-tech](#ed-tech)
+- [Electric vehicles (four-wheelers)](#electric-vehicles-four-wheelers)
+- [Food & beverage processing](#food--beverage-processing)
+- [Food delivery](#food-delivery)
+- [Insurance](#insurance)
+- [Media & entertainment](#media--entertainment)
+- [Payments](#payments)
+- [Pharmaceuticals](#pharmaceuticals)
+- [Quick commerce](#quick-commerce)
+- [Semiconductors & electronics](#semiconductors--electronics)
+- [Sizing traps across sectors](#sizing-traps-across-sectors)
+
 ## Overview map
 
 | Sector | Size (approx., dated) | India's global rank | Structure | Regulator(s) | Forces (E/S/B/Sub) |

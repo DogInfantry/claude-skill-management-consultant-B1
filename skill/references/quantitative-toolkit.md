@@ -2,6 +2,15 @@
 
 A sharp 3-4 year MBB consultant's practical guide to the math that shows up on nearly every engagement.
 
+## Contents
+- [1. Back-of-Envelope Sizing](#1-back-of-envelope-sizing)
+- [2. Unit Economics](#2-unit-economics)
+- [3. Benchmarking Methodology](#3-benchmarking-methodology)
+- [4. Price Waterfall Analysis](#4-price-waterfall-analysis)
+- [5. Spans and Layers Analysis](#5-spans-and-layers-analysis)
+- [6. Sensitivity and Scenario Modeling](#6-sensitivity-and-scenario-modeling)
+- [7. Reading a P&L for Signals](#7-reading-a-pl-for-signals)
+
 ## 1. Back-of-Envelope Sizing
 
 You have 10 minutes. No model. No primary research. Get to a useful number.

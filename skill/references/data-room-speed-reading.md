@@ -6,6 +6,16 @@ The skill is tacit and almost never formally taught. Most junior analysts enter 
 
 ---
 
+## Contents
+- [The Data Room Reality](#the-data-room-reality)
+- [Phase 1: Orientation Before You Read Anything (Day 1, 2–3 Hours)](#phase-1-orientation-before-you-read-anything-day-1-23-hours)
+- [Phase 2: Systematic Triage — The Four-Category Sort](#phase-2-systematic-triage--the-four-category-sort)
+- [Phase 3: High-Signal Document Navigation](#phase-3-high-signal-document-navigation)
+- [Phase 4: Cross-Referencing — Where the Real Signals Emerge](#phase-4-cross-referencing--where-the-real-signals-emerge)
+- [Phase 5: Gap Detection — Producing the Data Room Questions List](#phase-5-gap-detection--producing-the-data-room-questions-list)
+- [Team Coordination in a Live Data Room](#team-coordination-in-a-live-data-room)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Data Room Reality
 
 A mid-market deal (enterprise value $100M–$500M) typically has a data room containing 800–2,500 documents across 15–30 folder categories. A large-cap deal ($1B+) may have 5,000–15,000 documents. The team has 2–6 weeks. No team reads every document.

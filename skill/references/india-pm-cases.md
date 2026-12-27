@@ -16,6 +16,14 @@ The four canonical PM prompt types and the tool each rewards:
 
 ---
 
+## Contents
+- [Design prompts — CIRCLES](#design-prompts--circles)
+- [Improvement prompts — journey + prioritization](#improvement-prompts--journey--prioritization)
+- [Root-cause prompts — the diagnostic tree](#root-cause-prompts--the-diagnostic-tree)
+- [Product metrics — HEART & the North Star](#product-metrics--heart--the-north-star)
+- [Product teardown skeleton](#product-teardown-skeleton)
+- [PM interview round patterns](#pm-interview-round-patterns)
+
 ## Design prompts — CIRCLES
 
 The workhorse for "design a product/feature for a user." It keeps you user-first and stops you jumping to solutions.

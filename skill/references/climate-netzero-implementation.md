@@ -1,5 +1,18 @@
 # Climate Strategy & Net-Zero Implementation: A Principal's Reference
 
+## Contents
+- [1. The Net-Zero Imperative: From Reporting to Implementation](#1-the-net-zero-imperative-from-reporting-to-implementation)
+- [2. Greenhouse Gas Accounting: Scope 1, 2, and 3](#2-greenhouse-gas-accounting-scope-1-2-and-3)
+- [3. Science-Based Targets Initiative (SBTi) Methodology](#3-science-based-targets-initiative-sbti-methodology)
+- [4. Marginal Abatement Cost (MAC) Curves and Abatement Prioritization](#4-marginal-abatement-cost-mac-curves-and-abatement-prioritization)
+- [5. Internal Carbon Pricing (ICP)](#5-internal-carbon-pricing-icp)
+- [6. Carbon Credit Markets](#6-carbon-credit-markets)
+- [7. Decarbonization Roadmap Methodology](#7-decarbonization-roadmap-methodology)
+- [8. Hard-to-Abate Sectors: Specific Decarbonization Pathways](#8-hard-to-abate-sectors-specific-decarbonization-pathways)
+- [9. Just Transition and Social Dimensions](#9-just-transition-and-social-dimensions)
+- [10. Common Consulting Engagements in Climate Strategy](#10-common-consulting-engagements-in-climate-strategy)
+- [Summary: Consulting Approach for Partner-Level Engagement](#summary-consulting-approach-for-partner-level-engagement)
+
 ## 1. The Net-Zero Imperative: From Reporting to Implementation
 
 The corporate climate landscape has undergone a fundamental shift between 2020 and 2026. The first wave of activity was driven by disclosure mandates—TCFD recommendations, GRI standards, CDP questionnaires—which created demand for ESG reporting infrastructure. By 2024-2025, the majority of large enterprises had published baseline GHG inventories and committed to net-zero targets. The consulting opportunity has now migrated decisively upstream: from measuring and reporting emissions to actually implementing reductions at scale.

@@ -4,6 +4,14 @@ The single most important analytical tool in consulting. Everything else — fra
 
 ---
 
+## Contents
+- [The Core Distinction](#the-core-distinction)
+- [MECE: The Governing Principle](#mece-the-governing-principle)
+- [How to Build an Issue Tree](#how-to-build-an-issue-tree)
+- [Building a Hypothesis Tree](#building-a-hypothesis-tree)
+- [The Ghost Deck Connection](#the-ghost-deck-connection)
+- [Common Tree Mistakes](#common-tree-mistakes)
+
 ## The Core Distinction
 
 **Issue tree:** Maps all the possible factors that could explain a problem. You don't know where the problem is yet — you're creating an exhaustive map to guide exploration. Good for initial problem structuring when you're genuinely uncertain.

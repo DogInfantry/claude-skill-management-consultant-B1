@@ -4,6 +4,17 @@
 
 ---
 
+## Contents
+- [1. Facilitation Is Not Presenting](#1-facilitation-is-not-presenting)
+- [2. Design from the Output Backward](#2-design-from-the-output-backward)
+- [3. Opening Well (First 5 Minutes)](#3-opening-well-first-5-minutes)
+- [4. Core Facilitation Moves](#4-core-facilitation-moves)
+- [5. Problem-Solving Sessions](#5-problem-solving-sessions)
+- [6. Decision-Making Sessions](#6-decision-making-sessions)
+- [7. Managing Group Dynamics](#7-managing-group-dynamics)
+- [8. Closing Well](#8-closing-well)
+- [Quick Checklist Before You Facilitate](#quick-checklist-before-you-facilitate)
+
 ## 1. Facilitation Is Not Presenting
 
 You're not there to inform. You're there to make a group produce something—a decision, a plan, a diagnosis of a problem.

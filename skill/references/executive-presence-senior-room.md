@@ -6,6 +6,13 @@ The operating reality: most consultants are technically competent. Few are effec
 
 ---
 
+## Contents
+- [What C-Suite Executives Are Actually Evaluating](#what-c-suite-executives-are-actually-evaluating)
+- [The Pre-Room Protocols](#the-pre-room-protocols)
+- [Behavior in the Room: The Core Techniques](#behavior-in-the-room-the-core-techniques)
+- [The Recovery Protocols](#the-recovery-protocols)
+- [Common Failure Modes](#common-failure-modes)
+
 ## What C-Suite Executives Are Actually Evaluating
 
 Before understanding what to do in the senior room, understand what you are being evaluated on. Senior executives are simultaneously assessing four things when a consultant presents:

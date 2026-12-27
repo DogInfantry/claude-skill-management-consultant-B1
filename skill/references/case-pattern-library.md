@@ -6,6 +6,20 @@ This file complements `references/case-interview.md` (which covers the candidate
 
 ---
 
+## Contents
+- [How to Use This File](#how-to-use-this-file)
+- [Archetype 1: Profitability Decline](#archetype-1-profitability-decline)
+- [Archetype 2: Market Entry](#archetype-2-market-entry)
+- [Archetype 3: Growth Strategy](#archetype-3-growth-strategy)
+- [Archetype 4: M&A / Acquisition Assessment](#archetype-4-ma--acquisition-assessment)
+- [Archetype 5: Pricing](#archetype-5-pricing)
+- [Archetype 6: Operations and Cost Transformation](#archetype-6-operations-and-cost-transformation)
+- [Archetype 7: People and Talent Funnel](#archetype-7-people-and-talent-funnel)
+- [Archetype 8: Social-Sector Outcome](#archetype-8-social-sector-outcome)
+- [Archetype 9: Technology / AI Business Case](#archetype-9-technology--ai-business-case)
+- [Sector Profit-Tree Mini-Library](#sector-profit-tree-mini-library)
+- [Cross-Archetype Failure Modes (Coach These)](#cross-archetype-failure-modes-coach-these)
+
 ## How to Use This File
 
 **When simulating a case as interviewer:** Use the archetype descriptions to pre-select which pattern you're running. The "information to reveal" sequencing is intentional — release it when the candidate asks for the right data, not before.

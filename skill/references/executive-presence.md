@@ -6,6 +6,14 @@ In consulting, presence matters more than in most professions because you're oft
 
 ---
 
+## Contents
+- [The Three Pillars](#the-three-pillars)
+- [The Room-Reading Skill](#the-room-reading-skill)
+- [Handling Senior Executives](#handling-senior-executives)
+- [Building Credibility Quickly](#building-credibility-quickly)
+- [Written Credibility](#written-credibility)
+- [Presence Under Pressure](#presence-under-pressure)
+
 ## The Three Pillars
 
 **Gravitas:** Intellectual weight and calm authority. The sense that you've thought through what you're saying, you're not rattled by pressure, and you're operating from genuine conviction rather than performance.

@@ -4,6 +4,16 @@ The chart is not the insight. The insight is the insight. The chart is just the 
 
 ---
 
+## Contents
+- [The One Rule That Overrides Everything](#the-one-rule-that-overrides-everything)
+- [Choosing the Right Chart](#choosing-the-right-chart)
+- [The McKinsey/BCG Chart Standards](#the-mckinseybcg-chart-standards)
+- [Waterfall Charts: The Consulting Standard](#waterfall-charts-the-consulting-standard)
+- [Scatter Plots for Benchmarking](#scatter-plots-for-benchmarking)
+- [The Pyramid Principle Applied to Charts](#the-pyramid-principle-applied-to-charts)
+- [Common Chart Crimes (And How to Fix Them)](#common-chart-crimes-and-how-to-fix-them)
+- [Presenting Charts Verbally](#presenting-charts-verbally)
+
 ## The One Rule That Overrides Everything
 
 **Every chart needs a message title, not a topic title.**
