@@ -6,6 +6,14 @@ The operating reality: most organizations cannot accurately describe what capabi
 
 ---
 
+## Contents
+- [The Capability Architecture: Defining What Matters](#the-capability-architecture-defining-what-matters)
+- [The Capability Assessment: Measuring Current State](#the-capability-assessment-measuring-current-state)
+- [The Gap Analysis: Prioritizing Investment](#the-gap-analysis-prioritizing-investment)
+- [The Build/Buy/Borrow/Bridge Framework](#the-buildbuyborrowbridge-framework)
+- [The Capability Building Roadmap](#the-capability-building-roadmap)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Capability Architecture: Defining What Matters
 
 Before assessing capability, define what you are assessing. "Capability" is used loosely in most organizational discussions; a rigorous capability assessment requires a precise definition.

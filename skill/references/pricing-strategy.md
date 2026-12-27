@@ -4,6 +4,17 @@ Pricing is the highest-leverage lever in any P&L. A 1% improvement in price typi
 
 ---
 
+## Contents
+- [The Three Pricing Approaches (and Their Limits)](#the-three-pricing-approaches-and-their-limits)
+- [Understanding Willingness to Pay](#understanding-willingness-to-pay)
+- [Economic Value to the Customer (EVC): A Worked Calculation](#economic-value-to-the-customer-evc-a-worked-calculation)
+- [The Price Waterfall](#the-price-waterfall)
+- [Price Architecture](#price-architecture)
+- [Scarcity and Auction Pricing](#scarcity-and-auction-pricing)
+- [Access and Tiered Pricing](#access-and-tiered-pricing)
+- [Pricing Execution: Where Margin Leaks in Sales](#pricing-execution-where-margin-leaks-in-sales)
+- [Pricing Diagnostics: Where to Start](#pricing-diagnostics-where-to-start)
+
 ## The Three Pricing Approaches (and Their Limits)
 
 **Cost-plus pricing:** Price = Cost × (1 + target margin). Simple, predictable, defensible internally. The problem: it's entirely inward-looking. It ignores what customers are willing to pay and what competitors charge. In competitive markets, cost-plus either over-prices (losing volume) or under-prices (leaving money on the table).

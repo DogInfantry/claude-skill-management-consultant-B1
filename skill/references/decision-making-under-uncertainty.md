@@ -1,5 +1,16 @@
 # Decision-Making Under Uncertainty
 
+## Contents
+- [The Core Reality](#the-core-reality)
+- [Expected Value: The Mental Model That Matters](#expected-value-the-mental-model-that-matters)
+- [The Value of Information](#the-value-of-information)
+- [Scenarios and Stress-Testing](#scenarios-and-stress-testing)
+- [Making the Call](#making-the-call)
+- [Presenting Uncertainty With Conviction](#presenting-uncertainty-with-conviction)
+- [Two-Speed Decision Making](#two-speed-decision-making)
+- [When Consensus Is Wrong](#when-consensus-is-wrong)
+- [The Bottom Line](#the-bottom-line)
+
 ## The Core Reality
 
 You will never have perfect information. Your job isn't to wait for certainty — certainty isn't coming. Your job is to make the best possible decision given what you know right now, and to be honest about what you don't. That's what clients pay for. They're paying for your ability to navigate ambiguity, not to freeze in it.

@@ -6,6 +6,16 @@ The operating reality: on most mid-market deals, a commercial due diligence team
 
 ---
 
+## Contents
+- [The Three-Source Rule](#the-three-source-rule)
+- [Method 1: Top-Down Adaptation (The Fastest Starting Point)](#method-1-top-down-adaptation-the-fastest-starting-point)
+- [Method 2: Bottom-Up Build from Unit Economics](#method-2-bottom-up-build-from-unit-economics)
+- [Method 3: Revenue Proxy from Public Comparables](#method-3-revenue-proxy-from-public-comparables)
+- [Rapid Triangulation: The 10-Day Timeline](#rapid-triangulation-the-10-day-timeline)
+- [The Market Sizing Exhibit](#the-market-sizing-exhibit)
+- [Sanity Checks: The 5-Minute Tests](#sanity-checks-the-5-minute-tests)
+- [Disclosing Uncertainty Professionally](#disclosing-uncertainty-professionally)
+
 ## The Three-Source Rule
 
 No single source produces a defensible market size in a compressed DD context. The professional standard is triangulation across at least three independent methods, with the final estimate presented as a range bounded by the methods that agree most closely. If all three methods produce materially different numbers, the uncertainty is real and must be disclosed — not resolved by cherry-picking the most favorable one.

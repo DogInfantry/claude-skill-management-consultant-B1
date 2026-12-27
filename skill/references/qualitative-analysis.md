@@ -1,5 +1,16 @@
 # Qualitative Analysis: From Interviews to Defensible Findings
 
+## Contents
+- [Why Qualitative Needs Rigor](#why-qualitative-needs-rigor)
+- [Coding: Turning Transcripts Into Themes](#coding-turning-transcripts-into-themes)
+- [What Makes a Theme Real](#what-makes-a-theme-real)
+- [Frequency Versus Importance (This Matters)](#frequency-versus-importance-this-matters)
+- [Affinity Mapping: Visual Pattern Recognition](#affinity-mapping-visual-pattern-recognition)
+- [Observational Research: Watch, Don't Just Ask](#observational-research-watch-dont-just-ask)
+- [Making Qualitative Findings Defensible](#making-qualitative-findings-defensible)
+- [Integrating Qualitative and Quantitative](#integrating-qualitative-and-quantitative)
+- [In Practice](#in-practice)
+
 ## Why Qualitative Needs Rigor
 
 You've heard this before: qualitative findings are easy to dismiss as "just anecdotes." The antidote isn't to avoid qualitative work—it's to do it rigorously.

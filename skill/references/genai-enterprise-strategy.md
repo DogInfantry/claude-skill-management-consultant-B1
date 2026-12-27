@@ -1,5 +1,22 @@
 # GenAI Enterprise Strategy: The Principal's Reference
 
+## Contents
+- [Executive Framing](#executive-framing)
+- [The Three-Maturity-Model and Where Most Enterprises Get Stuck](#the-three-maturity-model-and-where-most-enterprises-get-stuck)
+- [Use Case Prioritization: The Value-Feasibility Matrix Applied to GenAI](#use-case-prioritization-the-value-feasibility-matrix-applied-to-genai)
+- [The RAG Architecture and Avoiding Over-Engineering](#the-rag-architecture-and-avoiding-over-engineering)
+- [Foundation Models and the Vendor Selection Reality](#foundation-models-and-the-vendor-selection-reality)
+- [LLMOps Platforms and Orchestration: Avoiding Bespoke Engineering](#llmops-platforms-and-orchestration-avoiding-bespoke-engineering)
+- [Governance and Risk Architecture: The Regulatory Landscape](#governance-and-risk-architecture-the-regulatory-landscape)
+- [Build vs. Buy vs. Partner: The Sourcing Decision](#build-vs-buy-vs-partner-the-sourcing-decision)
+- [ROI Modeling and Cost Structures](#roi-modeling-and-cost-structures)
+- [Implementation Roadmap and Organizational Structure](#implementation-roadmap-and-organizational-structure)
+- [Conclusion and the Principal's Final Checklist](#conclusion-and-the-principals-final-checklist)
+- [Fine-Tuning and Domain Adaptation](#fine-tuning-and-domain-adaptation)
+- [Agentic AI Systems: The Emerging Frontier](#agentic-ai-systems-the-emerging-frontier)
+- [Enterprise GenAI Use Case Benchmarks by Business Function](#enterprise-genai-use-case-benchmarks-by-business-function)
+- [Common Consulting Engagements in Enterprise GenAI](#common-consulting-engagements-in-enterprise-genai)
+
 ## Executive Framing
 
 The generative AI moment in enterprise technology represents the largest inflection point in computing since cloud's mainstream adoption circa 2015. Unlike previous technology transitions, GenAI adoption is not constrained by infrastructure readiness—every Fortune 500 company can access GPT-4o, Claude 3.5 Sonnet, or Gemini 1.5 Pro on day one through APIs. The actual constraint is organizational and strategic: most enterprises lack the internal frameworks to systematically identify high-ROI use cases, navigate the build-versus-buy decision in a rapidly evolving vendor landscape, manage the regulatory surface (EU AI Act, Executive Order 14110, GDPR Article 22), and structure their implementation roadmaps to escape "pilot purgatory"—the endemic pattern where successful proofs-of-concept fail to scale beyond initial teams.

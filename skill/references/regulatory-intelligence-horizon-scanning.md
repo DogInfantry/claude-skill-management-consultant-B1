@@ -6,6 +6,13 @@ The operating reality: most clients manage regulatory change reactively — they
 
 ---
 
+## Contents
+- [The Regulatory Signal Hierarchy](#the-regulatory-signal-hierarchy)
+- [The Horizon Scan: Methodology](#the-horizon-scan-methodology)
+- [Regulatory Impact Assessment: Translating Signal into Business Implication](#regulatory-impact-assessment-translating-signal-into-business-implication)
+- [The Regulatory Briefing for Senior Leadership](#the-regulatory-briefing-for-senior-leadership)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Regulatory Signal Hierarchy
 
 Regulatory change does not arrive suddenly. It moves through a predictable signal hierarchy, and each stage offers a different type of advisory opportunity.

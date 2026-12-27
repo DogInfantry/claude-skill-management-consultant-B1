@@ -4,6 +4,13 @@ ESG has moved from a reporting exercise to a strategic imperative. Regulators ar
 
 ---
 
+## Contents
+- [The Materiality Assessment: Where Strategy Begins](#the-materiality-assessment-where-strategy-begins)
+- [The Three E's: What Actually Matters in Each Domain](#the-three-es-what-actually-matters-in-each-domain)
+- [ESG Reporting Frameworks](#esg-reporting-frameworks)
+- [Integrating ESG into Business Strategy (Not Just Reporting)](#integrating-esg-into-business-strategy-not-just-reporting)
+- [How Consultants Add Value in ESG Engagements](#how-consultants-add-value-in-esg-engagements)
+
 ## The Materiality Assessment: Where Strategy Begins
 
 Not all ESG issues are equally relevant to every business. Materiality assessment identifies which ESG topics are significant enough to warrant strategic focus and disclosure.

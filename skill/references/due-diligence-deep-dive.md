@@ -1,5 +1,20 @@
 # Due Diligence Deep Dive: M&A & Investment Analysis
 
+## Contents
+- [1. Commercial Due Diligence (CDD) Framework](#1-commercial-due-diligence-cdd-framework)
+- [2. Operational Due Diligence (ODD)](#2-operational-due-diligence-odd)
+- [3. Financial Due Diligence (FDD)](#3-financial-due-diligence-fdd)
+- [4. Technology Due Diligence (TDD)](#4-technology-due-diligence-tdd)
+- [5. ESG Due Diligence](#5-esg-due-diligence)
+- [5.5 Legal, Regulatory & Consents Due Diligence (LDD)](#55-legal-regulatory--consents-due-diligence-ldd)
+- [6. Red Flags by Category](#6-red-flags-by-category)
+- [7. PE vs. Strategic Acquirer Due Diligence](#7-pe-vs-strategic-acquirer-due-diligence)
+- [8. Vendor Due Diligence (VDD)](#8-vendor-due-diligence-vdd)
+- [8.5 Sell-Side (Vendor) Due Diligence: The Seller's View](#85-sell-side-vendor-due-diligence-the-sellers-view)
+- [9. Due Diligence Work Plans & Implementation](#9-due-diligence-work-plans--implementation)
+- [10. Due Diligence Costs & Benchmarks](#10-due-diligence-costs--benchmarks)
+- [Key Takeaways for Practitioners](#key-takeaways-for-practitioners)
+
 ## 1. Commercial Due Diligence (CDD) Framework
 
 ### Definition & Scope

@@ -6,6 +6,13 @@ Consultants are frequently asked to run or participate in these sessions — dur
 
 ---
 
+## Contents
+- [What Makes the Situation Room Different from a Normal Workshop](#what-makes-the-situation-room-different-from-a-normal-workshop)
+- [Pre-Session Preparation: The 60-Minute Readiness Checklist](#pre-session-preparation-the-60-minute-readiness-checklist)
+- [The Situation Room Facilitation Arc](#the-situation-room-facilitation-arc)
+- [Special Context: Situation Rooms in Consulting Engagements](#special-context-situation-rooms-in-consulting-engagements)
+- [Common Failure Modes](#common-failure-modes)
+
 ## What Makes the Situation Room Different from a Normal Workshop
 
 Four conditions define the situation room context and distinguish it from standard facilitation:

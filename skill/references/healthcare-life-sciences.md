@@ -1,5 +1,17 @@
 # Healthcare & Life Sciences: MBB Consulting Reference
 
+## Contents
+- [Executive Overview](#executive-overview)
+- [1. Industry Economics by Segment](#1-industry-economics-by-segment)
+- [2. Key Financial and Operational Metrics](#2-key-financial-and-operational-metrics)
+- [3. FDA Regulatory Framework and Approval Pathways](#3-fda-regulatory-framework-and-approval-pathways)
+- [4. Inflation Reduction Act (IRA 2022): Pharmaceutical Pricing Dynamics](#4-inflation-reduction-act-ira-2022-pharmaceutical-pricing-dynamics)
+- [5. Healthcare Regulatory Framework and Antitrust Dynamics](#5-healthcare-regulatory-framework-and-antitrust-dynamics)
+- [6. Structural Industry Dynamics and Strategic Imperatives](#6-structural-industry-dynamics-and-strategic-imperatives)
+- [7. Common Consulting Engagement Patterns](#7-common-consulting-engagement-patterns)
+- [8. Benchmarking Standards and Performance Assessment](#8-benchmarking-standards-and-performance-assessment)
+- [Conclusion](#conclusion)
+
 ## Executive Overview
 
 The healthcare and life sciences sector represents approximately 18% of US GDP (~$4.8 trillion annually) and operates across distinct but interconnected value chains: hospital/health systems, pharmaceutical manufacturers, medical devices, payers (insurance), pharmacy benefit managers, and specialized service providers. Each segment operates under distinct economic models, regulatory frameworks, and strategic imperatives. This reference synthesizes financial benchmarks, regulatory pathways, key performance indicators, and structural dynamics essential for conducting partner-level engagements.

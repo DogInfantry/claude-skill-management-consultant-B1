@@ -1,5 +1,15 @@
 # Industrial Manufacturing & Supply Chain: MBB-Caliber Reference
 
+## Contents
+- [Section I: Manufacturing Economics by Segment](#section-i-manufacturing-economics-by-segment)
+- [Section II: Operational Metrics & Frameworks](#section-ii-operational-metrics--frameworks)
+- [Section III: Operational Frameworks & Methodologies](#section-iii-operational-frameworks--methodologies)
+- [Section IV: Supply Chain Management](#section-iv-supply-chain-management)
+- [Section V: Industry 4.0 and Advanced Manufacturing](#section-v-industry-40-and-advanced-manufacturing)
+- [Section VI: Common Consulting Engagements & Value Creation](#section-vi-common-consulting-engagements--value-creation)
+- [Section VII: Manufacturing and Supply Chain Benchmarks](#section-vii-manufacturing-and-supply-chain-benchmarks)
+- [Section VIII: Key Takeaways for Strategic Consulting](#section-viii-key-takeaways-for-strategic-consulting)
+
 ## Section I: Manufacturing Economics by Segment
 
 ### Heavy Manufacturing (Heavy Equipment, Machinery, Fabrication)

@@ -6,6 +6,15 @@ Cross-border private M&A rewards people who treat *legal and regulatory executio
 
 ---
 
+## Contents
+- [1. The Universal Structure of a Private Deal (and Where Jurisdictions Diverge)](#1-the-universal-structure-of-a-private-deal-and-where-jurisdictions-diverge)
+- [2. The Clearance Map — What Can Stop the Deal](#2-the-clearance-map--what-can-stop-the-deal)
+- [3. The Deal Timeline — From LOI to Post-Closing](#3-the-deal-timeline--from-loi-to-post-closing)
+- [4. Tax and Consideration Structuring — The Silent Value Driver](#4-tax-and-consideration-structuring--the-silent-value-driver)
+- [5. People, Assets, and Consents That Don't Move Automatically](#5-people-assets-and-consents-that-dont-move-automatically)
+- [6. The Closing-Document Set (Orientation)](#6-the-closing-document-set-orientation)
+- [7. The 12-Point Cross-Border Execution Diagnostic](#7-the-12-point-cross-border-execution-diagnostic)
+
 ## 1. The Universal Structure of a Private Deal (and Where Jurisdictions Diverge)
 
 Every private acquisition, anywhere, answers the same five structural questions. What changes across borders is the *answer*, not the question. Carry this checklist into any new jurisdiction and you have working fluency in an afternoon.

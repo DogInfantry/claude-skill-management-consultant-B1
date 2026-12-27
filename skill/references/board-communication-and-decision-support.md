@@ -8,6 +8,15 @@ This file works alongside `references/board-governance-future.md` (which covers 
 
 ---
 
+## Contents
+- [The Fundamental Difference: Oversight vs. Management](#the-fundamental-difference-oversight-vs-management)
+- [What the Board Actually Needs](#what-the-board-actually-needs)
+- [Structuring a Board Pack](#structuring-a-board-pack)
+- [The Board Deck Length Principle](#the-board-deck-length-principle)
+- [Verbal Communication in the Boardroom](#verbal-communication-in-the-boardroom)
+- [Consulting Deliverables Designed for Boards](#consulting-deliverables-designed-for-boards)
+- [Common Board Communication Mistakes — and How to Fix Them](#common-board-communication-mistakes--and-how-to-fix-them)
+
 ## The Fundamental Difference: Oversight vs. Management
 
 Management decks and board decks serve opposite purposes.

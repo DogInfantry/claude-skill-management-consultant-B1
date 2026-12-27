@@ -6,6 +6,16 @@ Use it when: rehearsing behavioral answers, building or stress-testing a story b
 
 ---
 
+## Contents
+- [The fit interview is half the offer](#the-fit-interview-is-half-the-offer)
+- [A delivery spine for stories: headline-first SOARL](#a-delivery-spine-for-stories-headline-first-soarl)
+- [The three anchor questions — worked treatments](#the-three-anchor-questions--worked-treatments)
+- [Build the story bank first (6–10 stories → many questions)](#build-the-story-bank-first-610-stories--many-questions)
+- [The question universe — drill against all of it](#the-question-universe--drill-against-all-of-it)
+- [Delivery standards (same bar as the case)](#delivery-standards-same-bar-as-the-case)
+- [Self-scoring rubric (grade a practice answer 1–4)](#self-scoring-rubric-grade-a-practice-answer-14)
+- [Context note — company-specific fit (India GM / leadership programmes)](#context-note--company-specific-fit-india-gm--leadership-programmes)
+
 ## The fit interview is half the offer
 
 The behavioral / personal-experience interview (PEI) is weighted as heavily as the case. It's where the interviewer decides whether they'd staff you on a stressed client at 11pm — testing **leadership, drive, impact, and personal insight**, not your résumé. Two broad question categories:

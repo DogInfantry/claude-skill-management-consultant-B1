@@ -1,5 +1,20 @@
 # Post-Merger Integration: A Principal's Playbook
 
+## Contents
+- [Executive Framing: Why PMI Matters More Than Deal Economics](#executive-framing-why-pmi-matters-more-than-deal-economics)
+- [The Integration Management Office: The Nerve Center](#the-integration-management-office-the-nerve-center)
+- [Day 1 Readiness: Non-Negotiable Execution](#day-1-readiness-non-negotiable-execution)
+- [The Synergy Framework: Quantifying the Value](#the-synergy-framework-quantifying-the-value)
+- [Cultural Integration: The Underestimated Variable](#cultural-integration-the-underestimated-variable)
+- [People and Talent: The Retention Challenge](#people-and-talent-the-retention-challenge)
+- [IT Integration: The Longest Lead Time Item](#it-integration-the-longest-lead-time-item)
+- [Clean Room Protocols: Legal Guardrails](#clean-room-protocols-legal-guardrails)
+- [Synergy Tracking Governance: Making Numbers Stick](#synergy-tracking-governance-making-numbers-stick)
+- [Common Consulting Engagements: Where You Add Value](#common-consulting-engagements-where-you-add-value)
+- [The Integration Playbook: Key Principles](#the-integration-playbook-key-principles)
+- [Carve-Outs and Transition Services Agreements](#carve-outs-and-transition-services-agreements)
+- [Cross-Border Deal Complexity](#cross-border-deal-complexity)
+
 ## Executive Framing: Why PMI Matters More Than Deal Economics
 
 The hard truth that separates experienced acquirers from serial destroyers: the deal economics you negotiate are almost irrelevant if you fail at integration. McKinsey and KPMG studies consistently document that 70-80% of M&A transactions destroy shareholder value, and—critically—this destruction happens predominantly during integration, not during the initial deal valuation phase. This is not a data point to note abstractly. This means if your client overpays by 15%, they can still create value through brilliant integration. Conversely, a well-priced deal with mediocre integration will destroy hundreds of millions in shareholder value.

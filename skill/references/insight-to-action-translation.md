@@ -6,6 +6,13 @@ The operating reality: consulting engagements routinely produce excellent analys
 
 ---
 
+## Contents
+- [Why Insights Fail to Produce Action: The Five Structural Barriers](#why-insights-fail-to-produce-action-the-five-structural-barriers)
+- [The Five Translation Tools](#the-five-translation-tools)
+- [The Consultant's Role in the Translation](#the-consultants-role-in-the-translation)
+- [The Informed Inaction Failure and How to Break It](#the-informed-inaction-failure-and-how-to-break-it)
+- [Common Failure Modes](#common-failure-modes)
+
 ## Why Insights Fail to Produce Action: The Five Structural Barriers
 
 Before designing the translation, understand the barriers.

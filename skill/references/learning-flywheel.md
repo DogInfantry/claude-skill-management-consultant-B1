@@ -6,6 +6,15 @@ This file provides that system. It is a meta-skill: the discipline of extracting
 
 ---
 
+## Contents
+- [Why This Matters](#why-this-matters)
+- [The After-Action Review (AAR)](#the-after-action-review-aar)
+- [The Personal Case Log](#the-personal-case-log)
+- [The Application Habit](#the-application-habit)
+- [Claude's Role in the Learning Flywheel](#claudes-role-in-the-learning-flywheel)
+- [Team-Level Learning: The Engagement Retrospective](#team-level-learning-the-engagement-retrospective)
+- [Recommended Log Structure Over Time](#recommended-log-structure-over-time)
+
 ## Why This Matters
 
 A consultant who has seen 50 profitability cases but hasn't reflected on them systematically knows less than a consultant who has seen 15 and built a pattern library from each. Experience without extraction is just time spent.

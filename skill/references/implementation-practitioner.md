@@ -1,5 +1,15 @@
 # Implementation: A Practitioner's Reference
 
+## Contents
+- [The Strategy-to-Execution Gap](#the-strategy-to-execution-gap)
+- [Setting Up an Implementation](#setting-up-an-implementation)
+- [The 100-Day Plan](#the-100-day-plan)
+- [Value Tracking and Realization](#value-tracking-and-realization)
+- [Change Management Reality](#change-management-reality)
+- [Running a PMO That Doesn't Suck](#running-a-pmo-that-doesnt-suck)
+- [When Implementation Is Going Off Track](#when-implementation-is-going-off-track)
+- [The Consultant's Exit](#the-consultants-exit)
+
 ## The Strategy-to-Execution Gap
 
 The gap between a brilliant strategy deck and actual change is where most transformation work dies. After 3-4 years, you learn the pattern: the sponsor loved the strategy in June, the PowerPoint was elegant, the ROI was compelling. By September, nothing fundamental has changed. The organization is back to its baseline behaviors.

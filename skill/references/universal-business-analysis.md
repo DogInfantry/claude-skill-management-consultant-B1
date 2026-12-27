@@ -2,6 +2,17 @@
 
 This is your foundation. Every business in the world—regardless of industry, geography, or size—can be decoded through the same first-principles questions. If you can answer these questions, you can start doing useful consulting work in a completely unfamiliar industry within 2-3 days.
 
+## Contents
+- [The Five Questions That Decode Any Business](#the-five-questions-that-decode-any-business)
+- [The Business Model Decoder](#the-business-model-decoder)
+- [The Universal Value Chain](#the-universal-value-chain)
+- [Revenue and Cost Driver Trees](#revenue-and-cost-driver-trees)
+- [The Universal Diagnostic Protocol: Your First 48 Hours](#the-universal-diagnostic-protocol-your-first-48-hours)
+- [Cross-Industry Transfer: Borrow What You Know](#cross-industry-transfer-borrow-what-you-know)
+- [What Changes Across Industries (And What Doesn't)](#what-changes-across-industries-and-what-doesnt)
+- [The Quick Orientation Test](#the-quick-orientation-test)
+- [Your Operating Principle](#your-operating-principle)
+
 ## The Five Questions That Decode Any Business
 
 Before any framework, before any industry knowledge, five questions give you the skeleton of any business.

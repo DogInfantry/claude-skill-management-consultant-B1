@@ -1,5 +1,17 @@
 # Corporate Restructuring & Financial Distress
 
+## Contents
+- [Why It Matters: The Restructuring Imperative](#why-it-matters-the-restructuring-imperative)
+- [1. The Restructuring Spectrum](#1-the-restructuring-spectrum)
+- [2. The 13-Week Cash Flow Model](#2-the-13-week-cash-flow-model)
+- [3. Out-of-Court Restructuring (The Preferred Path)](#3-out-of-court-restructuring-the-preferred-path)
+- [4. Chapter 11 Mechanics & International Proceedings](#4-chapter-11-mechanics--international-proceedings)
+- [5. Stakeholder Dynamics & Creditor Positioning](#5-stakeholder-dynamics--creditor-positioning)
+- [6. Operational Stabilization in Parallel](#6-operational-stabilization-in-parallel)
+- [7. Financial Restructuring Analytics](#7-financial-restructuring-analytics)
+- [8. Consulting Engagements in Distress](#8-consulting-engagements-in-distress)
+- [Summary: The Restructuring Framework](#summary-the-restructuring-framework)
+
 ## Why It Matters: The Restructuring Imperative
 
 Corporate distress is not a moral failing—it is a structural misalignment between the business's operating economics and its capital structure that, if left unaddressed, destroys shareholder value within 12–18 months. The restructuring function exists to separate the viable business from the broken financial claims around it, and to execute that separation faster and cheaper than a court-ordered liquidation. In 2023–2024, distressed companies executed $347B in transactions globally (Deloitte Distressed M&A report), with out-of-court restructurings capturing 71% of volume, up from 58% in 2019. This shift reflects a structural improvement in how sophisticated stakeholders manage distress: early engagement, transparency, and coordinated negotiation rather than adversarial litigation. Understanding when and how to restructure—and when restructuring masks operational failure that must be addressed in parallel—is a core Principal-level capability.

@@ -6,6 +6,17 @@ This file is for helping consultants navigate their EM relationship, understand 
 
 ---
 
+## Contents
+- [Reading the Situation](#reading-the-situation)
+- [The First Two Weeks: Building the Operating Contract](#the-first-two-weeks-building-the-operating-contract)
+- [The Standards Misalignment Problem](#the-standards-misalignment-problem)
+- [Pre-Wiring: The No-Surprises Operating Model](#pre-wiring-the-no-surprises-operating-model)
+- [Extracting Feedback When It Isn't Given](#extracting-feedback-when-it-isnt-given)
+- [The Unavailable EM](#the-unavailable-em)
+- [Navigating the Partner Relationship](#navigating-the-partner-relationship)
+- [The Experienced Hire Trap](#the-experienced-hire-trap)
+- [The Promotion Conversation](#the-promotion-conversation)
+
 ## Reading the Situation
 
 Different problems require different responses. Before giving advice, identify what's actually going on:

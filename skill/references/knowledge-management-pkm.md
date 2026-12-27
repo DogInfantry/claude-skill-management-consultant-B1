@@ -7,7 +7,7 @@
 1. [Why PKM Is a Competitive Advantage](#why-pkm-is-a-competitive-advantage)
 2. [The PARA Method for Consultants](#the-para-method)
 3. [The Zettelkasten Approach](#the-zettelkasten-approach)
-4. [PARA + Zettelkasten Fusion](#fusion-strategy)
+4. [PARA + Zettelkasten Fusion](#para--zettelkasten-fusion)
 5. [Tools and Platform Selection](#tools-and-platforms)
 6. [Building the PKM Habit](#building-the-habit)
 7. [Setup Checklists](#setup-checklists)

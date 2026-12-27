@@ -1,5 +1,16 @@
 # Private Equity Consulting: Reference Guide for MBB Consultants
 
+## Contents
+- [The PE Operating Model vs. Corporate](#the-pe-operating-model-vs-corporate)
+- [Commercial Due Diligence](#commercial-due-diligence)
+- [Investment Thesis Development](#investment-thesis-development)
+- [The 100-Day Plan in PE](#the-100-day-plan-in-pe)
+- [Value Creation Levers: The PE Playbook](#value-creation-levers-the-pe-playbook)
+- [Working with Portfolio Company Management](#working-with-portfolio-company-management)
+- [The Exit Thesis: Building an Exit-Ready Narrative](#the-exit-thesis-building-an-exit-ready-narrative)
+- [Key PE Metrics: The Language You Need](#key-pe-metrics-the-language-you-need)
+- [Practical Reminders](#practical-reminders)
+
 ## The PE Operating Model vs. Corporate
 
 **Speed and Pressure**: PE work moves faster—diligence cycles in weeks, not months. Decisions are binary (buy/pass, fix/sell). There's less tolerance for "further analysis" and more comfort with probabilistic thinking. You're not building consensus; you're validating assumptions.

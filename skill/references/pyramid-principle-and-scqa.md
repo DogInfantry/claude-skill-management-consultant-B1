@@ -4,6 +4,16 @@ This file turns the Pyramid Principle and SCQA into *operational behavior*, not 
 
 ---
 
+## Contents
+- [When to Activate This File](#when-to-activate-this-file)
+- [The Core Principle: Answer First, Always](#the-core-principle-answer-first-always)
+- [SCQA vs. SCR — Know the Difference](#scqa-vs-scr--know-the-difference)
+- [SCQA Templates by Situation](#scqa-templates-by-situation)
+- [Worked Examples: Bad → Good](#worked-examples-bad--good)
+- [The Pyramid Audit (How to Review Any Draft)](#the-pyramid-audit-how-to-review-any-draft)
+- [Behavioral Instructions for Claude](#behavioral-instructions-for-claude)
+- [Common Mistakes and Fixes](#common-mistakes-and-fixes)
+
 ## When to Activate This File
 
 Read this file when:

@@ -6,6 +6,15 @@ The operating reality: most consulting analysis is confirmation-seeking rather t
 
 ---
 
+## Contents
+- [The Distinction That Matters: Verification vs. Falsification](#the-distinction-that-matters-verification-vs-falsification)
+- [Why Confirmation Bias Is Structurally Embedded in Consulting](#why-confirmation-bias-is-structurally-embedded-in-consulting)
+- [The Invalidation Design: Four Protocols](#the-invalidation-design-four-protocols)
+- [Recognizing Confirmation Bias Mid-Engagement](#recognizing-confirmation-bias-mid-engagement)
+- [Communicating When the Evidence Does Not Support the Hypothesis](#communicating-when-the-evidence-does-not-support-the-hypothesis)
+- [Building the Invalidation Discipline into Team Culture](#building-the-invalidation-discipline-into-team-culture)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Distinction That Matters: Verification vs. Falsification
 
 The difference between verification-seeking and falsification-seeking analysis is not about the conclusion — it is about the analytical design.

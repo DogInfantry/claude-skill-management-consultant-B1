@@ -4,6 +4,15 @@ The best analysis in the world fails if you can't get it accepted and acted on. 
 
 ---
 
+## Contents
+- [Reading the Room](#reading-the-room)
+- [Pre-wiring](#pre-wiring)
+- [Delivering Hard Messages](#delivering-hard-messages)
+- [The Difficult Stakeholder](#the-difficult-stakeholder)
+- [Managing the Engagement](#managing-the-engagement)
+- [Managing Up (to Partners/Principals)](#managing-up-to-partnersprincipals)
+- [Cross-Industry Pattern Recognition](#cross-industry-pattern-recognition)
+
 ## Reading the Room
 
 Before you present anything, understand who's in the room and what they need:

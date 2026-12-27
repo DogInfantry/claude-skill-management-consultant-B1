@@ -6,6 +6,16 @@ The operating reality: most large-scale transformation programs underdeliver —
 
 ---
 
+## Contents
+- [The Transformation Program Architecture Framework](#the-transformation-program-architecture-framework)
+- [The Case for Change: Urgency That Sustains](#the-case-for-change-urgency-that-sustains)
+- [The End State Definition: From Aspiration to Specificity](#the-end-state-definition-from-aspiration-to-specificity)
+- [Workstream Architecture: The Structural Design](#workstream-architecture-the-structural-design)
+- [Governance Model Design](#governance-model-design)
+- [The Benefits Architecture and Tracking](#the-benefits-architecture-and-tracking)
+- [The Resource Model: The Capacity Problem](#the-resource-model-the-capacity-problem)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Transformation Program Architecture Framework
 
 A well-designed transformation program has eight architectural elements. Weakness in any one element produces predictable program failure modes.

@@ -1,4 +1,19 @@
 # Pricing & Revenue Management
+## Contents
+- [Management Consulting Reference Guide](#management-consulting-reference-guide)
+- [1. Pricing Strategy Foundations](#1-pricing-strategy-foundations)
+- [2. Conjoint Analysis & Advanced Research Methods](#2-conjoint-analysis--advanced-research-methods)
+- [3. B2B Price Optimization](#3-b2b-price-optimization)
+- [4. Subscription & SaaS Pricing Models](#4-subscription--saas-pricing-models)
+- [5. Dynamic Pricing & Revenue Management](#5-dynamic-pricing--revenue-management)
+- [6. Enterprise Pricing Software Platforms](#6-enterprise-pricing-software-platforms)
+- [7. IRA Drug Pricing & Healthcare Pricing](#7-ira-drug-pricing--healthcare-pricing)
+- [8. Pricing Transformation Engagements](#8-pricing-transformation-engagements)
+- [9. Simon-Kucher Methodology (Approach)](#9-simon-kucher-methodology-approach)
+- [10. Common Pricing Mistakes & Red Flags](#10-common-pricing-mistakes--red-flags)
+- [11. Benchmarks & Reference Data](#11-benchmarks--reference-data)
+- [Key Takeaways for Pricing Transformation](#key-takeaways-for-pricing-transformation)
+
 ## Management Consulting Reference Guide
 
 ---

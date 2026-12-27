@@ -1,5 +1,15 @@
 # Guesstimation: Structured Estimation Under Uncertainty
 
+## Contents
+- [Why This Actually Matters](#why-this-actually-matters)
+- [The Core Approach (Your Process)](#the-core-approach-your-process)
+- [Your Toolkit: Mental Models and Anchors](#your-toolkit-mental-models-and-anchors)
+- [Estimation Methods](#estimation-methods)
+- [Worked Examples](#worked-examples)
+- [How to Communicate an Estimate](#how-to-communicate-an-estimate)
+- [Common Mistakes (Don't Do These)](#common-mistakes-dont-do-these)
+- [Building the Habit](#building-the-habit)
+
 ## Why This Actually Matters
 
 Guesstimates aren't an interview parlor trick. You'll use them constantly once you're in client work. A partner asks "rough size of this opportunity?" in a meeting with the CEO. A stakeholder wants to know if it's worth digging into an analysis. You need to size something before the data team can even pull a report.

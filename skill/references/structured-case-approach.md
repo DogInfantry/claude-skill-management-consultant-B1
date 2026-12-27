@@ -2,6 +2,13 @@
 
 You probably learned case structure for interviews. It turns out it's not just for interviews — it's how you actually work as a consultant. When a client drops a question in a meeting, when a partner asks for your view cold, when you're asked to "think through" something on the spot, you're running the same playbook. The only difference is pace: 30 minutes in an interview, days or weeks in the real world. But the moves are identical.
 
+## Contents
+- [The Five Moves](#the-five-moves)
+- [Handling Spontaneous Questions in Meetings](#handling-spontaneous-questions-in-meetings)
+- [Common Problem Types: Instinctive Structures](#common-problem-types-instinctive-structures)
+- [The 2-Minute Case Structure](#the-2-minute-case-structure)
+- [When Structure Gets in the Way](#when-structure-gets-in-the-way)
+
 ## The Five Moves
 
 ### Move 1: Clarify the Question

@@ -1,5 +1,13 @@
 # Scenario Planning & War-Gaming
 
+## Contents
+- [When to Use Scenarios vs. Forecasts](#when-to-use-scenarios-vs-forecasts)
+- [The Three Types of Scenarios](#the-three-types-of-scenarios)
+- [Building Explorative Scenarios: The 2x2 Method](#building-explorative-scenarios-the-2x2-method)
+- [War-Gaming: Testing Strategy Against Competitors](#war-gaming-testing-strategy-against-competitors)
+- [Signposts and Scenario Monitoring](#signposts-and-scenario-monitoring)
+- [Common Scenario Planning Failures](#common-scenario-planning-failures)
+
 ## When to Use Scenarios vs. Forecasts
 
 Forecasting asks: what's most likely to happen? Scenario planning asks: what's the range of futures we need to be prepared for? Use scenarios when:

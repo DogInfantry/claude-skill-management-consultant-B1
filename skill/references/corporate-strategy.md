@@ -4,6 +4,14 @@ Corporate strategy answers a different question than business unit strategy. Bus
 
 ---
 
+## Contents
+- [The Corporate Parenting Question](#the-corporate-parenting-question)
+- [Total Shareholder Return (TSR) Analysis](#total-shareholder-return-tsr-analysis)
+- [Capital Allocation](#capital-allocation)
+- [Portfolio Management](#portfolio-management)
+- [Corporate Center Design](#corporate-center-design)
+- [M&A as Corporate Strategy](#ma-as-corporate-strategy)
+
 ## The Corporate Parenting Question
 
 The fundamental justification for a diversified corporation is that the corporate parent creates more value for each business unit than those businesses could create independently. If this isn't true — if the businesses would be worth more as standalone companies — the corporation is destroying value and should either restructure or divest.

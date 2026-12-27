@@ -2,6 +2,16 @@
 
 Management consulting isn't one thing. The frameworks are the same; everything else changes. A PE-backed portfolio company, a Fortune 500 corporation, a venture-backed startup, a government agency, a nonprofit, a family business—each requires a fundamentally different approach. You need to adapt before you arrive, not after you realize your playbook doesn't fit.
 
+## Contents
+- [1. Private Equity / PE-Backed Portfolio Companies](#1-private-equity--pe-backed-portfolio-companies)
+- [2. Large Corporate / Fortune 500](#2-large-corporate--fortune-500)
+- [3. High-Growth Startups / Scale-Ups](#3-high-growth-startups--scale-ups)
+- [4. Government & Public Sector](#4-government--public-sector)
+- [5. Nonprofit & Social Sector](#5-nonprofit--social-sector)
+- [6. Family-Owned / Closely-Held Businesses](#6-family-owned--closely-held-businesses)
+- [7. International / Cross-Cultural Engagements](#7-international--cross-cultural-engagements)
+- [The Universal Adaptation Checklist](#the-universal-adaptation-checklist)
+
 ## 1. Private Equity / PE-Backed Portfolio Companies
 
 **What's different:**

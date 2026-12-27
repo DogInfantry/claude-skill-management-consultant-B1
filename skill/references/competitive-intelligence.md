@@ -1,5 +1,14 @@
 # Competitive Intelligence: The Real Game
 
+## Contents
+- [What This Actually Is](#what-this-actually-is)
+- [Building a Landscape from Scratch](#building-a-landscape-from-scratch)
+- [Primary Intelligence Sources](#primary-intelligence-sources)
+- [Market Segmentation: Finding the Real Structure](#market-segmentation-finding-the-real-structure)
+- [Win/Loss Analysis](#winloss-analysis)
+- [Competitive Positioning Map: The Output](#competitive-positioning-map-the-output)
+- [Synthesizing Intelligence into Strategy](#synthesizing-intelligence-into-strategy)
+
 ## What This Actually Is
 
 You land on an engagement. Your client says, "We need to understand our competitive landscape." What they mean is: *I'm nervous about what's happening to my business and I don't know who to be nervous about.*

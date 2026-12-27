@@ -4,6 +4,16 @@ The quality of the output is a signal of the quality of the thinking. Client-rea
 
 ---
 
+## Contents
+- [The Universal Standard: Pyramid Principle](#the-universal-standard-pyramid-principle)
+- [1. The Recommendation Deck](#1-the-recommendation-deck)
+- [2. Executive Summary](#2-executive-summary)
+- [3. Business Case](#3-business-case)
+- [4. Working Session Materials](#4-working-session-materials)
+- [5. Progress Update / Interim Communication](#5-progress-update--interim-communication)
+- [6. The Board / Steering Committee Update](#6-the-board--steering-committee-update)
+- [What "Not Client-Ready" Looks Like](#what-not-client-ready-looks-like)
+
 ## The Universal Standard: Pyramid Principle
 
 All consulting outputs — decks, memos, emails, verbal updates — follow the same underlying structure:

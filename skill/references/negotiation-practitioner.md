@@ -2,6 +2,16 @@
 
 You negotiate constantly as a consultant—with clients over scope, with vendors on contract terms, across functional teams for resources, occasionally on commercial or M&A matters. Negotiation isn't a discrete skill you apply once per engagement; it's embedded in how you manage relationships and project economics.
 
+## Contents
+- [The Premise: Not Zero-Sum](#the-premise-not-zero-sum)
+- [BATNA: Your True Negotiating Power](#batna-your-true-negotiating-power)
+- [Negotiating Scope with Clients](#negotiating-scope-with-clients)
+- [Negotiating Vendor Contracts](#negotiating-vendor-contracts)
+- [Anchoring and First Offers](#anchoring-and-first-offers)
+- [Making and Evaluating Tradeoffs](#making-and-evaluating-tradeoffs)
+- [Negotiating Internally](#negotiating-internally)
+- [When to Walk Away](#when-to-walk-away)
+
 ## The Premise: Not Zero-Sum
 
 The most common mistake is treating negotiation as zero-sum—one side wins, one loses. Most consulting negotiations (scope, pricing, vendor terms) have room to create value, not just claim it.

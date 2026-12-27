@@ -4,6 +4,16 @@ You've run the analysis. You have 200 data points, three workstreams of findings
 
 This isn't about making things sound nice. It's about organizing your thinking so the path from problem to solution is inevitable.
 
+## Contents
+- [What Storylining Actually Is](#what-storylining-actually-is)
+- [The Synthesis Step: From 200 Facts to 5 Key Messages](#the-synthesis-step-from-200-facts-to-5-key-messages)
+- [The SCR Structure: Situation, Complication, Resolution](#the-scr-structure-situation-complication-resolution)
+- [Slide Logic: One Message Per Slide](#slide-logic-one-message-per-slide)
+- [Building the Narrative Arc: Sequencing Slides for Inevitability](#building-the-narrative-arc-sequencing-slides-for-inevitability)
+- [Common Storylining Failures and How to Fix Them](#common-storylining-failures-and-how-to-fix-them)
+- [Testing the Story: Before You Build the Full Deck](#testing-the-story-before-you-build-the-full-deck)
+- [The Craft](#the-craft)
+
 ## What Storylining Actually Is
 
 Reporting is listing what you found: "Revenue declined 12%. Customer churn increased 8%. Average order value fell 15%."

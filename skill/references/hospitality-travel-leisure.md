@@ -1,5 +1,15 @@
 # Hospitality, Travel & Leisure: A Principal's Reference
 
+## Contents
+- [1. Hotel Industry: Economics and Operating Metrics](#1-hotel-industry-economics-and-operating-metrics)
+- [2. Hotel Ownership, Management, and Franchise Structures](#2-hotel-ownership-management-and-franchise-structures)
+- [3. Airlines: Business Model and Unit Economics](#3-airlines-business-model-and-unit-economics)
+- [4. Cruise Industry](#4-cruise-industry)
+- [5. Gaming and Casino Economics](#5-gaming-and-casino-economics)
+- [6. Online Travel Agencies and Distribution Economics](#6-online-travel-agencies-and-distribution-economics)
+- [7. Travel Recovery Post-COVID and Structural Shifts](#7-travel-recovery-post-covid-and-structural-shifts)
+- [8. Common Consulting Engagements in Hospitality and Travel](#8-common-consulting-engagements-in-hospitality-and-travel)
+
 ## 1. Hotel Industry: Economics and Operating Metrics
 
 ### Core KPIs and Revenue Metrics

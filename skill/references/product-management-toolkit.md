@@ -4,6 +4,13 @@ Operational toolkit for product cases and PM interview prep: an 8-step teardown 
 
 ---
 
+## Contents
+- [Part A — Product Teardown (8 steps)](#part-a--product-teardown-8-steps)
+- [Part B — PM Frameworks (when to reach for each)](#part-b--pm-frameworks-when-to-reach-for-each)
+- [Part C — Interview Round Patterns (what real processes look like)](#part-c--interview-round-patterns-what-real-processes-look-like)
+- [Part D — Extensions: case types, metric hierarchy, lifecycle metrics, roadmaps](#part-d--extensions-case-types-metric-hierarchy-lifecycle-metrics-roadmaps)
+- [Usage rules for Claude](#usage-rules-for-claude)
+
 ## Part A — Product Teardown (8 steps)
 
 A teardown is an analytical dissection of a product — *what it does, for whom, where it falls short, and what you'd change*. Run it in order; the skill being tested is **prioritisation**, not exhaustive listing.

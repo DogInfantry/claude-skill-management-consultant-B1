@@ -4,6 +4,15 @@ This is how you actually do the quantitative work of consulting. Direct, practic
 
 ---
 
+## Contents
+- [1. The First 30 Minutes with Any Dataset](#1-the-first-30-minutes-with-any-dataset)
+- [2. Core Excel Skills — The 80/20 Tools](#2-core-excel-skills--the-8020-tools)
+- [3. Financial Statement Analysis — What to Read For](#3-financial-statement-analysis--what-to-read-for)
+- [4. Statistical Thinking for Consultants](#4-statistical-thinking-for-consultants)
+- [5. Model Building Discipline](#5-model-building-discipline)
+- [6. Benchmarking Methodology](#6-benchmarking-methodology)
+- [Final Check: Questions to Ask Before Any Analysis Leaves Your Desk](#final-check-questions-to-ask-before-any-analysis-leaves-your-desk)
+
 ## 1. The First 30 Minutes with Any Dataset
 
 When a client hands you data — Excel file, database export, financial report — follow this protocol before you do *any* analysis:

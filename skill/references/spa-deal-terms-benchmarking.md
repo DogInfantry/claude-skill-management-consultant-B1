@@ -8,6 +8,16 @@ A private M&A agreement is, at heart, a **risk-allocation instrument**. Price se
 
 ---
 
+## Contents
+- [1. The Deal-Terms Anatomy — Six Dials That Allocate Risk](#1-the-deal-terms-anatomy--six-dials-that-allocate-risk)
+- [2. Representations & Warranties — Scope and Qualification](#2-representations--warranties--scope-and-qualification)
+- [3. Indemnities and the Limitation Architecture — Where the Money Is](#3-indemnities-and-the-limitation-architecture--where-the-money-is)
+- [4. Warranty & Indemnity (W&I) Insurance — The Market-Reshaper](#4-warranty--indemnity-wi-insurance--the-market-reshaper)
+- [5. Covenants — Conduct Before and After Close](#5-covenants--conduct-before-and-after-close)
+- [6. Price Mechanics — Turning the Headline Number Into Cash](#6-price-mechanics--turning-the-headline-number-into-cash)
+- [7. Governing Law, Dispute Resolution, and Boilerplate That Isn't](#7-governing-law-dispute-resolution-and-boilerplate-that-isnt)
+- [8. The Deal-Terms Prioritisation Grid — Where to Spend Negotiating Capital](#8-the-deal-terms-prioritisation-grid--where-to-spend-negotiating-capital)
+
 ## 1. The Deal-Terms Anatomy — Six Dials That Allocate Risk
 
 Every private acquisition agreement allocates risk through six mechanisms. Master these and you can read any SPA in the world.

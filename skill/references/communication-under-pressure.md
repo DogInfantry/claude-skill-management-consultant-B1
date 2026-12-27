@@ -1,5 +1,15 @@
 # Communication Under Pressure: MBB Consultant Reference
 
+## Contents
+- [1. When a Client Challenges Your Analysis](#1-when-a-client-challenges-your-analysis)
+- [2. Hostile Q&A](#2-hostile-qa)
+- [3. When You Get Something Wrong](#3-when-you-get-something-wrong)
+- [4. Delivering Bad News Executives Don't Want to Hear](#4-delivering-bad-news-executives-dont-want-to-hear)
+- [5. The Room That's Going Sideways](#5-the-room-thats-going-sideways)
+- [6. Managing Your Own Composure](#6-managing-your-own-composure)
+- [7. Saying "I Don't Know" Well](#7-saying-i-dont-know-well)
+- [Final Note](#final-note)
+
 ## 1. When a Client Challenges Your Analysis
 
 A partner says: "I don't buy that number." Your instinct is to defend. Don't.

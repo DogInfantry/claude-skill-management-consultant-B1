@@ -6,6 +6,12 @@ The operating reality: pricing is the single highest-leverage P&L lever availabl
 
 ---
 
+## Contents
+- [The Pricing Diagnostic: Five Diagnostic Lenses](#the-pricing-diagnostic-five-diagnostic-lenses)
+- [The Pricing Architecture Design: Five Design Decisions](#the-pricing-architecture-design-five-design-decisions)
+- [Implementation: The Transition Management Challenge](#implementation-the-transition-management-challenge)
+- [Common Failure Modes](#common-failure-modes)
+
 ## The Pricing Diagnostic: Five Diagnostic Lenses
 
 A pricing engagement begins with diagnosis. Before recommending any change to pricing strategy or architecture, understand the current state across five lenses.

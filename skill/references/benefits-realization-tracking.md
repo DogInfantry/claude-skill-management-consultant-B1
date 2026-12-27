@@ -6,6 +6,15 @@ Benefits realization tracking is the discipline that closes the loop between the
 
 ---
 
+## Contents
+- [Why Benefits Are Lost After Go-Live](#why-benefits-are-lost-after-go-live)
+- [The Three Types of Benefits (and Why Each Needs a Different Tracking Approach)](#the-three-types-of-benefits-and-why-each-needs-a-different-tracking-approach)
+- [Designing the Benefits Register](#designing-the-benefits-register)
+- [The Governance Cadence](#the-governance-cadence)
+- [RAG Status Definitions and Escalation](#rag-status-definitions-and-escalation)
+- [Connecting Benefits to the Business Case: The Benefits Bridge](#connecting-benefits-to-the-business-case-the-benefits-bridge)
+- [Common Failure Modes](#common-failure-modes)
+
 ## Why Benefits Are Lost After Go-Live
 
 The structural reason most transformation programs fail to realize their modeled benefits is not poor execution — it is the absence of a tracking mechanism that connects program outputs to financial outcomes. When the consulting team leaves and the PMO is wound down, three things happen:

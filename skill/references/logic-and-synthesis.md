@@ -2,6 +2,16 @@
 
 You'll spend three years learning two things that look different but are actually the same: how to build logically sound arguments, and how to see the pattern across findings that isn't visible in any single piece of analysis. These separate a good analyst from a consultant.
 
+## Contents
+- [Logic vs. Evidence — Knowing the Difference](#logic-vs-evidence--knowing-the-difference)
+- [Deductive vs. Inductive Reasoning](#deductive-vs-inductive-reasoning)
+- [Necessary vs. Sufficient Conditions](#necessary-vs-sufficient-conditions)
+- [Common Logical Fallacies](#common-logical-fallacies)
+- [Building a Bulletproof Argument](#building-a-bulletproof-argument)
+- [Synthesis — Seeing the Forest](#synthesis--seeing-the-forest)
+- [Framework Creation — When to Build vs. Use](#framework-creation--when-to-build-vs-use)
+- [From Analysis to Insight](#from-analysis-to-insight)
+
 ## Logic vs. Evidence — Knowing the Difference
 
 An argument has two components that operate independently: logic (structure — if A then B) and evidence (support for premises — A is actually true). Weak consulting work has one without the other.

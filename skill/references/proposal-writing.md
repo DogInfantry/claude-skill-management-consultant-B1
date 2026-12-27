@@ -1,5 +1,15 @@
 # Proposal Writing for Management Consultants
 
+## Contents
+- [What a Consulting Proposal Actually Does](#what-a-consulting-proposal-actually-does)
+- [Scoping an Engagement](#scoping-an-engagement)
+- [Proposal Structure](#proposal-structure)
+- [Writing the Proposal](#writing-the-proposal)
+- [The Proposal Conversation](#the-proposal-conversation)
+- [Common Proposal Mistakes](#common-proposal-mistakes)
+- [Setting Up the Engagement for Success](#setting-up-the-engagement-for-success)
+- [The Mindset](#the-mindset)
+
 ## What a Consulting Proposal Actually Does
 
 Your proposal is not a description of work. It's a demonstration of how you think.

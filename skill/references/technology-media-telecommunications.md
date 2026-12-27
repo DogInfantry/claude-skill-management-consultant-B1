@@ -4,6 +4,14 @@ The technology, media, and telecommunications (TMT) sector spans software, hardw
 
 ---
 
+## Contents
+- [Industry Economics](#industry-economics)
+- [Key Metrics & Financial Analysis](#key-metrics--financial-analysis)
+- [Competitive Dynamics](#competitive-dynamics)
+- [Common Consulting Engagements](#common-consulting-engagements)
+- [Frameworks](#frameworks)
+- [Regulatory & Market Considerations](#regulatory--market-considerations)
+
 ## Industry Economics
 
 **TMT economics diverge fundamentally from traditional industries.** The sector is characterized by high fixed costs, low marginal costs, strong scalability, network effects in many subsectors, and rapid disruption cycles. Capital intensity varies dramatically by subsector.
