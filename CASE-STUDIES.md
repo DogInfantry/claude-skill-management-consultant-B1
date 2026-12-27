@@ -368,7 +368,7 @@ This represents a ~15x growth from today — one of the most compelling growth r
 > **Client:** Apollo Hospitals Enterprise Ltd (NSE: APOLLOHOSP, ~₹1.05 L Cr mcap)
 > **Engagement:** APEX-2026-01 | April 2026 | 6 weeks
 > **Methodology:** MBB hypothesis-driven (SCQA → Issue Tree → Recommendation)
-> **Full deliverables:** [case-studies/apollo-hospitals-FY27/](case-studies/apollo-hospitals-FY27/)
+> **Summary page and model:** [case-studies/apollo-hospitals-FY27/](case-studies/apollo-hospitals-FY27/)
 
 **Problem:** Apollo is at peak operating leverage (PAT +35% YoY, 58–71x P/E) but faces a classic capital allocation trilemma heading into FY27: it cannot simultaneously maximise ₹8,300 Cr bed expansion, Apollo 24|7 digital burn, and shareholder returns. The market is paying for execution certainty — any of three failures (capex overrun, 24|7 bleed, HealthCo delay) breaks the multiple.
 
