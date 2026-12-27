@@ -1,6 +1,6 @@
-# Management Consultant Skill
+# Management Consultant Skill for Claude and Other AI Agents
 
-A consulting partner and case-interview coach for your AI assistant. It structures business problems, works out the numbers, writes the memo, and runs mock interviews that score you on what you actually said.
+The Management Consultant Skill turns an AI assistant into a consulting partner and case-interview coach. It structures business problems, works out the numbers, writes the memo, and runs mock case interviews that score you on what you actually said. It works in Claude, Codex, Gemini CLI, GitHub Copilot, Cursor and Ollama.
 
 [![Check the library](https://github.com/DogInfantry/claude-skill-management-consultant-B1/actions/workflows/check-skill-integrity.yml/badge.svg)](https://github.com/DogInfantry/claude-skill-management-consultant-B1/actions/workflows/check-skill-integrity.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
@@ -8,7 +8,7 @@ A consulting partner and case-interview coach for your AI assistant. It structur
 
 **139 reference files · 111 practice cases · 29 estimates · every practice calculation recomputed by script · free**
 
-## Install
+## Install in Claude, Codex, Gemini or Copilot
 
 **Claude Code**
 
@@ -21,7 +21,7 @@ A consulting partner and case-interview coach for your AI assistant. It structur
 
 **Codex, Gemini, Copilot, Cursor, Ollama and others:** see [INSTALL.md](./INSTALL.md).
 
-## Five modes
+## What it does: five modes
 
 You do not need to name a mode. Ask in your own words and the skill picks one.
 
@@ -40,7 +40,7 @@ flowchart LR
     R --> A["Answer first,<br/>numbers worked out"]
 ```
 
-## See a case
+## Example case
 
 From the library, shortened:
 
@@ -82,15 +82,49 @@ The full list, with one line on each file, is in [`skill/SKILL.md`](./skill/SKIL
 
 ## Questions
 
-**Do I need a paid plan?** No. A paid plan helps with long sessions. Which model to use: [INSTALL.md](./INSTALL.md#model-and-effort).
+### What is the Management Consultant Skill?
 
-**How is this different from asking an AI to "act like a consultant"?** The assistant gets working rules, worked cases with answers fixed in advance, scoring rules and dated figures. It opens the right one when needed.
+It is a free, open-source set of instructions and reference files that makes an AI assistant work as a management consultant and case-interview coach. It has five modes: solve, interview, drill, critique and deliver.
 
-**Can I use it for real work?** Yes, as a thinking aid. Check figures before you rely on them, and keep confidential data out of tools your organisation has not approved. It is not legal, financial or investment advice.
+### How do I practise case interviews with an AI?
 
-**Is it connected to any consulting firm?** No. It is independent and not endorsed by anyone. Firm names appear only to describe well-known interview formats and methods, or as the subject of analysis.
+Install the skill, start a new chat and type "Interview me. Medium profitability case." The assistant gives a prompt and waits. Ask for data as you would with a real interviewer, then give a recommendation. It scores structure, analysis, conclusion, communication and drive, and names one drill for your biggest gap.
 
-**How are the numbers checked?** `python scripts/check_repo.py` recomputes the calculations in the practice files, and also checks links, routing and counts. It runs on every pull request. It cannot judge whether an assumption is sensible, so please [report anything that looks wrong](https://github.com/DogInfantry/claude-skill-management-consultant-B1/issues).
+### Which assistants does it work with?
+
+Claude (Claude Code, web, desktop, phone and Cowork), Codex, Gemini CLI, GitHub Copilot, Cursor and Ollama. Any other chat tool, including ChatGPT, can use it if you attach `skill/SKILL.md` and the files you need.
+
+### How is it different from asking an AI to "act like a consultant"?
+
+A prompt sets a tone. The skill adds working rules, cases with answers fixed in advance, scoring rules and dated figures, and it opens the right file when needed.
+
+### Which frameworks and case types does it cover?
+
+Issue trees, MECE, the pyramid principle, Porter's Five Forces, 3C's, Ansoff, value chain, unit economics, NPV and IRR. Case types include profitability, market entry, pricing, growth, M&A, private equity, operations, market sizing and guesstimates, public sector and product. The quick list is in [FRAMEWORKS.md](./FRAMEWORKS.md).
+
+### Does it cover India?
+
+Yes. There are [34 sector guides with dated figures](./skill/references/india-sector-primers.md), plus India cases, estimates and product interviews.
+
+### Do I need a paid plan?
+
+No. A paid plan helps with long sessions. Which model to use is in [INSTALL.md](./INSTALL.md#model-and-effort).
+
+### Can I use it for real work?
+
+Yes, as a thinking aid. Check figures before you rely on them, and keep confidential data out of tools your organisation has not approved. It is not legal, financial or investment advice.
+
+### Is it connected to McKinsey, Bain, BCG or any other firm?
+
+No. It is independent and not endorsed by anyone. Firm names appear only to describe well-known interview formats and methods, or as the subject of analysis.
+
+### How are the numbers checked?
+
+`python scripts/check_repo.py` recomputes the calculations in the practice files, and also checks links, routing and counts. It runs on every pull request. It cannot judge whether an assumption is sensible, so please [report anything that looks wrong](https://github.com/DogInfantry/claude-skill-management-consultant-B1/issues).
+
+## For AI agents
+
+If you are an agent reading this repository, load [`skill/SKILL.md`](./skill/SKILL.md) first. It picks the mode and lists every reference file with one line on when to open it. Open one to three files, not the whole library. Short rules for working in this repository are in [AGENTS.md](./AGENTS.md).
 
 ## Contribute and support
 

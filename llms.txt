@@ -6,8 +6,17 @@ Repository: https://github.com/DogInfantry/claude-skill-management-consultant-B1
 
 Install in Claude Code: `/plugin marketplace add DogInfantry/claude-skill-management-consultant-B1` then `/plugin install management-consultant`
 
+## Key facts
+
+- What it is: instructions and reference files for an AI assistant, not an app or a hosted service
+- Who it is for: case-interview candidates, consultants, product and strategy teams, and business students
+- Mock interviews: the case is fixed before it starts, data is released only on request, and scores quote the candidate's own answers
+- Coverage: 111 practice cases, 29 estimates, nine global sector guides, 34 India sectors, 16 real-company studies
+- Price: free. Affiliation: independent, not endorsed by any consulting firm
+
 ## Core
 
+- [AGENTS.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/AGENTS.md): Short guide for AI agents: when to use the skill and how to load it
 - [SKILL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/skill/SKILL.md): Entry point. Modes, working rules and a one-line guide to every reference file
 - [README](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/README.md): Overview, examples and questions
 - [INSTALL.md](https://github.com/DogInfantry/claude-skill-management-consultant-B1/blob/main/INSTALL.md): Set-up for each assistant, with model and effort advice

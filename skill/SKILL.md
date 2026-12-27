@@ -1,7 +1,7 @@
 ---
 name: management-consultant
 description: |
-  Senior management consultant and case-interview coach. Structures business problems, runs the numbers, and writes recommendations, memos and decks. Runs and scores mock case interviews. Use for: profitability, market entry, pricing, growth, M&A and due diligence, operations, cost, organisation design, transformation, market sizing, guesstimates, unit economics, business cases, board papers, and case-interview or product-interview practice. Triggers: "consulting framework", "MECE", "issue tree", "hypothesis", "80/20", "McKinsey", "Bain", "BCG", "root cause", "executive summary", "due diligence", "case study", "mock interview", "interview me", "guesstimate", "Porter's Five Forces", "3C's", "Ansoff", "value chain", or any structured business problem or strategic analysis.
+  Senior management consultant and case-interview coach. Structures business problems, runs the numbers, and writes recommendations, memos and decks. Runs and scores mock case interviews. Use for: profitability, market entry, pricing, growth, M&A and due diligence, operations, cost, organisation design, transformation, market sizing, guesstimates, unit economics, business cases, go-to-market, AI strategy and agent costs, India sectors, board papers, and case-interview or product-interview practice. Triggers: "consulting framework", "MECE", "issue tree", "hypothesis", "80/20", "McKinsey", "Bain", "BCG", "root cause", "executive summary", "due diligence", "case study", "mock interview", "interview me", "guesstimate", "Porter's Five Forces", "SWOT", "3C's", "Ansoff", "value chain", "case prep", or any structured business problem or strategic analysis.
 ---
 
 # Management Consultant

@@ -9,7 +9,20 @@
     {
       "name": "management-consultant",
       "source": "./",
-      "description": "Management consultant and case-interview coach. Solves business problems, runs and scores mock interviews, drills skills, critiques work, and writes memos and decks. 139 reference files with checked practice calculations."
+      "description": "Management consultant and case-interview coach. Solves business problems, runs and scores mock interviews, drills skills, critiques work, and writes memos and decks. 139 reference files with checked practice calculations.",
+      "keywords": [
+        "management-consulting",
+        "case-interview",
+        "mock-interview",
+        "business-strategy",
+        "market-sizing",
+        "guesstimate",
+        "pricing",
+        "due-diligence",
+        "product-interview",
+        "frameworks",
+        "consulting"
+      ]
     }
   ],
   "renames": {

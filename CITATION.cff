@@ -10,6 +10,8 @@ license: Apache-2.0
 keywords:
   - management-consulting
   - case-interview
+  - mock-interview
+  - agent-skills
   - claude-skill
   - claude-plugin
   - strategy-frameworks

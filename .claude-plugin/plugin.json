@@ -9,5 +9,18 @@
   "homepage": "https://github.com/DogInfantry/claude-skill-management-consultant-B1",
   "repository": "https://github.com/DogInfantry/claude-skill-management-consultant-B1",
   "license": "Apache-2.0",
-  "skills": "./"
+  "skills": "./",
+  "keywords": [
+    "management-consulting",
+    "case-interview",
+    "mock-interview",
+    "business-strategy",
+    "market-sizing",
+    "guesstimate",
+    "pricing",
+    "due-diligence",
+    "product-interview",
+    "frameworks",
+    "consulting"
+  ]
 }
