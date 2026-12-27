@@ -1,6 +1,6 @@
 # Management Consultant Skill
 
-> An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve a business problem, run a mock interview, drill one skill, critique work, and write a memo or deck. 139 reference files and 111 practice cases, with practice calculations recomputed by script. Works with Claude, Codex, Gemini, GitHub Copilot, Cursor and Ollama. Apache 2.0.
+> An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve a business problem, run a mock interview, drill one skill, critique work, and write a memo or deck. 142 reference files and 111 practice cases, with practice calculations recomputed by script. Works with Claude, Codex, Gemini, GitHub Copilot, Cursor and Ollama. Apache 2.0.
 
 Repository: https://github.com/DogInfantry/claude-skill-management-consultant-B1
 
@@ -11,7 +11,7 @@ Install in Claude Code: `/plugin install management-consultant --marketplace Dog
 - What it is: instructions and reference files for an AI assistant, not an app or a hosted service
 - Who it is for: case-interview candidates, consultants, product and strategy teams, and business students
 - Mock interviews: the case is fixed before it starts, data is released only on request, and scores quote the candidate's own answers
-- Coverage: 111 practice cases, 29 estimates, nine global sector guides, 34 India sectors, 16 real-company studies
+- Coverage: 111 practice cases, 29 estimates, twelve global sector guides, 34 India sectors, 16 real-company studies
 - Price: free. Affiliation: independent, not endorsed by any consulting firm
 
 ## Core

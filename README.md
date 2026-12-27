@@ -6,7 +6,7 @@ The Management Consultant Skill turns an AI assistant into a consulting partner 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
 [![Release](https://img.shields.io/github/v/release/DogInfantry/claude-skill-management-consultant-B1)](https://github.com/DogInfantry/claude-skill-management-consultant-B1/releases)
 
-**139 reference files · 111 practice cases · 29 estimates · every practice calculation recomputed by script · free**
+**142 reference files · 111 practice cases · 29 estimates · every practice calculation recomputed by script · free**
 
 ## Install in Claude, Codex, Gemini or Copilot
 
@@ -65,7 +65,7 @@ Every case has the same shape: prompt, data held back, structure, numbers, insig
 | **Operations, organisation and change** | Cost, supply chain, workforce, transformation, risk |
 | **AI** | Choosing uses, business case, law, cost per completed task, limits for agents, working with AI on a project |
 | **Communication and clients** | Storylines, memos, board papers, stakeholders, negotiation, proposals |
-| **Industries** | Nine global sector guides and 34 India sectors with dated figures |
+| **Industries** | Twelve global sector guides and 34 India sectors with dated figures |
 | **Real companies** | 16 studies of deals and governance failures |
 
 The full list, with one line on each file, is in [`skill/SKILL.md`](./skill/SKILL.md#reference-library).

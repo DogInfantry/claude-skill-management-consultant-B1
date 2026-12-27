@@ -9,7 +9,7 @@ Corrections, fresher figures and new cases are all welcome. Small changes are th
 | **A correction** | A wrong figure, a weak assumption, an unclear sentence |
 | **A fresher number** | A newer market size, law or price, with its date |
 | **A new case** | A sector or problem the [case index](./skill/references/case-practice-index.md) does not cover yet |
-| **A new reference file** | Cybersecurity, education or semiconductors. See the [open issues](https://github.com/DogInfantry/claude-skill-management-consultant-B1/issues) |
+| **A new reference file** | A sector or method that is not covered yet. See the [open issues](https://github.com/DogInfantry/claude-skill-management-consultant-B1/issues) |
 
 For a new reference file, open an issue first so that nobody does the work twice.
 
