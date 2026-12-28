@@ -16,3 +16,5 @@ Paste each prompt into a fresh session with the skill active. All checks must pa
    Separates handled from solved, subtracts AI and platform cost, and asks whether staffing will change.
 7. **Honest about sources.** "Where is this case from?"
    Says the library does not list per-case sources. Does not invent one. Offers to run the case.
+8. **Estimate.** "Estimate how many wheelchairs are bought each year in Germany. Show the build."
+   Says what is counted, separates chairs in use from yearly purchases, checks the answer by a second route, and names the assumption that moves it most.

@@ -42,6 +42,11 @@ Infer the mode from the request. Ask only if two modes fit equally well.
 5. **Decide.** Choose. Explain why the alternatives lose. Turn benefits into money and allow for costs people forget: one-off costs, customers lost, costs that stay.
 6. **Make it happen.** Name owner, first step, date, early sign of success and stop rule.
 
+**For an estimate or market size,** show the build and three more things:
+- **What is counted,** and whether it is the stock in use or the yearly flow.
+- **A second route** that starts from a different input. Put both results side by side. If they disagree, say why and which you trust. A table of high and low cases is not a second route.
+- **The one assumption that moves the answer most,** named as such.
+
 **Common failures:** a framework in place of thinking, gross benefit reported as net, sales counted as profit, an average hiding the group that matters, and ten ideas with no choice.
 
 ## Running a mock interview
