@@ -37,7 +37,9 @@ Every estimate follows the same 4 steps. Internalize these so you can do them wi
 
 **4. Sanity check.**
 - Does the answer pass a sniff test?
-- Cross-check with a different decomposition. If you get wildly different numbers, figure out why.
+- Cross-check with a different decomposition that starts from a different input. If you get wildly different numbers, figure out why.
+- Changing your own inputs up and down shows the range. It does not test the answer.
+- Name the one assumption that moves the answer most.
 - Signal your confidence. "Around $200M, probably $150-300M range" is honest. "$47.3M" is probably false precision.
 
 ## Your Toolkit: Mental Models and Anchors
@@ -67,7 +69,7 @@ Carry these numbers in your head. You'll use them constantly.
 - That's roughly 40 billable hours per week, minus admin, learning, bench time
 
 **Physical & Geographic**
-- A football field ≈ 1 acre
+- An American football field ≈ 1.3 acres
 - US land area: ~3.8M square miles; ~60% is non-urban
 - A gallon of gas: ~5-6 lbs
 - A typical car trip: 12,000 miles per year
@@ -103,41 +105,50 @@ These are real questions you'll face. Walk through each one out loud to see your
 
 ### 1. Market for Corporate Travel Management Software in the US
 
-**Clarify:** Annual software spend by US companies on travel management platforms.
+**Clarify:** Yearly software spend by US companies on travel management platforms. All inputs are `[ILLUSTRATIVE]`.
 
-**Decompose:**
-- US corporate employees: 130M households × 60% workforce participation = ~78M; take ~70% in companies large enough to use travel software = ~55M employees
-- Companies with 500+ employees (the real market): US has ~5,000 companies this size
-- Average spend per company: $1-5 per employee per year seems reasonable for a SaaS platform = $2/employee
-- Plus enterprise deals: Top 100 companies might spend $5-10 per employee
+**Route 1, by company:**
 
-**Estimate:**
-- Middle market (5,000 companies × $2/employee × average 2,000 employees): ~$20B
-- Wait, that's too big. Let me recalibrate.
-- Actually: ~2,000 companies buy this category. Average spend: $200K-500K per year.
-- Total: 2,000 × $300K = $600M
+```calc
+Companies with 500 or more staff that buy: 20,000 × 40% = 8,000
+Yearly spend at $75,000 each: 8,000 × 75,000 = 600M
+```
 
-**Sanity check:**
-- That's 600M/25T = 0.0024% of GDP. Seems low but plausible for a vertical software category.
-- Cross-check: There are ~3,000 companies with 1,000+ employees. If 70% buy travel software and spend $300K average, that's 2,100 × $300K = $630M. Close.
-- Answer: ~$500-700M range
+**Route 2, by traveller:**
 
-### 2. Savings from 10% Reduction in Turnover (5,000 employees, $100K avg salary)
+```calc
+Staff in all 20,000 companies who travel for work: 70M × 15% = 10.5M
+Yearly spend at $60 a traveller, averaged over buyers and non-buyers: 10.5M × 60 = 630M
+```
 
-**Clarify:** Annual cost of employee turnover including recruiting, training, lost productivity. What does a 10% reduction save?
+**Compare:** the two routes start from different inputs and land within 5% of each other.
 
-**Decompose:**
-- Cost to replace one employee: recruiting (~$15K), onboarding + training (~$20K), lost productivity in first 6 months (~$40K per person). Total: ~$75K
-- Current turnover: assume 15% annually in corporate environment = 750 people per year
-- 10% reduction in turnover = 75 fewer people leaving per year
+**Moves the answer most:** the share of companies that buy a separate tool. At 25% in place of 40%, Route 1 falls to $375M.
 
-**Estimate:**
-- 75 people × $75K cost to replace = $5.625M per year
+**Answer:** about $600M, probably $400M to $800M.
 
-**Sanity check:**
-- That's 5.6M / (5,000 × 100K) = 11% of total payroll. Reasonable for turnover cost savings.
-- Is 15% turnover realistic? Yes, typical for corporate is 12-18%.
-- Answer: ~$5-6M per year
+### 2. Savings from a 10% Cut in Turnover (5,000 employees, $100K average salary)
+
+**Clarify:** Yearly cost of replacing people: recruiting, training and lost output. "10%" means one leaver in ten, not ten points. Inputs are `[ILLUSTRATIVE]`.
+
+```calc
+Cost to replace one person: 15,000 + 20,000 + 40,000 = 75,000
+Leavers a year at 15%: 5,000 × 15% = 750
+Fewer leavers: 750 × 10% = 75
+Yearly saving: 75 × 75,000 = 5,625,000
+```
+
+**Sanity check:** compare with the salary bill.
+
+```calc
+Saving as a share of salaries: 5,625,000 ÷ (5,000 × 100,000) = 1.1%
+```
+
+Small beside the salary bill, which is right for a modest improvement. Much of it is lost output, not cash, so do not promise it to a finance director as a budget cut.
+
+**Moves the answer most:** lost output per leaver, which is over half the cost and the hardest part to prove.
+
+**Answer:** about $5M to $6M a year, of which roughly half is cash.
 
 ### 3. Coffee Shops in New York City
 
@@ -183,22 +194,28 @@ These are real questions you'll face. Walk through each one out loud to see your
 
 ### 5. Cost to Process One Insurance Claim (200-bed hospital)
 
-**Clarify:** Total cost to hospital to process, verify, and pay one insurance claim (not patient out-of-pocket, not insurance processing).
+**Clarify:** The hospital's own cost to prepare, send and chase one claim. Not the insurer's cost. Inpatient claims only. Inputs are `[ILLUSTRATIVE]`.
 
-**Decompose:**
-- Average claims per hospital per year: 200 beds × 70% occupancy × 8 days average stay × 2 claims per discharge = ~4,480 claims (order of magnitude: ~4,000-5,000)
-- Total claims department cost:
-  - Staff: 20 FTEs at $60K average = $1.2M
-  - Systems + infrastructure: ~$500K
-  - Total: ~$1.7M per year
-- Cost per claim: $1.7M / 4,500 = ~$375 per claim
+```calc
+Patient days a year: 200 × 70% × 365 = 51,100
+Discharges at 5 days each: 51,100 ÷ 5 = 10,220
+Claims at 2 per discharge: 10,220 × 2 = 20,440
+Department cost, 20 staff at $60,000 plus $500,000 of systems: 20 × 60,000 + 500,000 = 1.7M
+Cost per claim: 1.7M ÷ 20,440 ≈ 83
+```
 
-**Estimate:** ~$300-400 per claim
+**Second route, by time:** a clerk spends about an hour and a half on a claim, including chasing refusals.
 
-**Sanity check:**
-- Does it pass intuition? 1-2 days of a claims processor's time at $150K (loaded cost) = ~$600-1,200. Your estimate of $375 assumes batching and automation. Reasonable.
-- Cross-check from insurer side: Insurance companies spend ~$0.50-2.00 per claim to process (they're scaled). Hospital has more manual work. Your $375 is probably high but in the ballpark.
-- Answer: $300-500 per claim
+```calc
+Cost of an hour of staff time: 60,000 ÷ 1,700 = 35.3
+Staff cost per claim: 1.5 × 35.3 = 53
+Systems cost per claim: 500,000 ÷ 20,440 = 24
+Total: 53 + 24 = 77
+```
+
+**Moves the answer most:** claims per discharge. If outpatient claims go through the same team, volume rises and cost per claim falls sharply.
+
+**Answer:** about $80, probably $60 to $110.
 
 ## How to Communicate an Estimate
 
