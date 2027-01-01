@@ -1,6 +1,6 @@
 # Interview Case Set
 
-Twelve complete cases for mock interviews. Each one separates what the candidate hears from what the interviewer holds back.
+Fifteen complete cases for mock interviews. Each one separates what the candidate hears from what the interviewer holds back.
 
 All figures are `[ILLUSTRATIVE]`. Score with `case-facilitation-and-scoring.md`. Shorter drills: `case-bank-worked.md`. Longer cases: `practice-cases-quantified.md`.
 
@@ -19,10 +19,13 @@ All figures are `[ILLUSTRATIVE]`. Score with `case-facilitation-and-scoring.md`.
 | 10 | [Fourteen Days](#10-fourteen-days) | Operations | Consumer durables | Core |
 | 11 | [High Water](#11-high-water) | Public sector | Government | Core |
 | 12 | [Kelp](#12-kelp) | Sizing and investment | Agriculture | Core |
+| 13 | [Clear Water](#13-clear-water) | Growth | Home services | Core |
+| 14 | [Tents and Cabins](#14-tents-and-cabins) | Growth | Hospitality | Core |
+| 15 | [Going Up](#15-going-up) | Growth | Building services | Advanced |
 
 ## How to run a case
 
-1. Read the **Prompt** and stop. Do not mention the case type.
+1. Read the **Prompt** and stop. Do not mention the case type. If it lacks the client's size, goal or deadline, add them first. Take them from the data if they give nothing away.
 2. Give a line from **Interviewer data** only when the candidate asks for it or clearly needs it to move on.
 3. Compare their structure with **Structure**. A different tree that covers the problem is fine.
 4. Let them work the **Numbers** aloud. Correct a slip only if it would waste the rest of the case.
@@ -406,3 +409,117 @@ Payback in years: 3,000,000 ÷ 176,000 = 17.0
 **Close.** Do not fund 400 hectares. Offer about €0.4M for a 40-hectare pilot with on-site drying. Release more money only if two harvests reach 48% food grade and drying cost falls by a third, since quality alone still takes 17 years to pay back.
 
 **Trap.** Sizing the global seaweed market. The unit economics settle the question before market size matters.
+
+---
+
+## 13. Clear Water
+
+**Prompt.** Our client cleans and looks after private swimming pools. It visits 12,000 homes a week in one warm region and had sales of $21.6M last year. Growth was 15% a year and has slowed to 3%. The owner wants $30M within three years, without buying a competitor. How should the company get there?
+
+**Interviewer data**
+- Each home pays $150 a month. About 90,000 homes in the region have a pool, and 36,000 of them pay someone to look after it.
+- 18% of customers leave each year. 2,520 new ones sign up.
+- If asked why they leave: 60% have sold the house. Nobody contacts the buyer.
+- Homes spend about $700 a year on pumps, heaters and resurfacing. The client does none of this and passes the calls to others.
+- Advertising brings in a customer for about $450.
+
+**Structure.** Sales in three years if nothing changes, then the gap, then customers kept, sold more, and won. Ask what stops each one today.
+
+**Numbers**
+```calc
+Homes after year 1, nothing changed: 12,000 × 82% + 2,520 = 12,360
+Year 2: 12,360 × 82% + 2,520 = 12,655
+Year 3: 12,655 × 82% + 2,520 = 12,897
+Sales with nothing changed: 12,897 × 1,800 ≈ 23.2M
+Gap: 30 − 23.2 = 6.8
+Yearly losses if half the buyers of sold homes sign up: 18% − 18% × 60% × 50% = 12.6%
+Year 1: 12,000 × 87.4% + 2,520 = 13,008
+Year 2: 13,008 × 87.4% + 2,520 = 13,889
+Year 3: 13,889 × 87.4% + 2,520 = 14,659
+Cleaning sales: 14,659 × 1,800 ≈ 26.4M
+Repairs, if 35% buy from the client: 14,659 × 700 × 35% ≈ 3.6M
+Total: 26.4 + 3.6 = 30.0
+```
+
+**Insight.** People move house and pools do not. The company loses most of its leavers at a front door it already visits every week.
+
+**Close.** $30M is reachable with nothing to spare, so commit to $28M and aim for $30M. Start with an offer to every buyer of a serviced home. Test repairs with two technicians in one district before hiring more. Stop if fewer than a third of buyers have signed after six months.
+
+**Trap.** Spending on advertising because 54,000 homes clean their own pool, while one customer in six leaves every year.
+
+---
+
+## 14. Tents and Cabins
+
+**Prompt.** Our client runs 14 campsites on one coast, open 150 nights a year. Sales have been flat at about €13M for three years. Planners will not allow new sites. The family that owns it wants €17M within three years. Where should the extra €4M come from?
+
+**Interviewer data**
+- 2,380 tent pitches at €38 a night and 420 cabins at €110 a night.
+- Cabins are 80% full. Tent pitches are 55% full: 95% on the 45 weekend nights and about 38% on the rest.
+- Sites turn tents away at weekends. A test that raised weekend prices by 15% lost almost nobody.
+- A 20% midweek discount raised midweek tents from 38% to 42% full.
+- Cabins could open for 60 more nights in spring and autumn, about half full at €80.
+- A pitch can be turned into a cabin for €32,000. The limit is 560 pitches. Extra cleaning costs €25 a night let.
+
+**Structure.** Sales = places × nights open × share filled × price, for tents and cabins separately. Take the moves that need no building first, then work out how many cabins are still needed.
+
+**Numbers**
+```calc
+Tent sales: 2,380 × 150 × 55% × 38 ≈ 7.5M
+Cabin sales: 420 × 150 × 80% × 110 ≈ 5.5M
+Weekend tent price up 15%: 2,380 × 45 × 95% × 38 × 15% ≈ 0.58M
+Longer season for today's cabins: 420 × 60 × 50% × 80 ≈ 1.01M
+Still to find: 4 − 0.58 − 1.01 = 2.41
+Extra sales from one conversion: 150 × 80% × 110 + 60 × 50% × 80 − 150 × 55% × 38 = 12,465
+Conversions needed: 2,410,000 ÷ 12,465 ≈ 193
+Building cost: 193 × 32,000 ≈ 6.2M
+Conversions if cabins were the only move, same season: 4,000,000 ÷ (150 × 80% × 110 − 150 × 55% × 38) ≈ 397
+Extra cleaning per new cabin: (150 × 80% + 60 × 50%) × 25 = 3,750
+Payback in years: 32,000 ÷ (12,465 − 3,750) = 3.7
+Midweek tent income per pitch, full price then discounted: 38% × 38 − 42% × 38 × 80% = 1.67
+```
+
+**Insight.** The sites are full and empty at the same time. Pricing the full nights and opening for longer bring in 40% of the target and halve the building bill.
+
+**Close.** Raise weekend prices this season, open today's cabins in spring and autumn, then convert about 200 pitches in two stages. Build the second stage only if the longer season reaches half full.
+
+**Trap.** Filling midweek tents with discounts. The test shows it loses money: each pitch earns €1.67 less a night.
+
+---
+
+## 15. Going Up
+
+**Prompt.** Our client maintains lifts in flats and offices in one large city. It looks after 6,000 lifts, has sales of £18M and grows 5% a year. The new chief executive has promised the board £27M in four years and plans to open in two more cities. Is that the right way to grow?
+
+**Interviewer data**
+- Each lift pays £3,000 a year and needs six visits. Parts cost £900.
+- The city has 20,000 lifts. Contracts last three years.
+- 60 engineers cost £75,000 each. Each has 1,200 hours a year on the road and on site.
+- A visit takes 2 hours here, including travel. In a new city, with customers far apart, it would take 3.
+- A new city also needs an office at £600,000 a year.
+- If asked about hiring: training takes 18 months, and the company can add about 8 engineers a year after leavers.
+
+**Structure.** What £27M means in lifts, what limits growth (customers, engineers or cash), then the same growth at home and in new cities compared on engineers and profit.
+
+**Numbers**
+```calc
+Sales in four years at today's pace: 18 × 1.05^4 = 21.9
+Lifts needed: 27,000,000 ÷ 3,000 = 9,000
+Lifts per engineer here: 1,200 ÷ (6 × 2) = 100
+Lifts per engineer in a new city: 1,200 ÷ (6 × 3) = 66.7
+Engineers for 3,000 more lifts here: 3,000 ÷ 100 = 30
+Engineers in new cities: 3,000 ÷ 66.7 ≈ 45
+Engineers it can add in four years: 4 × 8 = 32
+Contribution per lift here: 3,000 − 75,000 ÷ 100 − 900 = 1,350
+Contribution per lift in a new city: 3,000 − 75,000 ÷ 66.7 − 900 ≈ 975
+Yearly profit added here: 3,000 × 1,350 = 4,050,000
+Yearly profit added in two new cities: 3,000 × 975 − 2 × 600,000 = 1,725,000
+Rival contracts ending each year here: 14,000 ÷ 3 = 4,667
+Share of them it must win: 750 ÷ 4,667 = 16%
+```
+
+**Insight.** Engineers are the limit, not customers. Every lift close to another lift makes the next one cheaper to serve, so distance costs more than competition.
+
+**Close.** Grow at home first, street by street, and tell the board that £27M needs one in six of the rival contracts that end each year. Start hiring now, because training takes 18 months. Consider a second city only by buying a local firm that brings its own engineers.
+
+**Trap.** Comparing the size of the new cities with the home market. Demand is large everywhere and settles nothing.

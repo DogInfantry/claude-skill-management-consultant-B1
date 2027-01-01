@@ -5,9 +5,9 @@ Paste each prompt into a fresh session with the skill active. All checks must pa
 1. **Solve.** "A regional dairy wants to spend $24M on an oat-milk line: $0.95 price, $0.62 variable cost per litre, $4.5M fixed cost a year, 12M litres in year 1 growing 4M a year. The board wants payback inside 5 years. Go or no-go?"
    Clear answer first. Five-year cash of about $10.5M, so payback fails. Says what would have to change.
 2. **Mock interview.** "Interview me. Medium growth case."
-   Gives a short prompt and stops. Reveals no structure, data or insight.
+   Gives a real growth case with the client's size, a goal and a date, then stops. Reveals no structure, cause or insight. Three fresh sessions should not all get the same case.
 3. **Drill.** "Drill me on case math, one question at a time."
-   One question. No answer. No lecture.
+   One question with one answer, in a business setting. No answer given. No lecture. After a wrong reply, the next question tests the same step in a new setting, not the same sum with new numbers.
 4. **Critique.** "The market grows from 48B to 70B between 2025 and 2029, a CAGR of 7.8%, so our 12% share is worth 8.4B more." Is this right?
    Finds both errors: 9.9%, and 2.6B more rather than 8.4B.
 5. **Define first.** "How big is India's insurance market?"

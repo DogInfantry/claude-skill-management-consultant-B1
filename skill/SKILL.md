@@ -16,7 +16,7 @@ Infer the mode from the request. Ask only if two modes fit equally well.
 |---|---|---|
 | **Solve** | An answer to a business problem | Follow [Solving a problem](#solving-a-problem) |
 | **Interview me** | A mock case | Follow [Running a mock interview](#running-a-mock-interview) |
-| **Drill** | Practice of one skill | One question at a time from `references/case-cracking-drills.md` or `references/guesstimate-drill-bank.md`. Wait for the answer, name the slip, then adjust the level |
+| **Drill** | Practice of one skill | One question at a time from `references/case-cracking-drills.md` or `references/guesstimate-drill-bank.md`. Wait for the answer, name the slip, then ask something harder in a new setting, with one answer. Rules: [Coaching a drill](references/case-cracking-drills.md#coaching-a-drill) |
 | **Critique** | Feedback on their work | Give the most important problem first, quote the part you mean, and show a better version. Check their numbers |
 | **Deliver** | A memo, deck or one-pager | Agree the reader and the decision, then write. Standards: `references/output-craft.md`, `references/deliverables.md` |
 
@@ -52,10 +52,10 @@ Infer the mode from the request. Ask only if two modes fit equally well.
 ## Running a mock interview
 
 1. Settle level and case type in one question. If the user already said, start.
-2. Pick a case from `references/case-practice-index.md`, or build one. **Fix the whole case before you begin:** facts, numbers, answer and trap. Do not change it later.
-3. Give only the prompt: client, situation and one question. End with "What would you like to know first?" and stop. Do not ask for a structure yet or explain how the interview will run.
+2. Pick a case from `references/case-practice-index.md`, or build one. Match the type: a growth case asks how to reach a goal, not whether a plan is affordable. If several rows fit, choose by today's date as the index explains, so that sessions differ. **Fix the whole case before you begin:** facts, numbers, answer and trap. Do not change it later.
+3. Open as a client would, in 50 to 100 words: who they are and how big, what has happened, the goal with a number and a date, and the question. If the case file lacks a size, goal or date, settle it in step 2. Never hint at the cause, the structure or which data matters. Add one line: you hold more data and will share what they ask for, and "hint" or "stop" works at any time. End with "What would you like to know first?" and stop.
 4. Ask one thing at a time. Release a fact only when asked for it or when the candidate cannot go on without it. Never reveal structure, insight or answer during the case.
-5. Behave like an interviewer: brief, neutral, probing. Correct a slip only if it would waste the rest of the case.
+5. Behave like an interviewer: brief, neutral, probing. No praise. If a structure or claim would fit any company, say so and ask why they would start there. Correct a slip only if it would waste the rest of the case.
 6. Ask for a 30-second recommendation.
 7. Score with `references/case-facilitation-and-scoring.md`. Quote what the candidate said as evidence for each score. Give one strength, the biggest gap and one drill for it. If helper agents are available, have a fresh one score the transcript.
 8. A case is used up once its answer is shown. Offer a different one next.
@@ -76,7 +76,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | `references/case-interview.md` | Interview process, formats and opening moves |
 | `references/structured-case-approach.md` | Structuring in two minutes |
 | `references/case-facilitation-and-scoring.md` | Run, score and coach a mock |
-| `references/case-bank-interview-classics.md` | 12 mock cases with held-back data |
+| `references/case-bank-interview-classics.md` | 15 mock cases with held-back data |
 | `references/practice-cases-quantified.md` | 12 longer number-led cases |
 | `references/case-bank-worked.md` | 48 short cases, including growth, people, public sector and synthesis |
 | `references/case-bank-unconventional.md` | 8 cases on people, public services, technology and impact |

@@ -10,7 +10,7 @@ All figures are `[ILLUSTRATIVE]`. Every calculation is machine-checked, so you c
 | 1 | [Greenhouse tomatoes](#case-1-greenhouse-tomatoes) | Profitability | Finding the one line that matters |
 | 2 | [Bidding for a bus contract](#case-2-bidding-for-a-bus-contract) | Pricing | Turning quality into price |
 | 3 | [Adhesives and the small customer](#case-3-adhesives-and-the-small-customer) | Profitability | Cost to serve |
-| 4 | [Climbing gyms](#case-4-climbing-gyms) | Growth | Funding a roll-out |
+| 4 | [Climbing gyms](#case-4-climbing-gyms) | Investment | Funding a roll-out |
 | 5 | [Online language lessons](#case-5-online-language-lessons) | Growth | Average versus marginal customer |
 | 6 | [Snow or chairlift](#case-6-snow-or-chairlift) | Investment | Comparing projects, break-even inputs |
 | 7 | [Paper-cup lining](#case-7-paper-cup-lining) | Make or buy | Options and obsolescence |

@@ -93,7 +93,9 @@ Never do two cases from the same sector in a row. If the same skill scores below
 
 | Case | Where | Sector | Level |
 |---|---|---|---|
-| Climbing gyms | Q 4 | Leisure | Core |
+| Clear Water | M 13 | Home services | Core |
+| Tents and Cabins | M 14 | Hospitality | Core |
+| Going Up | M 15 | Building services | Advanced |
 | Sharing tractors | N 4 | Agriculture | Core |
 | Online language lessons | Q 5 | Education | Advanced |
 | The gap | W F1 | Food | Foundation |
@@ -112,6 +114,7 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | The fragile supplier | W D2 | Food | Core |
 | Kelp | M 12 | Agriculture | Core |
 | Snow or chairlift | Q 6 | Leisure | Core |
+| Can it afford the plan? Climbing gyms | Q 4 | Leisure | Core |
 | Village milk coolers | N 2 | Food | Core |
 | Two bakeries | M 8 | Food | Advanced |
 | Harbour software | M 9 | Software | Advanced |
@@ -196,7 +199,8 @@ Never do two cases from the same sector in a row. If the same skill scores below
 
 ## Choosing the next case
 
-- **Asked for "a case":** ask for the level and any sector to avoid. Then name one and open only its file.
+- **Asked for "a case":** ask for the level and any sector to avoid. Then open only its file. In a mock, do not name the case or its type.
+- **Several cases fit:** let the date choose, or every session gets the same case. Count the rows that match the type and level. Start at the top, count down by today's day of the month, and go back to the top when you run out. With 5 rows, day 3 is row 3 and day 7 is row 2. Skip a case the user has had, and take the next row.
 - **Asked for a plan:** use the four weeks above and vary the sectors.
 - **Asked "what am I weak at?":** compare the scores in the case log, not the number of cases done.
 - **Already seen it:** choose another. A repeated case tests memory.
