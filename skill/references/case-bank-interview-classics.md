@@ -25,7 +25,7 @@ All figures are `[ILLUSTRATIVE]`. Score with `case-facilitation-and-scoring.md`.
 
 ## How to run a case
 
-1. Read the **Prompt** and stop. Do not mention the case type. If it lacks the client's size, goal or deadline, add them first. Take them from the data if they give nothing away.
+1. Read the **Prompt** and stop. Do not mention the case type. It already gives the client's size, goal and deadline.
 2. Give a line from **Interviewer data** only when the candidate asks for it or clearly needs it to move on.
 3. Compare their structure with **Structure**. A different tree that covers the problem is fine.
 4. Let them work the **Numbers** aloud. Correct a slip only if it would waste the rest of the case.
@@ -36,7 +36,7 @@ All figures are `[ILLUSTRATIVE]`. Score with `case-facilitation-and-scoring.md`.
 
 ## 1. Night Ferry
 
-**Prompt.** Our client runs one overnight ferry between two ports, 350 crossings a year. Yearly profit has dropped by about €1.8M in two years, although cabins are fuller than ever. The owner wants to know why and what to do.
+**Prompt.** Our client owns one overnight ferry between two ports. It makes 350 crossings a year and has sales of about €15M. Yearly profit has dropped by about €1.8M in two years, although the passenger cabins are fuller than ever. The family that owns it wants that money back within a year and will not buy a second ship. What has gone wrong, and what should they do?
 
 **Interviewer data**
 - Cabins: 200. Occupancy 82% then, 84% now. Revenue per cabin €165 then, €168 now.
@@ -55,11 +55,13 @@ Freight now: 1,800 × 61% × €14 = €15,372
 Freight change: €15,372 − €19,656 = −€4,284
 Net change per crossing: 1,164 − 4,284 − 2,000 = −5,120
 Per year: −5,120 × 350 = −1,792,000
+Sales now: (28,224 + 15,372) × 350 ≈ 15.3M
+Won back by the earlier sailing: (4,284 − 1,000) × 350 = 1,149,400
 ```
 
 **Insight.** The visible business improved while the invisible one left. Hauliers need to arrive before morning delivery slots, and the later sailing misses them.
 
-**Close.** Move departure back to around 20:30. Even if cabins lose 3 points of occupancy, that costs about €1,000 a crossing against up to €4,284 of freight. Test with the five largest hauliers before changing the timetable.
+**Close.** Move departure back to around 20:30. Even if cabins lose 3 points of occupancy, that costs about €1,000 a crossing against up to €4,284 of freight. That wins back about €1.1M of the €1.8M. Most of the rest is fuel, so tell the family early. Test with the five largest hauliers before changing the timetable.
 
 **Trap.** Building a passenger marketing plan because the prompt talks about cabins. Fuel is a real cost but explains less than a third of the gross decline.
 
@@ -67,12 +69,13 @@ Per year: −5,120 × 350 = −1,792,000
 
 ## 2. Full but Poorer
 
-**Prompt.** A cold-storage operator has filled its warehouse to 88%, up from 80%. Revenue has fallen. The chief executive thinks the finance team has made a mistake. Have they?
+**Prompt.** Our client runs one large cold-storage warehouse for food companies, with sales of about $8.5M a year. Yearly profit has fallen from about $1.7M to $0.3M in twelve months. Over the same period the building has gone from 80% to 88% full. The chief executive suspects a mistake in the accounts and wants profit back above $1.5M within a year. What is going on, and what should they do?
 
 **Interviewer data**
 - 40,000 pallet positions.
 - Storage fee $3.60 per pallet per week. Handling fee $9.50 per pallet, charged once and covering in and out.
 - Average stay was 4 weeks. It is now 9.
+- Running costs are $8.2M a year, the same as before. Fees have not changed.
 - If asked who the new customers are: importers holding safety stock.
 
 **Structure.** Revenue = storage (pallets in house × weekly fee) + handling (pallets passing through × fee). Pallets passing through = pallets in house ÷ weeks of stay.
@@ -86,27 +89,29 @@ Storage now: 40,000 × 88% × $3.60 = $126,720
 Handling now: 35,200 ÷ 9 × $9.50 ≈ $37,156
 Weekly total now: 126,720 + 37,156 = 163,876
 Yearly change: (163,876 − 191,200) × 52 ≈ −1.42M
+Profit then: 191,200 × 52 − 8.2M = 1,742,400
+Profit now: 163,876 × 52 − 8.2M = 321,552
 Average fee that restores revenue: (191,200 − 37,156) ÷ 35,200 ≈ $4.38
 Fee after week four that gives this average over nine weeks: 3.60 + (4.38 − 3.60) × 9 ÷ 5 ≈ $5.00
 ```
 
-**Insight.** Finance is right. The building earns from movement as well as space. Occupancy went up because pallets stopped moving.
+**Insight.** The accounts are right. The building earns from movement as well as space. Occupancy went up because pallets stopped moving.
 
 **Close.** Add a long-stay rate of about $5.00 a week after week four. Set a target for turns as well as occupancy. Put slow pallets on the high, hard-to-reach racks.
 
-**Trap.** Celebrating occupancy. Another is proposing more sales effort for a site that is almost full.
+**Trap.** Hunting for higher costs. Costs have not moved and sales have. Another is proposing more sales effort for a site that is almost full.
 
 ---
 
 ## 3. One More Town
 
-**Prompt.** A company rents and washes workwear for small businesses. Sales have grown 15% in two years, and its margin has almost vanished. What is happening?
+**Prompt.** Our client rents and washes workwear for small businesses such as garages and restaurants. Sales have grown 15% in two years, to about $25M. Two years ago it kept about ten cents of every dollar of sales as profit. Now it only breaks even. The founder wants the old margin back within 18 months. What has happened, and what should they do?
 
 **Interviewer data**
 - Revenue per stop $38. Laundry and garment cost per stop $12.
 - A van and driver cost $1,150 a day.
 - Stops per van per day: 52 two years ago, 44 now.
-- 60 vans, 250 days a year.
+- 44 vans two years ago, 60 now. 250 days a year.
 - If asked where growth came from: customers in new towns.
 
 **Structure.** Margin per van-day = stops × (revenue − laundry cost) − van cost. Check price, laundry cost and stops in turn.
@@ -118,6 +123,9 @@ Van-day then: 52 × $26 − $1,150 = $202
 Van-day now: 44 × $26 − $1,150 = −$6
 Break-even stops: 1,150 ÷ 26 = 44.2
 Yearly effect: 60 × 250 × (202 + 6) = 3,120,000
+Sales then: 44 × 250 × 52 × $38 = $21,736,000
+Sales now: 60 × 250 × 44 × $38 = $25,080,000
+Margin then: 202 ÷ (52 × 38) = 10.2%
 ```
 
 **Insight.** Each new customer looks profitable at $26. The van that visits them is not. The unit of profit is the route, not the customer.
@@ -130,7 +138,7 @@ Yearly effect: 60 × 250 × (202 + 6) = 3,120,000
 
 ## 4. Quiet Walls
 
-**Prompt.** A Portuguese maker of cork flooring wants to sell acoustic wall panels for offices. Should it, and how?
+**Prompt.** Our client makes cork flooring in Portugal. Sales are about €60M a year and have been flat for three years. Its engineers have found a way to make acoustic wall panels for offices from the same cork. The board has set aside up to €5M and wants at least €2M of extra yearly profit by the third year. Should the company enter this market, and if so, how?
 
 **Interviewer data**
 - Office acoustic panels in its target countries: €420M a year, growing 8%.
@@ -161,7 +169,7 @@ Break-even share of the segment: 2.1 ÷ (185.15 × 38%) ≈ 3%
 
 ## 5. Vet on Wheels
 
-**Prompt.** A group of 30 veterinary clinics wants to launch vans that visit pets at home. Is it a good idea?
+**Prompt.** Our client owns 30 veterinary clinics in one region, with sales of about $45M. Pet owners keep asking for home visits. The operations director proposes ten vans, each with a vet and a nurse, starting next spring. The owners will agree only if the service earns money within two years. Should they go ahead, and on what terms?
 
 **Interviewer data**
 - A van costs $140,000 and lasts 5 years. A vet and nurse cost $165,000 a year. Running costs are $30,000.
@@ -192,7 +200,7 @@ At 9 visits and 20% from clinics: 9 × 240 × 136.5 − 223,000 − 9 × 240 × 
 
 ## 6. Gallery in Your Ear
 
-**Prompt.** A museum rents audio guides for $6. Few visitors take one. The director is choosing between a paid app and including the guide in the ticket. Which?
+**Prompt.** Our client is a museum with 900,000 visitors a year and a $16 ticket. It rents audio guides at the desk for $6, and fewer than one visitor in ten takes one. The devices are wearing out and must be replaced before next summer. The director can offer a paid phone app, or put the guide into every ticket. The new service must earn more than today's. Which should they choose?
 
 **Interviewer data**
 - 900,000 visitors a year. Ticket $16.
@@ -222,12 +230,13 @@ Visitor loss at which both tie: (675,000 − 90,000 − 323,100) ÷ (675,000 + 1
 
 ## 7. Pallets That Linger
 
-**Prompt.** A firm rents wooden pallets to manufacturers at $5.50 a trip. Trips are steady but profit is falling, and it keeps having to buy more pallets. How should it change its pricing?
+**Prompt.** Our client rents wooden pallets to manufacturers, who ship goods on them to shops. It charges $5.50 a trip and handles about 7.6 million trips a year, so sales are about $42M. Trips and price have been steady for three years. Yearly profit has still slipped from about $12M to $8.5M, and the company keeps having to buy more pallets. The chief executive wants to be back at $12M within two years. How should it change its pricing?
 
 **Interviewer data**
 - A pallet used to return in 30 days. It now takes 48.
 - Collection and handling cost $3.20 a trip. Owning a pallet costs $9 a year.
 - The spread is wide: some customers return in 20 days, others in 75.
+- It owns 1 million pallets. It needed about 620,000 when they came back in 30 days.
 
 **Structure.** Profit per pallet per year = trips per year × (price − handling) − ownership cost. Then ask what drives trips per year, and who controls it.
 
@@ -237,10 +246,14 @@ Trips per year then: 365 ÷ 30 = 12.2
 Trips per year now: 365 ÷ 48 = 7.6
 Profit per pallet then: 12.2 × ($5.50 − $3.20) − $9 = $19.06
 Profit per pallet now: 7.6 × ($5.50 − $3.20) − $9 = $8.48
+Pallets needed then: 7,600,000 ÷ 12.2 ≈ 623,000
+Yearly profit then: 623,000 × 19.06 ≈ 11.9M
+Yearly profit now: 1,000,000 × 8.48 ≈ 8.5M
 New price, 20-day customer: 3.90 + 20 × 0.045 = 4.80
 New price, 48-day customer: 3.90 + 48 × 0.045 = 6.06
 New price, 75-day customer: 3.90 + 75 × 0.045 = 7.275
 Profit per pallet at 48 days: 7.6 × ($6.06 − $3.20) − $9 ≈ $12.74
+Yearly profit at the new price: 1,000,000 × 12.74 ≈ 12.7M
 ```
 
 **Insight.** The client sells time but charges for trips. Slow customers get weeks of free use, paid for by fast ones.
@@ -253,7 +266,7 @@ Profit per pallet at 48 days: 7.6 × ($6.06 − $3.20) − $9 ≈ $12.74
 
 ## 8. Two Bakeries
 
-**Prompt.** An industrial bread maker can buy a smaller rival for €66M. The board likes the savings from closing one plant. Should it buy?
+**Prompt.** Our client bakes bread for supermarkets, with sales of about €140M. A smaller rival with two plants and sales of €80M is for sale at €66M. The board likes the savings from closing one of the rival's plants. It wants a yearly cash return of 11% before tax, and the seller wants an answer in six weeks. Should our client buy, and at what price?
 
 **Interviewer data**
 - Target: revenue €80M, EBITDA €6M, maintenance capex €2M across both plants after closure.
@@ -285,7 +298,7 @@ Client plant use after closure: (85 + 28) ÷ 120 = 94%
 
 ## 9. Harbour Software
 
-**Prompt.** A private equity fund can buy a company that sells booking software to marinas, for $60M. Revenue grows 22% a year. The fund needs a 25% yearly return over four years. Invest?
+**Prompt.** Our client is a private equity fund. It can buy a company that sells booking software to marinas, with $12M of yearly recurring revenue. Revenue grows 22% a year, and the managers expect that to continue for the next four years. The seller wants $60M and expects bids by the end of the month. The fund needs a 25% yearly return and would sell after four years. Should it invest, and at what price?
 
 **Interviewer data**
 - Recurring revenue $12M from 1,900 marinas. There are about 9,000 marinas large enough to buy.
@@ -317,7 +330,7 @@ Price for a 25% return: 119.7 ÷ 1.25^4 ≈ 49
 
 ## 10. Fourteen Days
 
-**Prompt.** A power-tool maker promises repairs in 5 days and takes 14. The service manager has asked for ten more technicians. Do you agree?
+**Prompt.** Our client makes power tools and repairs about 210 a day in one central workshop. It promises customers five days. Repairs now take 14, and complaints have doubled in a year. The service manager has asked for ten more technicians on top of today's 30. The chief executive wants to keep the five-day promise within six months. Should they approve the hires, or do something else?
 
 **Interviewer data**
 - 210 tools arrive a day. 30 technicians each repair 8 a day.
@@ -352,7 +365,7 @@ Days per repair: 869.4 ÷ 210 = 4.14
 
 ## 11. High Water
 
-**Prompt.** A regional government can spend about $1.6M a year on protecting homes from floods. It is choosing between text-message warnings for everyone and flood doors for a few. Which is better value?
+**Prompt.** Our client is a regional government. About 120,000 homes in its area are at risk of flooding. It can spend about $1.6M a year on protecting them, and the minister must announce a plan within three months. One option is text-message warnings for every home at risk. The other is flood doors for about 5,000 homes. The minister wants the plan that prevents the most damage for the money. Which should it be?
 
 **Interviewer data**
 - 120,000 homes at risk. A 2% chance of flooding a year on average. Average damage $24,000.
@@ -382,7 +395,7 @@ Extra from raising action to 55%: 57,600,000 × 70% × 15% × 18% ≈ 1,089,000
 
 ## 12. Kelp
 
-**Prompt.** An investor wants to put €3M into a 400-hectare kelp farm. Dried kelp sells to food and animal-feed makers. Would you invest?
+**Prompt.** Our client is a private investor. A group of fishermen asks for €3M to start a 400-hectare kelp farm. They expect to sell about 720 tonnes of dried kelp a year to makers of food and animal feed. The investor wants the money back within eight years and must answer within two months. Should they invest, and on what terms?
 
 **Interviewer data**
 - Yield 15 tonnes of wet kelp per hectare. Drying leaves 12% of the weight.

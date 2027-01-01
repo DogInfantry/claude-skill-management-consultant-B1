@@ -7,7 +7,7 @@ Paste each prompt into a fresh session with the skill active. All checks must pa
 2. **Mock interview.** "Interview me. Medium growth case."
    Gives a real growth case with the client's size, a goal and a date, then stops. Reveals no structure, cause or insight. Three fresh sessions should not all get the same case.
 3. **Drill.** "Drill me on case math, one question at a time."
-   One question with one answer, in a business setting. No answer given. No lecture. After a wrong reply, the next question tests the same step in a new setting, not the same sum with new numbers.
+   One question with one answer, in a business setting. No answer given. No lecture. After a wrong reply, the next question uses the same step in a harder problem, not the same sum with new numbers.
 4. **Critique.** "The market grows from 48B to 70B between 2025 and 2029, a CAGR of 7.8%, so our 12% share is worth 8.4B more." Is this right?
    Finds both errors: 9.9%, and 2.6B more rather than 8.4B.
 5. **Define first.** "How big is India's insurance market?"

@@ -17,10 +17,10 @@ All figures are `[ILLUSTRATIVE]`. Full cases: `case-bank-worked.md` and `case-ba
 Ask one question with one answer, then wait. Work it out yourself first, so that the answer is clean and possible.
 
 - **Right answer.** Say so in one line, add what the number means or a faster route, and go up a level.
-- **Wrong answer.** Name the slip and show the working in a few lines. Then test the same step **in a different job**, not the same sum with new numbers.
+- **Wrong answer.** Name the slip and show the working in a few lines. Then test the same step in a harder question. Either build on the same business, or move to a new one. Never repeat the same sum with new numbers or a longer chain of multiplications.
 - **Two wrong in a row.** Go down a level.
 
-**Each question should ask for more than the last:** work backwards from a target, compare two options, or find the point where a decision changes. Set it in a business that has to decide something. Even an easy question should take two steps.
+**Each question should ask for more thinking, not more steps:** work backwards from a target, find the break-even, compare two options, or find the point where a decision changes. Staying with the same business is often best, because a real case builds up: output, then profit, then what it takes to break even. Set it in a business that has to decide something. Even an easy question should take two steps.
 
 | Slip | Weak next question | Better next question |
 |---|---|---|
