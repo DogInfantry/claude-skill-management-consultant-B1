@@ -231,15 +231,51 @@ Monthly rent that breaks even: 1,000 + 13.2L ÷ 400 ÷ 12 = 1,275
 **Trap.** Counting all 2,000 workers' turnover as savings from 400 beds.
 
 ### 10. Credit for corner shops
-**Prompt.** A lender gives corner shops 14-day loans of ₹25,000 to buy stock. It charges 1.1%. Volumes are huge and profits are tiny. What matters most?
-**Data.** Money costs 11% a year. Each loan costs ₹35 to handle. 0.5% of money lent is never repaid.
+**Prompt.** A lender gives corner shops 14-day loans of ₹25,000 to buy stock. It makes 40 lakh loans a year, about ₹10,000 crore in total, charges 1.1% a loan and earned only ₹3.8 crore last year. The board wants ₹14 crore in the second year from now. The sales head plans to double the number of loans. What should the lender do?
+
+**Data.** Money costs 11% a year. Each loan costs ₹35 to handle. There are almost no fixed costs.
+
+| Shop's order history with its distributor | Loans a year | Lent and never repaid |
+|---|---|---|
+| Over 12 months (established) | 20 lakh | 0.2% |
+| 3 to 12 months (middle) | 12 lakh | 0.5% |
+| Under 3 months (new) | 8 lakh | 1.25% |
+
+- **Where new customers come from.** Doubling would come mostly from new shops.
+- **Turnover.** A quarter of established loans go each year as shops close or switch. New shops that repay well replace them. Assume the middle group stays at 12 lakh.
+- **Order data.** 60% of new loans go to shops whose distributor will share daily orders. Their loss rate is 0.8%. They would supply 4 lakh established loans a year.
+- **Smaller first loan.** New shops started at ₹10,000 had the same loss rate and became established just as often.
+- **Price test.** At 1.2%, 10% of middle shops left. Losses did not change. At 1.25%, a fifth of established shops left.
+- **Bank line.** ₹500 crore today. Loans outstanding rise by 25% above average for two months around the festivals.
+
+**Structure.** Profit per loan by group. What new shops are worth later, not only today. Then the mix in two years, and whether the bank line can carry it.
 ```calc
-Fee: 25,000 × 1.1% = 275
-Cost of money: 25,000 × 11% × 14 ÷ 365 ≈ 105.5
-Loss: 25,000 × 0.5% = 125
-Profit per loan: 275 − 105.5 − 125 − 35 = 9.5
-Loss rate at which profit is zero: (275 − 105.5 − 35) ÷ 25,000 = 0.538%
-Profit per loan if losses fall to 0.3%: 275 − 105.5 − 75 − 35 = 59.5
+Profit before losses, per loan: 25,000 × 1.1% − 25,000 × 11% × 14 ÷ 365 − 35 = 134.5
+Established, per loan: 134.5 − 25,000 × 0.2% = 84.5
+Middle, per loan: 134.5 − 25,000 × 0.5% = 9.5
+New, per loan: 134.5 − 25,000 × 1.25% = −178
+Profit today, ₹ crore: (20 × 84.5 + 12 × 9.5 − 8 × 178) ÷ 100 = 3.8
+Established loans in two years if new lending stops, lakh: 20 × 75% × 75% = 11.25
+Profit then, ₹ crore: (11.25 × 84.5 + 12 × 9.5) ÷ 100 = 10.6
+Loans to new shops with order data, lakh: 8 × 60% = 4.8
+Profit per ₹10,000 first loan: 110 − 42.2 − 35 − 80 = −47.2
+Established loans in two years, lakh: (20 × 75% + 4) × 75% + 4 = 18.25
+Profit in two years, ₹ crore: (18.25 × 84.5 + 12 × 9.5 − 4.8 × 47.2) ÷ 100 = 14.3
+Middle group at 1.2%, per loan: 9.5 + 25 = 34.5
+Extra from that, ₹ crore: (12 × 90% × 34.5 − 12 × 9.5) ÷ 100 = 2.6
 ```
-**Answer.** Losses. A rise of four hundredths of a point wipes out the profit, and a fall to 0.3% multiplies it sixfold. Use distributors' order history to decide who gets credit, and grow only as fast as repayment data allows.
-**Trap.** Growing volume to "spread fixed costs". There are almost none to spread, and faster growth hides losses until it stops.
+**Bring out before the close.** What happens to established shops if new lending stops? If they propose stopping it, ask where next year's good customers come from.
+
+**Late change.** After their first plan, say: "The bank is cutting our line to ₹330 crore."
+```calc
+Average outstanding, ₹ crore: (18.25 + 10.8) × 1L × 25,000 × 14 ÷ 365 ÷ 1cr + 4.8 × 1L × 10,000 × 14 ÷ 365 ÷ 1cr = 297.0
+At the festivals: 297.0 × 1.25 = 371.3
+Above the line: 371.3 − 330 = 41.3
+Loans to refuse over two months, lakh: 41.3 × 1cr ÷ 25,000 × 61 ÷ 14 ÷ 1L = 0.72
+Cost if the middle group waits, ₹ crore: 0.72 × 34.5 ÷ 100 = 0.25
+```
+The average fits and the festival peak does not. Ration the middle group for those two months. It earns less than half as much per loan as established shops, and new shops are needed for later years.
+
+**Answer.** Do not double. Lend to new shops only with order data, and start them at ₹10,000. Accept a small loss on them, because they replace the established shops that leave. Raise the middle group to 1.2% and leave established shops alone. That gives about ₹14.3 crore, or nearly ₹17 crore with the price change. At the festivals, serve established and new shops first. Review losses and the number of shops moving up every month.
+
+**Trap.** Growing volume to "spread fixed costs". There are almost none to spread. The opposite trap is stopping all loss-making loans, which looks right for a year and then runs out of customers.
