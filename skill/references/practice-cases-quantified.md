@@ -106,39 +106,62 @@ Margin: 497,640 ÷ 9,280,000 = 5.4%
 
 ## Case 3: Adhesives and the small customer
 
-**Prompt.** An industrial adhesives maker has 400 customers and sales of $90M, up 6% in two years. Operating profit has slipped over the same period and is now $9M. The sales director wants to win more small customers, because they pay the highest prices. The chief executive wants $3M more profit within a year. Where should it come from?
+**Prompt.** An industrial adhesives maker has 400 customers and sales of $90M, up 6% in two years. Operating profit has slipped from $10.5M to $9M over the same period. The sales director wants to win more small customers, because they pay the highest prices. The chief executive has promised the board $12M a year within twelve months. Where should the extra $3M come from?
 
 **Data**
 
-| Group | Customers | Sales | Gross margin | Cost to serve, % of sales |
-|---|---|---|---|---|
-| Large | 40 | $54M | 29% | 9% |
-| Medium | 120 | $27M | 40% | 14% |
-| Small | 240 | $9M | 47% | 61% |
+| Group | Customers now | Sales, two years ago → now | Gross margin, two years ago → now | Cost to serve, % of sales | Orders a year, now |
+|---|---|---|---|---|---|
+| Large | 40 | $51.0M → $54.0M | 31% → 29% | 9% | 11,850 |
+| Medium | 120 | $28.9M → $27.0M | 40% → 40% | 14% | 9,220 |
+| Small | 240, up from 130 | $5.0M → $9.0M | 47% → 47% | 61% | 13,390, up from 7,440 |
 
-Each order costs $410 to take, pick and ship. An online channel would cut that to $120.
+- **Other overhead.** $7.5M → $7.6M.
+- **Cost of an order.** $410. $185 of it (freight, packaging, agency staff) goes at once when an order goes. $145 (permanent staff) goes within the year, but only if roles are cut. $80 (rent, systems) stays for the year.
+- **Online ordering.** An order costs $120. The system costs $0.4M a year. In a test, 55% of small orders moved in the first year. With a $300 minimum, another 15% were combined into larger ones, with no sales lost.
+- **Distributor.** Would take all small customers for 20% of sales. Setting it up takes nine months.
+- **Large customers.** Raw material costs rose enough to justify a 4% price rise. Contracts let the client pass this on. Sales staff did not use the clause for 18 customers, worth $24M of sales.
+- **Medium customers.** Sales fell because the sales team is paid for new accounts and stopped visiting. Winning back half is realistic within a year.
 
-**Structure.** Margin after cost to serve by group. Then what drives cost to serve. Then options to fix, move or drop small customers.
+**Structure.** Bridge the $1.5M fall by group: gross margin, cost to serve, overhead. Then what drives each move. Then what can be delivered in twelve months, counting only costs that really go.
 
 **Numbers**
 ```calc
-Large, $M: 54 × (29% − 9%) = 10.8
-Medium, $M: 27 × (40% − 14%) = 7.02
-Small, $M: 9 × (47% − 61%) = −1.26
-Orders from small customers: 9,000,000 × 61% ÷ 410 ≈ 13,390
-Average small order: 9,000,000 ÷ 13,390 ≈ $672
-Smallest profitable order today: 410 ÷ 47% ≈ $872
-Smallest profitable order online: 120 ÷ 47% ≈ $255
-Saving from moving orders online: 13,390 × (410 − 120) = 3,883,100
-Using a distributor at 20% of sales instead: 9 × (47% − 20%) = 2.43
+Gross margin then, $M: 51.0 × 31% + 28.9 × 40% + 5.0 × 47% = 29.72
+Gross margin now, $M: 54 × 29% + 27 × 40% + 9 × 47% = 30.69
+Cost to serve then, $M: 51.0 × 9% + 28.9 × 14% + 7,440 × 410 ÷ 1M = 11.69
+Cost to serve now, $M: 54 × 9% + 27 × 14% + 13,390 × 410 ÷ 1M = 14.13
+Change in profit, $M: (30.69 − 29.72) − (14.13 − 11.69) − (7.6 − 7.5) = −1.57
+Small customers today, $M: 9 × (47% − 61%) = −1.26
+Saving if every small order moved and every cost went, $M: 13,390 × (410 − 120) ÷ 1M = 3.88
+Saving from orders that move, $M: 13,390 × 55% × (410 − 80 − 120) ÷ 1M = 1.55
+Saving from orders that are combined, $M: 13,390 × 15% × (410 − 80) ÷ 1M = 0.66
+Online ordering after its own cost, $M: 1.55 + 0.66 − 0.4 = 1.81
+Passing on raw material costs, $M: 24 × 4% = 0.96
+Medium customers won back, $M: (28.9 − 27.0) ÷ 2 × (40% − 14%) = 0.25
+Total in the first year, $M: 1.81 + 0.96 + 0.25 = 3.02
 ```
 
-**Recommendation.** Move small customers to online ordering with a $300 minimum. That turns a $1.3M loss into a gain of about $2.6M. A distributor gives a similar result with less work but gives up the customer relationship. Keep it as the fallback.
+**Bring out before the close**
+- Which costs remain when an order goes? If they bank $3.88M, ask what the warehouse landlord will charge next month.
+- What happened to the large customers' margin? If they look only at small customers, ask what else moved in two years.
+- Why did medium customers buy less? If they skip it, ask who has visited them this year.
+
+**Late change.** After their first plan, say: "The resin supplier has just raised prices. It costs us $1.1M a year from next quarter, 60% of it on products for large customers."
+```calc
+Covered by the contract clause, $M: 1.1 × 60% = 0.66
+Left to recover, $M: 1.1 − 0.66 = 0.44
+List price rise needed on medium and small: 0.44 ÷ (27 + 9) = 1.2%
+```
+The clause needs 60 days' notice, so the letters go out this week. Without the clause, the plan misses by more than $1M.
+
+**Recommendation.** Three moves, in this order. Use the contract clause with all large customers now, including for the new resin price. Move small customers to online ordering with a $300 minimum, and cut the order-desk roles as orders move. Pay the sales team for margin after cost to serve, so that medium customers get visited. That gives just over $3M with no cushion, so tell the board what could break it: fewer than 55% of orders moving, or roles kept. The distributor is the fallback, but it would take nine of the twelve months.
 
 **Coaching notes**
 - Strong: notices that cost follows orders, not sales, so the fix is order size or order cost.
-- Weak: "Drop the small customers." That gives up $4.2M of gross margin and saves only the costs that really disappear.
-- Push: "Which costs would remain?" Warehouse rent and most salaries, at least for a year.
+- Strong: separates a saving on paper from a cost that leaves the building.
+- Weak: "Drop the small customers." That gives up $4.2M of gross margin and saves only part of the cost.
+- Push: "The sales director says you are punishing growth." Small customers can grow online, at $120 an order.
 
 ---
 
@@ -305,7 +328,7 @@ Share of business that could leave before it stops paying: 2,995,200 ÷ (210M ×
 
 ## Case 9: Crop insurance
 
-**Prompt.** A crop insurer pays out more than it earns: its combined ratio is 103%. The actuaries propose raising all prices by 8%. Is that the right move?
+**Prompt.** A crop insurer collects $140M a year in premiums and pays out more than it earns: claims and expenses come to 103% of premiums, up from 97% three years ago. The owners want that figure below 95% within two years. The actuaries propose raising all prices by 8%. Is that the right move, and if not, what is?
 
 **Data**
 
@@ -315,30 +338,53 @@ Share of business that could leave before it stops paying: 2,995,200 ÷ (210M ×
 | Region B, irrigated farms | $20M | $10M |
 | Region B, rain-fed farms | $40M | $48M |
 
-Expenses are $40.6M and mostly fixed. In Region B every farm pays the same rate per hectare. Irrigated farms have started to leave.
+- **Expenses.** $40.6M, mostly fixed.
+- **Prices.** In Region B every farm pays the same rate per hectare. The regulator allows rises of up to 15% a year for any group. Cuts are free.
+- **Who is leaving.** Irrigated farms in Region B were 60% of its premiums three years ago and are a third now. A rival charges them less.
+- **Response to price.** With a flat 8% rise, about 35% of irrigated farms would leave. If irrigated prices fell 15%, 20% more would join in the first year and 40% by the second. If rain-fed prices rose 15% a year, 10% would leave in the first year and 20% by the second.
+- **Claims checks.** In Region A, local agents who sell the policies also assess the losses. Where independent assessors were tried, claims were 8% lower. Using them everywhere costs $1.0M a year.
+- **Farms that leave** have average claims for their group.
 
-**Structure.** Loss ratio by group, who is paying for whom, what each group does if prices change, and the new total.
+**Structure.** Claims as a share of premiums by group. Who pays for whom, and what each group does if prices change. What else drives claims. Then the total after one and two years, within the 15% cap.
 
 **Numbers**
 ```calc
-Loss ratio, all: 104 ÷ 140 = 74%
-Loss ratio, Region B irrigated: 10 ÷ 20 = 50%
-Loss ratio, Region B rain-fed: 48 ÷ 40 = 120%
-Rain-fed at +35% price, 20% leave: 40 × 1.35 × 80% = 43.2
-Rain-fed claims: 48 × 80% = 38.4
-Irrigated at −15% price, 40% more join: 20 × 85% × 1.4 = 23.8
-Irrigated claims: 10 × 1.4 = 14
-New premiums: 80 + 43.2 + 23.8 = 147
-New claims: 46 + 38.4 + 14 = 98.4
-New combined ratio: (98.4 + 40.6) ÷ 147 = 94.6%
-Flat 8% rise if nobody leaves: (104 + 40.6) ÷ (140 × 1.08) = 95.6%
+Today: (104 + 40.6) ÷ 140 = 103.3%
+Region B irrigated, claims to premiums: 10 ÷ 20 = 50%
+Region B rain-fed, claims to premiums: 48 ÷ 40 = 120%
+Flat 8%, premiums: (80 + 20 × 65% + 40) × 1.08 = 143.64
+Flat 8%, claims: 46 + 10 × 65% + 48 = 100.5
+Flat 8%, total: (100.5 + 40.6) ÷ 143.64 = 98.2%
+Independent assessors, net saving: 46 × 8% − 1.0 = 2.68
+Year one, premiums: 80 + 20 × 85% × 1.2 + 40 × 1.15 × 90% = 141.8
+Year one, claims: 46 × 92% + 10 × 1.2 + 48 × 90% = 97.52
+Year one, total: (97.52 + 41.6) ÷ 141.8 = 98.1%
+Year two, premiums: 80 + 20 × 85% × 1.4 + 40 × 1.15^2 × 80% = 146.12
+Year two, claims: 46 × 92% + 10 × 1.4 + 48 × 80% = 94.72
+Year two, total: (94.72 + 41.6) ÷ 146.12 = 93.3%
+Year two without the assessors: (98.4 + 40.6) ÷ 146.12 = 95.1%
 ```
 
-**Recommendation.** No. A flat rise looks fine on paper, at about 96%, but it speeds up the loss of irrigated farms, the profitable ones, and leaves the cause in place. Pricing by risk reaches 94.6% and keeps them. Price Region B by irrigation. Phase the 35% in over two years, with a discount for drought-resistant seed.
+**Bring out before the close**
+- Who is leaving, and why? If they test only the actuaries' sum, ask which farms would sign again at 8% more.
+- Is price the only problem? If Region A has not come up, ask who decides what a hailstorm cost.
+
+**Late change.** After their first plan, say: "The reinsurer now wants an extra $4M a year, unless rain-fed farms are at most 25% of our premiums."
+```calc
+Rain-fed share in year two: 42.32 ÷ 146.12 = 29.0%
+If the insurer pays the $4M: (94.72 + 41.6 + 4) ÷ 146.12 = 96.0%
+Rain-fed premiums at the 25% limit: (80 + 23.8) ÷ 3 = 34.6
+Claims on them: 38.4 × 34.6 ÷ 42.32 = 31.4
+Total if rain-fed is cut back: (46 × 92% + 14 + 31.4 + 41.6) ÷ (80 + 23.8 + 34.6) = 93.4%
+```
+Paying misses the goal. Writing fewer rain-fed policies keeps it, and costs almost nothing in the ratio.
+
+**Recommendation.** No to the flat rise. It gives 98% at best and drives out the irrigated farms that pay for everyone else. Price Region B by irrigation: cut irrigated farms by 15% now and raise rain-fed by 15% in each of two years. Move Region A to independent assessors, which is the difference between 95.1% and 93.3%. Limit new rain-fed policies so that the group falls to a quarter of premiums by year two, and say early who will lose cover. Tell the owners that year one only reaches about 98%.
 
 **Coaching notes**
-- Strong: explains why a uniform rise makes the pool riskier.
-- Push: "The regulator caps rises at 15% a year." Two steps reach 32% and a third finishes the job. Limit new rain-fed policies meanwhile.
+- Strong: explains why a uniform rise makes the group of customers riskier.
+- Strong: finds that price alone just misses the goal, and looks for a second lever.
+- Push: "Rain-fed farmers are the ones who need us." Offer a smaller cover at the same price, or a discount for drought-resistant seed, and show what each costs.
 
 ---
 

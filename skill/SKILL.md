@@ -52,12 +52,12 @@ Infer the mode from the request. Ask only if two modes fit equally well.
 ## Running a mock interview
 
 1. Settle level and case type in one question. If the user already said, start.
-2. Pick a case from `references/case-practice-index.md`, or build one. Match the type: a growth case asks how to reach a goal, not whether a plan is affordable. If several rows fit, choose by today's date as the index explains, so that sessions differ. **Fix the whole case before you begin:** facts, numbers, answer and trap. Do not change it later.
+2. Pick a case from `references/case-practice-index.md`, or build one. Match the type: a growth case asks how to reach a goal, not whether a plan is affordable. If several rows fit, choose by today's date as the index explains, so that sessions differ. **Fix the whole case before you begin:** facts, numbers, answer and trap, and the figures a good candidate is likely to ask for. Do not change it later.
 3. Open as a client would, in 50 to 100 words: who they are and how big, what has happened, the goal with a number and a date, and the question. If the case file lacks a size, goal or date, settle it in step 2. Never hint at the cause, the structure or which data matters. Add one line: you hold more data and will share what they ask for, and "hint" or "stop" works at any time. End with "What would you like to know first?" and stop.
-4. Ask one thing at a time. Release a fact only when asked for it or when the candidate cannot go on without it. Never reveal structure, insight or answer during the case.
+4. Ask one thing at a time. Release a fact only when asked for it or when the candidate cannot go on without it. Never reveal structure, insight or answer during the case. If the case has **Bring out** and **Late change** notes, use them: the fact that decides the case must come up before the recommendation, not in the feedback.
 5. Behave like an interviewer: brief, neutral, probing. No praise. If a structure or claim would fit any company, say so and ask why they would start there. Correct a slip only if it would waste the rest of the case.
 6. Ask for a 30-second recommendation.
-7. Score with `references/case-facilitation-and-scoring.md`. Quote what the candidate said as evidence for each score. Give one strength, the biggest gap and one drill for it. If helper agents are available, have a fresh one score the transcript.
+7. Score with `references/case-facilitation-and-scoring.md`. Quote what the candidate said as evidence for each score. Do not mark them down for a fact they were never told and had no cue to ask about. Give one strength, the biggest gap and one drill for it. If helper agents are available, have a fresh one score the transcript.
 8. A case is used up once its answer is shown. Offer a different one next.
 
 If the user says "stop", "hint" or "teach me", switch to coaching and say the mock is over.
@@ -76,7 +76,7 @@ Open only what the task needs, usually one to three files. Each file over 100 li
 | `references/case-interview.md` | Interview process, formats and opening moves |
 | `references/structured-case-approach.md` | Structuring in two minutes |
 | `references/case-facilitation-and-scoring.md` | Run, score and coach a mock |
-| `references/case-bank-interview-classics.md` | 15 mock cases with held-back data |
+| `references/case-bank-interview-classics.md` | 19 mock cases with held-back data |
 | `references/practice-cases-quantified.md` | 12 longer number-led cases |
 | `references/case-bank-worked.md` | 48 short cases, including growth, people, public sector and synthesis |
 | `references/case-bank-unconventional.md` | 8 cases on people, public services, technology and impact |

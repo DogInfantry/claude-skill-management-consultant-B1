@@ -117,11 +117,15 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Village milk coolers | N 2 | Food | Core |
 | Two bakeries | M 8 | Food | Advanced |
 | Harbour software | M 9 | Software | Advanced |
-| Selling the test laboratory | W D3 | Chemicals | Advanced |
+| Swings and roundabouts | M 16 | Play equipment | Advanced |
+| Selling the battery arm | M 17 | Industrials | Advanced |
+| Warm streets | M 18 | Infrastructure | Advanced |
+| Ten days to decide | M 19 | Wholesale | Advanced |
+| Selling the test laboratory | W D3 | Chemicals | Core |
 | The valve maker's service arm | W D6 | Industrials | Core |
-| The biogas plant | W D5 | Energy | Advanced |
-| Language schools | W D7 | Education | Advanced |
-| Twenty years of parking | W D8 | Infrastructure | Advanced |
+| The biogas plant | W D5 | Energy | Core |
+| Language schools | W D7 | Education | Core |
+| Twenty years of parking | W D8 | Infrastructure | Core |
 
 ## Operations
 

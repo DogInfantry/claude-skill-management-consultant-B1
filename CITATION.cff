@@ -17,6 +17,6 @@ keywords:
   - strategy-frameworks
   - market-sizing
   - llm
-abstract: "An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve, interview, drill, critique and deliver. Includes 142 reference files, 114 practice cases and a script that recomputes the practice calculations."
+abstract: "An open-source skill that makes an AI assistant work as a management consultant and case-interview coach. Five modes: solve, interview, drill, critique and deliver. Includes 142 reference files, 118 practice cases and a script that recomputes the practice calculations."
 date-released: "2026-12-27"
 version: "3.0.0"
