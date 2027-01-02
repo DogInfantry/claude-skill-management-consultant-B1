@@ -5,13 +5,34 @@ Short exercises for five skills: quick math, reading charts, building structures
 All figures are `[ILLUSTRATIVE]`. Full cases: `case-bank-worked.md` and `case-bank-interview-classics.md`. Scoring: `case-facilitation-and-scoring.md`.
 
 ## Contents
+- [Coaching a drill](#coaching-a-drill)
 - [Part A: Quick math](#part-a-quick-math)
 - [Part B: Reading charts](#part-b-reading-charts)
 - [Part C: Building structures](#part-c-building-structures)
 - [Part D: Spot the error](#part-d-spot-the-error) (D1-D12)
 - [Part E: Explaining a change](#part-e-explaining-a-change) (E1-E6)
 
-**As a coach.** One question at a time. Wait for the answer. If it is wrong, name the kind of slip, then give a similar question before moving up a level. Three right in a row means harder. Two wrong in a row means easier.
+## Coaching a drill
+
+Ask one question with one answer, then wait. Work it out yourself first, so that the answer is clean and possible.
+
+- **Right answer.** Say so in one line, add what the number means or a faster route, and go up a level.
+- **Wrong answer.** Name the slip and show the working in a few lines. Then test the same step in a harder question. Either build on the same business, or move to a new one. Never repeat the same sum with new numbers or a longer chain of multiplications.
+- **Two wrong in a row.** Go down a level.
+
+**Each question should ask for more thinking, not more steps:** work backwards from a target, find the break-even, compare two options, or find the point where a decision changes. Staying with the same business is often best, because a real case builds up: output, then profit, then what it takes to break even. Set it in a business that has to decide something. Even an easy question should take two steps.
+
+| Slip | Weak next question | Better next question |
+|---|---|---|
+| Used mark-up for margin | Another price from a cost and a margin | "A rival sells at $90 and your cost is $66. Can you match it and keep a 30% margin?" |
+| Mixed months and years | Another monthly figure to turn into a yearly one | "The machine saves $1,500 a month and costs $45,000. The owner wants it back in two years. How much must it save a month?" |
+| Forgot people who leave | Another year of customers | "You lose 300 members a year and want 200 more than today. How many must join?" |
+
+```calc
+Margin at $90: (90 − 66) ÷ 90 = 26.7%
+Saving needed a month: 45,000 ÷ 24 = 1,875
+Members who must join: 300 + 200 = 500
+```
 
 ---
 
@@ -48,6 +69,16 @@ All figures are `[ILLUSTRATIVE]`. Full cases: `case-bank-worked.md` and `case-ba
 | Hard | Customers leave at 4% a month and bring $30 contribution a month. Value of one? | $750 |
 | Hard | $12M spent now returns $3M a year for 6 years. Yearly return, roughly? | About 13% |
 
+**Working backwards.** These feel closer to a real case, because the client starts from the goal.
+
+| Level | Question | Answer |
+|---|---|---|
+| Easy | A clinic pays $18,000 a month in rent and staff and wants $30,000 profit. Each visit leaves $40. It opens 24 days. Visits a day? | 50 |
+| Medium | A courier's van makes 70 drops a day. Orders rise from 210 to 260 a day. How many vans should it add to its 3? | 1, and the fourth is 71% used |
+| Medium | You sell at $50 with a 30% margin. Your supplier's price rises 10%. What price keeps the same profit per item? | $53.50, and margin still slips to 28% |
+| Hard | A landlord offers a stall for $50,000 a year or 4% of sales. Above what sales is the fixed rent better? | $1.25M |
+| Hard | A factory must cut unit cost from $20 to $18. Materials are $12 and cannot change. Fixed costs are $800,000 at 100,000 units. What volume does it need? | 133,333, a third more |
+
 ```calc
 Café: 220 × 4 × 30 = 26,400
 Break-even: 90,000 ÷ 6 = 15,000
@@ -58,6 +89,13 @@ Sales change: 1.05 × 92% − 1 = −3.4%
 Volume loss that cancels a price rise: 5% ÷ (40% + 5%) = 11.1%
 Customer value: 30 ÷ 4% = 750
 Value of $3M for 6 years at 13%: 3 × (1 − 1.13^(−6)) ÷ 13% ≈ 12
+Visits a day: (18,000 + 30,000) ÷ 40 ÷ 24 = 50
+Vans needed: 260 ÷ 70 = 3.7
+Use of the fourth van: (260 − 210) ÷ 70 = 71%
+Price that keeps the profit: 50 × 70% × 1.1 + 50 × 30% = 53.5
+Margin at that price: 15 ÷ 53.5 = 28%
+Sales where the rents are equal: 50,000 ÷ 4% = 1,250,000
+Volume for an $18 unit cost: 800,000 ÷ (18 − 12) = 133,333
 ```
 
 ---

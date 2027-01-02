@@ -45,7 +45,6 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Yearbook printer | W A2 | Printing | Core |
 | Contract cleaner | W A5 | Business services | Core |
 | Fish processor | W A6 | Food | Core |
-| The fastener exporter | N 7 | Manufacturing | Core |
 | Full but poorer | M 2 | Logistics | Advanced |
 | Adhesives and the small customer | Q 3 | Chemicals | Advanced |
 | Crop insurance | Q 9 | Insurance | Advanced |
@@ -57,7 +56,6 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Case | Where | Sector | Level |
 |---|---|---|---|
 | New frontier | C 2 | Consumer goods | Foundation |
-| The big question | C 3 | Financial services | Foundation |
 | Tools for rent | W B1 | Retail | Foundation |
 | Sensors for golf courses | W B3 | Technology | Foundation |
 | Quiet walls | M 4 | Building materials | Core |
@@ -65,6 +63,7 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Audiobooks for a university press | W B2 | Media | Core |
 | Childcare at night | W B4 | Education | Core |
 | Saunas abroad | W B5 | Consumer durables | Core |
+| Board games abroad | W F4 | Consumer goods | Core |
 | Glasses at the chemist | N 3 | Healthcare | Core |
 | Handloom cooperative | N 1 | Textiles | Core |
 | Vet on wheels | M 5 | Animal health | Advanced |
@@ -93,13 +92,14 @@ Never do two cases from the same sector in a row. If the same skill scores below
 
 | Case | Where | Sector | Level |
 |---|---|---|---|
-| Climbing gyms | Q 4 | Leisure | Core |
+| Clear Water | M 13 | Home services | Core |
+| Tents and Cabins | M 14 | Hospitality | Core |
+| Going Up | M 15 | Building services | Advanced |
 | Sharing tractors | N 4 | Agriculture | Core |
 | Online language lessons | Q 5 | Education | Advanced |
 | The gap | W F1 | Food | Foundation |
 | The plateau | W F3 | Software | Foundation |
 | More from the same customers | W F2 | Distribution | Core |
-| Board games abroad | W F4 | Consumer goods | Core |
 | The waiting list | W F5 | Education | Advanced |
 | Planting videos, with an AI tool | A 3 | Subscription | Advanced |
 
@@ -108,10 +108,12 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Case | Where | Sector | Level |
 |---|---|---|---|
 | Two views of next year | W D4 | Any | Foundation |
+| Sizing a market before a purchase: the big question | C 3 | Financial services | Foundation |
 | Ski-rental roll-up | W D1 | Leisure | Core |
 | The fragile supplier | W D2 | Food | Core |
 | Kelp | M 12 | Agriculture | Core |
 | Snow or chairlift | Q 6 | Leisure | Core |
+| Can it afford the plan? Climbing gyms | Q 4 | Leisure | Core |
 | Village milk coolers | N 2 | Food | Core |
 | Two bakeries | M 8 | Food | Advanced |
 | Harbour software | M 9 | Software | Advanced |
@@ -128,8 +130,10 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Brewery canning line | W E2 | Drinks | Foundation |
 | How many dinners? | W E1 | Events | Core |
 | Recycling rounds | W E3 | Public services | Core |
+| Closing branches | Q 8 | Financial services | Core |
 | Fourteen days | M 10 | Consumer durables | Core |
 | Paper-cup lining | Q 7 | Packaging | Core |
+| Profitable but short of cash: the fastener exporter | N 7 | Manufacturing | Core |
 | Infusion pumps | Q 10 | Healthcare | Advanced |
 | Too many table legs | Q 12 | Furniture | Advanced |
 | Moving a museum | U 3 | Culture | Advanced |
@@ -145,7 +149,6 @@ Never do two cases from the same sector in a row. If the same skill scores below
 | Defibrillators | U 6 | Health | Core |
 | Water by tanker | N 5 | Utilities | Core |
 | AI notes for social workers | U 5 | Public services | Core |
-| Closing branches | Q 8 | Financial services | Core |
 | The court's old computer system | U 4 | Government | Advanced |
 | One kitchen, five charities | U 7 | Non-profit | Advanced |
 | Reading tutors | U 8 | Non-profit | Advanced |
@@ -196,7 +199,15 @@ Never do two cases from the same sector in a row. If the same skill scores below
 
 ## Choosing the next case
 
-- **Asked for "a case":** ask for the level and any sector to avoid. Then name one and open only its file.
+- **Asked for "a case":** ask for the level and any sector to avoid. Then open only its file. In a mock, do not name the case or its type.
+- **Several cases fit:** let the date choose, or every session gets the same case. Count the rows that match the type and level. Start at the top, count down by today's day of the month, and go back to the top when you run out. With 5 rows, day 3 is row 3 and day 7 is row 2. Skip a case the user has had, and take the next row.
+- **For a public sector case,** use only rows whose sector is public: government, public services, health, welfare, utilities, cities, transport.
+- **The M cases are ready to read out.** Prompts from the other files are short, so write a full opening first:
+  1. Say what the client does, for whom, and how big it is.
+  2. Say what has happened over the last one to three years.
+  3. Give a goal with a number and a date, in the measure the case type is about: profit for profitability, sales for growth, return for a deal.
+  4. Cut anything that names the cause, and any half of the answer, such as "customers sign up but leave".
+  5. Check that the goal and sizes fit the case's own figures, and that the answer still holds.
 - **Asked for a plan:** use the four weeks above and vary the sectors.
 - **Asked "what am I weak at?":** compare the scores in the case log, not the number of cases done.
 - **Already seen it:** choose another. A repeated case tests memory.

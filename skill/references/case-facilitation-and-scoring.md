@@ -30,7 +30,7 @@ Use it when: acting as an interviewer/coach, scoring a candidate (or yourself), 
 
 ## How to run a case, end to end
 
-1. **Set the prompt.** One or two sentences: client, situation, the question. State the objective plainly; hold back scope details for them to clarify.
+1. **Set the prompt.** Three to five sentences: who the client is and how big, what has happened, the goal with a number and a date, the question. Hold back causes, breakdowns and anything that points to the answer. See [A good opening](#a-good-opening).
 2. **Let them clarify.** Reward 2–4 sharp questions (objective, business model, scope, success metric). Penalise diving in with no clarification — or ten scattershot ones.
 3. **Take the structure.** Give ~90 seconds of silence. Then have them **walk you through it out loud**. Grade MECE, tailoring, prioritisation, and whether they lead with a hypothesis (see rubric).
 4. **Drive the branches.** Follow their lead (candidate-led) or your sequence (interviewer-led). When they ask for data on the right node, hand it over. Keep a light "are we still answering the question?" pressure.
@@ -39,9 +39,36 @@ Use it when: acting as an interviewer/coach, scoring a candidate (or yourself), 
 7. **Ask for the recommendation.** Give a "the CEO just walked in — what do you recommend?" prompt. Expect: **answer first**, 2–3 supporting reasons, risks, and a next step. Top-down, under 60–90 seconds.
 8. **Pressure-test.** One or two challenges ("why not the opposite?", "what would change your mind?"). Grade composure and whether they defend with logic vs. crumble or dig in blindly.
 
+### A good opening
+
+| Too thin | Gives it away | Right |
+|---|---|---|
+| "A ski school wants to grow. How?" | "A ski school turns beginners away on Saturdays because it is short of instructors. How can it grow?" | "Our client is a ski school with 80 instructors and sales of €4M. Sales have been flat for three winters while the resort has got busier. The owners want €5.5M within two winters. How should they get there?" |
+
+A candidate cannot prioritise without knowing the size of the client, the goal and the deadline. They should have to ask for everything else.
+
+### Push back
+
+Agreeing with everything teaches nothing. Do not say "great start" or "good question". React to what was said, in one or two sentences, and hand it back.
+
+| The candidate | You say |
+|---|---|
+| Lists generic buckets | "That would fit any company. What about this one makes you start there?" |
+| Gives equal weight to everything | "You have time for one of those. Which, and why?" |
+| Recommends before diagnosing | "What have you seen so far that tells you this is the problem?" |
+| States a number and stops | "So what does that mean for the owner?" |
+| Is right | "Suppose I disagree. Convince me." |
+
+Press once or twice on a point, then move on. The aim is a reason, not discomfort.
+
 ---
 
 ## The scoring rubric (five dimensions, 1–4 each)
+
+**Before you score, settle three things:**
+1. **Did the opening fit the question asked?** A branch that cannot explain it is a fault in the structure, even if it was dropped later. It is not extra breadth.
+2. **Which fact pointed to the answer, and did the recommendation use it?** A recommendation that ignores it is the biggest gap, whatever else went well.
+3. **What was the best move?** Name it and quote it, so that the score is fair.
 
 Score each dimension 1 (weak) to 4 (strong). Elite candidates aren't perfect everywhere — they're 3–4 on structure, quant, and synthesis with no 1s.
 

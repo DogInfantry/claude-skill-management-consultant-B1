@@ -6,7 +6,7 @@ The Management Consultant Skill turns an AI assistant into a consulting partner 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
 [![Release](https://img.shields.io/github/v/release/DogInfantry/claude-skill-management-consultant-B1)](https://github.com/DogInfantry/claude-skill-management-consultant-B1/releases)
 
-**142 reference files · 111 practice cases · 29 estimates · every practice calculation recomputed by script · free**
+**142 reference files · 114 practice cases · 29 estimates · every practice calculation recomputed by script · free**
 
 ## Install in Claude, Codex, Gemini or Copilot
 
